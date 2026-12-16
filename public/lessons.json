@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 4,
+ "so_bai": 12,
  "bai": [
   {
    "id": "toan-b/toan-01",
@@ -63,6 +63,126 @@
    "url": "https://hocsauhocrong.com/toan/toan-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-04/"
+  },
+  {
+   "id": "toan-b/toan-05",
+   "khoa": "toan-b",
+   "cap": 2,
+   "tieu_de": "Đếm khay kẹo thế nào cho nhanh?",
+   "mo_ta": "Xếp đồ vật thành hàng bằng nhau để đếm nhanh và viết phép nhân.",
+   "muc_tieu": [
+    "Xếp 12 hoặc 15 vật thành các hàng bằng nhau; viết đúng phép nhân cho cách xếp của mình"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-05/"
+  },
+  {
+   "id": "toan-b/toan-06",
+   "khoa": "toan-b",
+   "cap": 2,
+   "tieu_de": "Chia đều 12 cái bánh cho 3 người?",
+   "mo_ta": "Chia lần lượt mỗi đĩa một cái, rồi viết phép chia và tìm phép nhân đi cùng.",
+   "muc_tieu": [
+    "Chia đều đồ vật bằng tay và viết đúng phép chia, đúng 4/5 lần"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-06/"
+  },
+  {
+   "id": "toan-b/toan-07",
+   "khoa": "toan-b",
+   "cap": 2,
+   "tieu_de": "Chợ nhà mình: nhiều hơn bao nhiêu?",
+   "mo_ta": "Đọc một bảng giá, vẽ sơ đồ đoạn thẳng và giải bài so sánh hai bước.",
+   "muc_tieu": [
+    "Đọc bảng, vẽ sơ đồ đoạn thẳng và giải đúng 1 bài so sánh 2 bước"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-07/"
+  },
+  {
+   "id": "toan-b/toan-08",
+   "khoa": "toan-b",
+   "cap": 3,
+   "tieu_de": "Thế nào là \"một nửa\" thật?",
+   "mo_ta": "Gấp giấy chồng khít để kiểm tra hai phần có bằng nhau không.",
+   "muc_tieu": [
+    "Nói được: hai phần không bằng nhau thì không phải 1/2; phân loại đúng ít nhất 5/6 hình"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-08/"
+  },
+  {
+   "id": "toan-b/toan-09",
+   "khoa": "toan-b",
+   "cap": 3,
+   "tieu_de": "Gấp giấy thành 4 phần bằng nhau có mấy cách?",
+   "mo_ta": "Gấp một tờ giấy vuông thành 4 phần bằng nhau theo nhiều cách và gọi tên một phần tư.",
+   "muc_tieu": [
+    "Gấp được 2 cách chia tờ giấy thành 4 phần bằng nhau; tô một phần và gọi tên 1/4"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-09/"
+  },
+  {
+   "id": "toan-b/toan-10",
+   "khoa": "toan-b",
+   "cap": 3,
+   "tieu_de": "1/2 nằm ở đâu từ cửa đến bàn?",
+   "mo_ta": "Căng một sợi dây trên sàn, gấp dây để đánh dấu 1/2, 1/4 và 3/4.",
+   "muc_tieu": [
+    "Đánh dấu đúng 1/2, 1/4, 3/4 trên dây bằng cách gấp; dùng 3 vạch để chia thành 4 phần"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-10/"
+  },
+  {
+   "id": "toan-b/toan-11",
+   "khoa": "toan-b",
+   "cap": 3,
+   "tieu_de": "1/3 hay 1/4 của cùng một cái bánh lớn hơn?",
+   "mo_ta": "Cắt hai hình tròn bằng nhau thành 3 và 4 phần rồi chồng lên để so.",
+   "muc_tieu": [
+    "Giải thích bằng hình: cùng một cái bánh, chia nhiều phần hơn thì mỗi phần nhỏ hơn"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-11/"
+  },
+  {
+   "id": "toan-b/toan-12",
+   "khoa": "toan-b",
+   "cap": 3,
+   "tieu_de": "15 phút là mấy phần của 1 giờ?",
+   "mo_ta": "Tô màu mặt đồng hồ để thấy 15, 30, 45 phút là 1/4, 1/2, 3/4 giờ.",
+   "muc_tieu": [
+    "Nối đúng 15, 30, 45 phút với 1/4, 1/2, 3/4 giờ"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-12/"
   }
  ]
 }
