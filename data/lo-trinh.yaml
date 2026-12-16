@@ -81,8 +81,8 @@ giai_doan:
     ten_en: Science, levels D–E (grades 6–12)
     bai: "24 bài: bậc D kh-13 đến kh-24 (KHTN 6–9), bậc E kh-25 đến kh-36 (Vật lí, Hoá học, Sinh học 10–12)"
     bai_en: "24 lessons: level D kh-13 to kh-24 (Natural Science 6–9), level E kh-25 to kh-36 (Physics, Chemistry, Biology 10–12)"
-    moc: "Bậc D đã đăng 16/12/2026, chưa dạy thử. Bậc E: danh sách dự kiến, chưa viết"
-    moc_en: "Level D published 16/12/2026, not yet tried at home. Level E: planned list, not yet written"
+    moc: "Bậc D và bậc E đã đăng 16/12/2026 (24 bài), chưa dạy thử"
+    moc_en: "Levels D and E published 16/12/2026 (24 lessons), not yet tried at home"
     dem_tu: 13
     dem_den: 36
   - so: 10

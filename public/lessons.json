@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 141,
+ "so_bai": 153,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -1308,6 +1308,186 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-24/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-24/"
+  },
+  {
+   "id": "kh-e/kh-25",
+   "khoa": "kh-e",
+   "cap": 1,
+   "tieu_de": "Con lắc dài gấp 4, chu kỳ gấp mấy?",
+   "mo_ta": "Treo con lắc dây ở 4 độ dài, đo thời gian 10 dao động, tìm quy luật và tính gia tốc rơi g.",
+   "muc_tieu": [
+    "Đo chu kỳ ở 4 độ dài dây; chỉ ra dài gấp 4 thì chu kỳ gấp khoảng 2; tính g từ T = 2π√(l : g), lệch dưới 10% so với 9,8 m/s²"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-25/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-25/"
+  },
+  {
+   "id": "kh-e/kh-26",
+   "khoa": "kh-e",
+   "cap": 1,
+   "tieu_de": "Quả bóng nảy lại còn bao nhiêu năng lượng?",
+   "mo_ta": "Thả bóng từ 1 m, đo độ cao 5 lần nảy, tính phần cơ năng còn lại mỗi lần, so 2 loại bóng.",
+   "muc_tieu": [
+    "Đo độ cao 5 lần nảy của 2 quả bóng; tính tỉ số h sau : h trước mỗi lần; nói đúng tỉ số này là phần cơ năng còn lại, và cơ năng mất đi đâu"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-26/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-26/"
+  },
+  {
+   "id": "kh-e/kh-27",
+   "khoa": "kh-e",
+   "cap": 1,
+   "tieu_de": "Nghiêng bao nhiêu thì cục tẩy bắt đầu trượt?",
+   "mo_ta": "Nâng dần một tấm bìa cứng đến khi vật bắt đầu trượt, đo góc, tính hệ số ma sát trên 3 mặt.",
+   "muc_tieu": [
+    "Đo góc bắt đầu trượt trên 3 mặt, mỗi mặt 3 lần; tính hệ số ma sát μ = tan α = h : d; giải thích bằng lực vì sao μ không đổi khi chồng 2 cục tẩy"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-27/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-27/"
+  },
+  {
+   "id": "kh-e/kh-28",
+   "khoa": "kh-e",
+   "cap": 1,
+   "tieu_de": "Hai bóng đèn mắc nối tiếp hay song song thì sáng hơn?",
+   "mo_ta": "Lắp hai bóng đèn pin bằng 2 pin AA theo 2 cách, so độ sáng, tháo một bóng xem bóng kia thế nào.",
+   "muc_tieu": [
+    "Lắp đúng mạch nối tiếp và song song; nói đúng mạch nào sáng hơn và vì sao (dòng điện, hiệu điện thế); đoán đúng điều xảy ra khi tháo 1 bóng ở mỗi mạch"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-28/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-28/"
+  },
+  {
+   "id": "kh-e/kh-29",
+   "khoa": "kh-e",
+   "cap": 2,
+   "tieu_de": "Viên sủi tan nhanh hơn khi nào?",
+   "mo_ta": "Đo thời gian sủi hết của viên sủi ở nước lạnh và nước ấm, viên nguyên và viên nghiền; tìm yếu tố làm phản ứng nhanh hơn.",
+   "muc_tieu": [
+    "Đo thời gian sủi hết ở 4 cốc (lạnh/ấm × nguyên/nghiền), mỗi lần chỉ đổi 1 yếu tố; nêu đúng 2 yếu tố làm tăng tốc độ phản ứng và giải thích bằng va chạm của hạt"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-29/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-29/"
+  },
+  {
+   "id": "kh-e/kh-30",
+   "khoa": "kh-e",
+   "cap": 2,
+   "tieu_de": "Sủi bọt rồi, khối lượng đi đâu?",
+   "mo_ta": "Cân cốc giấm và baking soda trước và sau phản ứng trong cốc hở, so khối lượng mất với số tính theo phương trình hoá học.",
+   "muc_tieu": [
+    "Cân trước và sau phản ứng; tính khối lượng CO₂ theo phương trình (5,0 g NaHCO₃ cho khoảng 2,6 g CO₂); giải thích vì sao số cân được có thể nhỏ hơn và vì sao khối lượng vẫn bảo toàn"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-30/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-30/"
+  },
+  {
+   "id": "kh-e/kh-31",
+   "khoa": "kh-e",
+   "cap": 2,
+   "tieu_de": "Đinh sắt gỉ nhanh nhất ở đâu?",
+   "mo_ta": "Đặt 4 cây đinh sắt trong 4 điều kiện suốt 7 ngày, xếp mức gỉ, tìm hai thứ sắt cần để gỉ.",
+   "muc_tieu": [
+    "Bố trí 4 lọ đinh, chụp ảnh ngày 0, 3, 7; xếp đúng thứ tự gỉ; nêu sắt cần cả nước và oxygen, và muối làm gỉ nhanh hơn"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-31/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-31/"
+  },
+  {
+   "id": "kh-e/kh-32",
+   "khoa": "kh-e",
+   "cap": 2,
+   "tieu_de": "Quả chanh có thành pin được không?",
+   "mo_ta": "Cắm đinh mạ kẽm và dây đồng vào quả chanh, đo hiệu điện thế, nối 3 quả để tăng, thử làm đèn LED sáng.",
+   "muc_tieu": [
+    "Làm pin chanh với 2 kim loại khác nhau, đo hiệu điện thế bằng đồng hồ đo điện; nối 3 quả nối tiếp và nói đúng hiệu điện thế tăng khoảng 3 lần; giải thích vì sao phải có 2 kim loại khác nhau"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-32/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-32/"
+  },
+  {
+   "id": "kh-e/kh-33",
+   "khoa": "kh-e",
+   "cap": 3,
+   "tieu_de": "Lát khoai tây trong nước muối nặng lên hay nhẹ đi?",
+   "mo_ta": "Ngâm lát khoai tây trong 4 cốc nước muối đậm nhạt khác nhau 30 phút, cân trước sau, vẽ đồ thị phần trăm thay đổi, tìm độ mặn làm khoai không đổi.",
+   "muc_tieu": [
+    "Cân 4 nhóm lát khoai trước và sau 30 phút; tính phần trăm thay đổi khối lượng; vẽ đồ thị và đọc được độ mặn cho thay đổi gần 0; giải thích bằng sự thẩm thấu của nước qua màng tế bào"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-33/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-33/"
+  },
+  {
+   "id": "kh-e/kh-34",
+   "khoa": "kh-e",
+   "cap": 3,
+   "tieu_de": "Men nở thổi bóng bay nhanh nhất khi nào?",
+   "mo_ta": "So 3 chai men nở: nước ấm có đường, nước lạnh có đường, nước ấm không đường; đo vòng bóng bay sau 20 phút, giải thích bằng enzyme và hô hấp tế bào.",
+   "muc_tieu": [
+    "Lắp 3 chai chỉ đổi 1 yếu tố mỗi lần; đo vòng bóng sau 20 phút; xếp đúng thứ tự; giải thích men cần đường làm nguyên liệu và enzyme chạy nhanh hơn khi ấm"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-34/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-34/"
+  },
+  {
+   "id": "kh-e/kh-35",
+   "khoa": "kh-e",
+   "cap": 3,
+   "tieu_de": "Tung đồng xu: con lai mang tính trạng lặn chiếm bao nhiêu?",
+   "mo_ta": "Dùng 2 đồng xu thay giao tử của 2 cây bố mẹ Aa, tung 40 lần, đếm AA, Aa, aa, so với tỉ lệ 1 : 2 : 1 và 3 : 1.",
+   "muc_tieu": [
+    "Tung 40 lần, ghi bảng kiểu gen; tính tỉ lệ; so với 1 : 2 : 1 và 3 : 1; giải thích vì sao 40 lần không ra đúng 10 : 20 : 10 và vì sao gộp nhiều lần thì gần hơn"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-35/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-35/"
+  },
+  {
+   "id": "kh-e/kh-36",
+   "khoa": "kh-e",
+   "cap": 3,
+   "tieu_de": "Hạt màu nào còn lại trên tấm vải hoa?",
+   "mo_ta": "Rải hạt đỏ và trắng trên tấm vải hoa đỏ, một người nhặt trong 15 giây, hạt còn lại sinh thêm hạt cùng màu, qua 3 thế hệ vẽ biểu đồ tỉ lệ màu.",
+   "muc_tieu": [
+    "Chạy 3 thế hệ mô phỏng, ghi bảng, vẽ biểu đồ cột tỉ lệ hạt đỏ; giải thích chọn lọc bằng biến dị có sẵn và môi trường, không có ý định; nêu một chỗ mô phỏng khác thật"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-36/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-36/"
   },
   {
    "id": "toan-b/toan-01",
