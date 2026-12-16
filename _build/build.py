@@ -597,11 +597,10 @@ def build(out, preview):
                         'For adults and students from grade 10, in 4 groups. Each group has three proposed first '
                         'articles. This part needs its own research before writing starts.')
               + f'</p><div class="grid">{nh}</div>')
-        s += (f'<h2 class="lt-mach"><span class="so">8–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
+        s += (f'<h2 class="lt-mach"><span class="so">9–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
               + k('<li>Toán bậc C (lớp 4–5): đang soạn chương trình; danh sách bài sẽ đăng ở đây.</li>'
                   '<li>Khoa học bậc D–E: chưa có danh sách bài, dự kiến sau 2028.</li>'
                   '<li>Lịch sử bậc D–E: chưa có danh sách bài, chưa xếp lịch.</li>',
-                  '<li>Maths level C (grades 4–5): programme being planned; the lesson list will appear here.</li>'
                   '<li>Science levels D–E: no lesson list yet, planned for after 2028.</li>'
                   '<li>History levels D–E: no lesson list yet, not scheduled.</li>') + '</ul>')
         s += ('<p class="small muted">' + k('Cập nhật: 16/12/2026. Nguồn: báo cáo nghiên cứu và khung nội dung của dự án.',

@@ -54,6 +54,16 @@ giai_doan:
     moc_en: After separate research for adults
   - so: 7
     mach: toan
+    ten: Toán bậc C (lớp 4–5)
+    ten_en: Maths, level C (grades 4–5)
+    bai: "12 bài mới (toan-37 đến toan-48)"
+    bai_en: "12 new lessons (toan-37 to toan-48)"
+    moc: Đang viết. Chưa dạy thử
+    moc_en: Being written. Not yet tried at home
+    dem_tu: 37
+    dem_den: 48
+  - so: 8
+    mach: toan
     ten: Toán bậc D–E (lớp 6–12)
     ten_en: Maths, levels D–E (grades 6–12)
     bai: "24 bài mới (toan-13 đến toan-36)"
@@ -61,13 +71,7 @@ giai_doan:
     moc: Đang viết. Chưa dạy thử
     moc_en: Being written. Not yet tried at home
     dem_tu: 13
-  - so: 8
-    ten: Toán bậc C (lớp 4–5)
-    ten_en: Maths, level C (grades 4–5)
-    bai: "Đang soạn chương trình"
-    bai_en: "Programme being planned"
-    moc: Danh sách bài sẽ đăng ở đây
-    moc_en: Lesson list will appear here
+    dem_den: 36
   - so: 9
     ten: Khoa học bậc D–E
     ten_en: Science, levels D–E
