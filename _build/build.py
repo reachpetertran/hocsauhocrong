@@ -39,10 +39,10 @@ CHCN = 'cach-hoc-cach-nghi'  # phần "Cách học, cách nghĩ" cho người l�
 P = {'home': ('/', '/en/'), 'hcc': ('/hoc-cung-con/', '/en/learn-with-your-child/'),
      'chcn': ('/cach-hoc-cach-nghi/', '/en/how-to-learn/'), 'gt': ('/gioi-thieu/', '/en/about/'),
      'ngp': ('/nguon-va-giay-phep/', '/en/sources-and-license/'), 'rt': ('/rieng-tu/', '/en/privacy/'),
-     'lt': ('/lo-trinh/', '/en/roadmap/')}
-NAV = {'vi': [('home', 'Trang chủ'), ('hcc', 'Học cùng con'), ('chcn', 'Cách học, cách nghĩ'), ('lt', 'Lộ trình'),
+     'lt': ('/lo-trinh/', '/en/roadmap/'), 'mon': ('/cac-mon/', '/en/subjects/')}
+NAV = {'vi': [('home', 'Trang chủ'), ('hcc', 'Học cùng con'), ('chcn', 'Cách học, cách nghĩ'), ('mon', 'Các môn'), ('lt', 'Lộ trình'),
               ('gt', 'Giới thiệu')],
-       'en': [('home', 'Home'), ('hcc', 'Learn with your child'), ('chcn', 'How to learn'), ('lt', 'Roadmap'),
+       'en': [('home', 'Home'), ('hcc', 'Learn with your child'), ('chcn', 'How to learn'), ('mon', 'Subjects'), ('lt', 'Roadmap'),
               ('gt', 'About')]}
 ANH_EM = [('daynentang.com', 'https://daynentang.com'), ('anuongvandong.com', 'https://anuongvandong.com'),
           ('tamhonkhoe.com', 'https://tamhonkhoe.com'), ('tienganhcanban.com', 'https://tienganhcanban.com'),
@@ -57,6 +57,7 @@ HEADERS = '''/*
   Access-Control-Allow-Origin: *
 '''
 e = html.escape
+MON_NAV = []  # [(đường dẫn vi, đường dẫn en, tên vi, tên en)] – nhánh "Các môn" trên mục lục, điền trong build()
 
 
 class LoiNoiDung(Exception):
@@ -141,7 +142,15 @@ def md_html(text):
 def trang(out, path, title, desc, body, lang='vi', alt=None, current=None, preview=False, nhap=False, toan=False):
     en = lang == 'en'
     cur = ' aria-current="page"'
-    nav = ''.join(f'<a href="{P[k][en]}"{cur if P[k][en] == current else ""}>{t}</a>' for k, t in NAV[lang])
+    def muc(k, t):
+        if k == 'mon' and MON_NAV:
+            dang_o = bool(current) and current.startswith(P['mon'][en])
+            con = ''.join(f'<a href="{m[en]}"{cur if m[en] == current else ""}>{e(m[2 + en])}</a>' for m in MON_NAV)
+            tat_ca = 'All subjects' if en else 'Tất cả các môn'
+            return (f'<details class="nav-nhanh"><summary{" class=dang-o" if dang_o else ""}>{t}</summary>'
+                    f'<div class="nav-con"><a href="{P[k][en]}"{cur if P[k][en] == current else ""}>{tat_ca}</a>{con}</div></details>')
+        return f'<a href="{P[k][en]}"{cur if P[k][en] == current else ""}>{t}</a>'
+    nav = ''.join(muc(k, t) for k, t in NAV[lang])
     if en:
         nav += f'<a class="lang" href="{alt or "/"}" hreflang="vi" lang="vi">Tiếng Việt</a>'
     else:
@@ -308,6 +317,12 @@ def build(out, preview):
     data = yaml.safe_load(open(os.path.join(GOC, 'data', 'mach.yaml'), encoding='utf-8'))
     mach, nhom = data['mach'], data['nhom_nguoi_lon']
     mon = data.get('mon_nguoi_lon', [])  # Thư viện môn: Triết học tr-, Tâm lý học tl-, Hoá học hh-, Khoa học ks-, Thiên văn tv-
+    SLUG_MON = [('triet-hoc', 'philosophy'), ('tam-ly-hoc', 'psychology'), ('hoa-hoc', 'chemistry'),
+                ('vat-li-sinh-hoc', 'physics-biology'), ('thien-van-hoc', 'astronomy')]
+    MON_NAV.clear()
+    for n, (sv, se) in zip(mon, SLUG_MON):
+        n['duong_dan'] = (P['mon'][0] + sv + '/', P['mon'][1] + se + '/')
+        MON_NAV.append((n['duong_dan'][0], n['duong_dan'][1], n['ten'], n['ten_en']))
     slug_en = {m['slug']: m['slug_en'] for m in mach}
     slug_en[CHCN] = 'how-to-learn'
     ds = doc_bai(slug_en)
@@ -366,6 +381,10 @@ def build(out, preview):
                    + (f'<div class="box"><p><strong>{"Your child can:" if en else "Con làm được:"}</strong></p>'
                       f'<ul>{muc_tieu}</ul></div>' if muc_tieu else ''))
             body = f'<article class="lesson"><h1>{e(b.title)}</h1>{dau}{md_html(b.md)}</article>'
+        mon_cua_bai = next((n for n in mon if any(x[0] == b.id for x in n.get('bai', []))), None)
+        if mon_cua_bai:  # đường dẫn ngược: Các môn › Tên môn (ẩn khi in)
+            body = (f'<p class="small no-print"><a href="{P["mon"][en]}">{"Subjects" if en else "Các môn"}</a> › '
+                    f'<a href="{mon_cua_bai["duong_dan"][en]}">{e(mon_cua_bai["ten_en" if en else "ten"])}</a></p>' + body)
         alt = b.cap.url if b.cap and b.cap in dang else None
         trang(out, b.url, b.title, str(m.get('mo_ta', b.title)), body, b.lang, alt, preview=preview, nhap=not b.dang)
         da_co.add(b.url)
@@ -574,6 +593,46 @@ def build(out, preview):
         ('Bài ngắn về học sâu, học rộng, ghi chú, tự học suốt đời, áp dụng vào đời sống, và thư viện từng môn: Triết học, Tâm lý học, Hóa học, Vật lí, Sinh học, Thiên văn học.',
          'Short articles on learning deep and wide, note-taking, lifelong self-study and everyday use, plus a library by subject: philosophy, psychology, chemistry, physics, biology, astronomy.'),
         (trang_chcn(False), trang_chcn(True)))
+
+    # Các môn: trang tổng + mỗi môn một trang (nhánh "Các môn" trên mục lục)
+    def dem_mon(n, en):
+        return sum(1 for x in n.get('bai', []) if theo_id.get(('en' if en else 'vi', x[0])))
+
+    def trang_mon_tong(en):
+        def k(a, b_):
+            return b_ if en else a
+        s = (f'<h1>{k("Các môn", "Subjects")}</h1><p class="lead">'
+             + k('Thư viện cho người lớn và học sinh từ lớp 10. Mỗi môn mở bằng một bài cổng về cách nghĩ riêng của môn, '
+                 'rồi đến các ý lớn. Mỗi bài 10 phút đọc, 15 phút thực hành, in vừa một trang A4.',
+                 'A library for adults and students from grade 10. Each subject opens with a gateway article on how the field thinks, '
+                 'then its big ideas. Each article: 10 minutes to read, 15 to practise, one A4 page.') + '</p><ul class="ds-mon">')
+        for n in mon:
+            vi_p, en_p = n['duong_dan']
+            s += (f'<li><a href="{en_p if en else vi_p}"><strong>{e(n["ten_en" if en else "ten"])}</strong></a>'
+                  f'<span class="small muted"> · {dem_mon(n, en)}/{len(n["bai"])} {k("bài đã đăng", "published")}</span>'
+                  f'<br><span class="small">{e(n["y_en" if en else "y"])}</span></li>')
+        s += '</ul><p class="small muted">' + k('Mười sáu bài nền về cách học nằm ở ', 'The sixteen core articles on learning are in ') \
+            + f'<a href="{P["chcn"][en]}">{k("Cách học, cách nghĩ", "How to learn, how to think")}</a>.</p>'
+        return s
+
+    def trang_mot_mon(n, en):
+        def k(a, b_):
+            return b_ if en else a
+        return (f'<p class="small"><a href="{P["mon"][en]}">{k("Các môn", "Subjects")}</a> ›</p>'
+                f'<h1>{e(n["ten_en" if en else "ten"])}</h1><p class="lead">{e(n["y_en" if en else "y"])}</p>'
+                f'<p class="small muted">{dem_mon(n, en)}/{len(n["bai"])} '
+                + k('bài đã đăng. Bài đầu là bài cổng; tên chưa có link là bài dự kiến.',
+                    'articles published. The first is the gateway article; titles without a link are planned.')
+                + '</p>' + ds_nhom(n, en))
+
+    if mon:
+        hai('mon', ('Các môn', 'Subjects'),
+            ('Thư viện từng môn cho người lớn: Triết học, Tâm lý học, Hóa học, Vật lí và Sinh học, Thiên văn học.',
+             'A library by subject for adults: philosophy, psychology, chemistry, physics and biology, astronomy.'),
+            (trang_mon_tong(False), trang_mon_tong(True)))
+        for n in mon:
+            hai(tuple(n['duong_dan']), (n['ten'], n['ten_en']), (n['y'], n['y_en']),
+                (trang_mot_mon(n, False), trang_mot_mon(n, True)))
 
     # Lộ trình: kế hoạch tổng thể (data/lo-trinh.yaml)
     lt = yaml.safe_load(open(os.path.join(GOC, 'data', 'lo-trinh.yaml'), encoding='utf-8'))
