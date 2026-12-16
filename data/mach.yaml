@@ -91,6 +91,21 @@ mach:
     mo_ta: "Lịch sử theo cách hỏi nguồn: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
     mo_ta_en: "History by asking about sources: Who says so? What is the evidence? Who tells it differently?"
     nhay_cam: true
+    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026: ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
+    cap:
+      - ten: "Bậc C · Tư liệu gia đình"
+        ten_en: "Level C · Family sources"
+        bai:
+          - [su-01, "Đồ vật này kể gì về người dùng nó?", "3 điều suy ra, mỗi điều có \"vì thấy…\"", "What does this object tell us about its owner?", "3 inferences, each with \"because I see…\""]
+          - [su-02, "Cái này bao nhiêu tuổi, đoán bằng gì?", "Xếp 3 đồ theo thời gian, nêu dấu hiệu", "How old is this, and how can we tell?", "Order 3 objects by age and name the clues"]
+          - [su-03, "Ảnh này ai chụp, để làm gì?", "Nói ai, khi nào, ở đâu, vì sao", "Who took this photo, and why?", "Say who, when, where and why"]
+          - [su-04, "Ngoài khung ảnh có gì?", "Nêu điều ảnh không cho biết", "What lies outside the photo?", "Name what the photo does not tell us"]
+          - [su-05, "Ngày xưa ông bà đi học thế nào?", "3 câu hỏi, 3 câu trả lời ghi lại", "What was school like for grandparents?", "3 questions, 3 answers written down"]
+          - [su-06, "Trí nhớ có sai không?", "Tìm 2 chi tiết khác giữa 2 lần kể", "Can memory be wrong?", "Find 2 details that differ between two tellings"]
+          - [su-07, "Hai người kể một ngày khác nhau ở đâu?", "Bảng giống và khác", "Where do two people's stories of one day differ?", "A same-and-different table"]
+          - [su-08, "Làm sao biết ai nhớ đúng hơn?", "Dùng nguồn thứ ba để kiểm 1 chi tiết", "How can we tell who remembers better?", "Use a third source to check one detail"]
+          - [su-09, "Tờ lịch cũ, giấy khen là loại nguồn gì?", "Phân biệt nguồn làm lúc đó và lời kể về sau", "What kind of source is an old calendar or a certificate?", "Tell sources made at the time from later accounts"]
+          - [su-10, "Dòng thời gian nhà mình", "Xếp 6 sự kiện, mỗi sự kiện ghi nguồn", "Our family timeline", "Order 6 events, each with its source"]
     gioi_thieu: >-
       Con tập đọc đồ vật, ảnh cũ và lời kể của người trong nhà như một nhà sử học nhỏ.
       Bậc C chỉ dùng tư liệu gia đình và đồ vật hằng ngày. Ba câu hỏi lặp lại ở mọi bài:
@@ -143,6 +158,19 @@ mach:
     mo_ta: Luật chơi, nội quy, quyền và bổn phận, nhờ ai khi gặp chuyện.
     mo_ta_en: Game rules, house rules, rights and duties, and who to ask for help.
     nhay_cam: true
+    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026: ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
+    cap:
+      - ten: "Bậc C · Từ luật chơi đến quyền trẻ em"
+        ten_en: "Level C · From game rules to children's rights"
+        bai:
+          - [cd-01, "Không có luật chơi thì sao?", "Nêu 2 việc xảy ra", "What happens with no game rules?", "Name 2 things that would happen"]
+          - [cd-02, "Ai làm ra luật trong nhà mình?", "Viết 3 luật nhà có lý do", "Who makes the rules in our home?", "Write 3 house rules with reasons"]
+          - [cd-03, "Luật tốt là luật thế nào?", "Xét theo: công bằng, rõ, làm được", "What makes a good rule?", "Judge by: fair, clear, doable"]
+          - [cd-04, "Nội quy lớp được làm ra thế nào?", "Kể các bước theo lời con", "How are class rules made?", "Describe the steps in your own words"]
+          - [cd-05, "Biển báo giao thông nói gì?", "Giải thích 5 biển và lý do", "What do road signs say?", "Explain 5 signs and why they exist"]
+          - [cd-06, "Quyền khác \"muốn\" ở đâu?", "Phân loại đúng 8/10 thẻ", "How is a right different from a want?", "Sort 8 of 10 cards correctly"]
+          - [cd-07, "Trẻ em có những quyền gì theo luật Việt Nam?", "Nêu 3 quyền, 1 bổn phận", "What rights do children have under Vietnamese law?", "Name 3 rights and 1 duty"]
+          - [cd-08, "Khi bị bắt nạt, con nhờ ai?", "Nêu 3 người hoặc kênh giúp", "Who can I ask for help if I am bullied?", "Name 3 people or places to get help"]
     gioi_thieu: >-
       Bắt đầu từ luật chơi và luật trong nhà, rồi mới đến nội quy và quyền của trẻ em.
       Bài trích đúng văn bản pháp luật hiện hành, không bình luận.

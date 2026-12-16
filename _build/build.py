@@ -547,13 +547,14 @@ def build(out, preview):
                   f'<p>{e(mc[k("gioi_thieu", "gioi_thieu_en")])}</p>')
             if mc['slug'] in khung:
                 s += khoi_khung(khung[mc['slug']], en)
-            if mc.get('nhay_cam'):
+            if mc.get('nhay_cam') and not mc.get('hien_ten_lo_trinh'):
                 s += ('<p class="small">' + k('Tên từng bài sẽ hiện ở đây khi bài đã được đọc duyệt riêng.',
                                               'Lesson titles will appear here once each lesson has been reviewed.')
                       + '</p>')
             else:
                 n_ds = tong_bai(mc)
-                s += (f'<details class="lt-ds"{" open" if mc["slug"] == "toan" else ""}><summary>'
+                s += ((f'<p class="small muted">' + k('Mỗi bài trong mạch này được đọc duyệt riêng trước khi đăng.', 'Each lesson in this strand is reviewed on its own before publishing.') + '</p>' if mc.get('nhay_cam') else '')
+                      + f'<details class="lt-ds"{" open" if mc["slug"] == "toan" else ""}><summary>'
                       + k(f'Danh sách {n_ds} bài dự kiến', f'List of {n_ds} planned lessons')
                       + '</summary>' + ds_bai(mc, en) + '</details>')
         nh = ''.join(f'<div class="card"><h3>{e(n["ten_en" if en else "ten"])}</h3>'
