@@ -121,21 +121,39 @@ mach:
     lop: m-kh
     ten: Khoa học
     ten_en: Science
-    bac: "C–E (lớp 4–12)"
-    bac_en: "C–E (grades 4–12)"
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
     mo_ta: Đoán, thử, ghi lại, tự sửa điều mình đoán sai. Thí nghiệm an toàn tại nhà.
     mo_ta_en: Predict, test, record, and fix your own wrong guesses. Safe experiments at home.
     gioi_thieu: >-
-      Bậc C (lớp 4–5) có mười hai bài về chất, lực, điện, cơ thể và sự sống. Bậc D (lớp 6–9) và E (lớp 10–12)
+      Bậc B (lớp 1–3) có mười hai bài quan sát, phân loại, cơ thể và bầu trời. Bậc C (lớp 4–5) có mười hai bài về chất, lực, điện, cơ thể và sự sống. Bậc D (lớp 6–9) và E (lớp 10–12)
       mỗi bậc mười hai bài, dùng thuật ngữ Khoa học tự nhiên 6–9 và Vật lí, Hoá học, Sinh học 10–12. Mỗi bài chỉ đổi một yếu tố,
       có bảng ghi kết quả và mục An toàn. Không điện lưới, pin lithium, nước sôi, lửa
       hay hoá chất tẩy rửa.
     gioi_thieu_en: >-
-      Level C (grades 4–5) has twelve lessons on materials, forces, electricity, the body and living things. Levels D (grades 6–9)
+      Level B (grades 1–3) has twelve lessons on observing, sorting, the body and the sky. Level C (grades 4–5) has twelve lessons on materials, forces, electricity, the body and living things. Levels D (grades 6–9)
       and E (grades 10–12) have twelve each, using the terms of Vietnamese Natural Science 6–9 and Physics, Chemistry, Biology 10–12.
       Each changes only one thing at a time, with a results table and a Safety box. No mains electricity,
       lithium batteries, boiling water, flames or cleaning chemicals.
     cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Quan sát, phân loại"
+        ten_en: "Level B (grades 1–3) · Level 1 · Observe and sort"
+        bai:
+          - [kh-37, "Vật nào chìm, vật nào nổi?", "Đoán trước cho 8 vật, thả thử, xếp đúng hai nhóm chìm và nổi, và tự khoanh những lần mình đoán sai", "Which things sink and which float?", "Guess for 8 things, test them, sort them into sinkers and floaters, and circle the guesses that were wrong"]
+          - [kh-38, "Nam châm hút những gì?", "Thử 8 vật với nam châm, xếp đúng 2 nhóm, và nói được \"nam châm hút một số vật bằng sắt, không hút gỗ, nhựa, giấy\"", "What does a magnet pick up?", "Test 8 objects with a magnet, sort them into 2 groups, and say \"a magnet pulls some iron things, not wood, plastic or paper\""]
+          - [kh-39, "Âm thanh từ đâu ra?", "Chỉ ra được 3 chỗ \"đang rung\" khi có tiếng (cổ, màng bọc, dây chun), và nói \"có tiếng là có cái gì đó rung\"", "Where does sound come from?", "Point to 3 things that shake when there is a sound (throat, cling film, rubber band), and say \"a sound means something is shaking\""]
+          - [kh-40, "Vũng nước đi đâu mất?", "Đánh dấu mực nước 3 lần, nói được đĩa nào cạn nhanh hơn, và nói \"nước không mất, nước bay vào không khí\"", "Where does a puddle go?", "Mark the water level 3 times, say which saucer dried faster, and say \"the water is not gone, it went into the air\""]
+          - [kh-41, "Cái gì cho ánh sáng đi qua?", "Thử 6 vật với đèn pin, xếp đúng 3 nhóm (trong suốt, mờ, chắn sáng), và chỉ ra 1 đồ dùng trong nhà cần mỗi loại", "What lets light through?", "Test 6 things with a torch, sort them into 3 groups (clear, frosted, blocks light), and name 1 household use for each"]
+          - [kh-42, "Bóng dài ra hay ngắn lại?", "Đo bóng hộp sữa 2 lần (đèn cao, đèn thấp) bằng gang tay, và nói được \"đèn càng thấp, bóng càng dài\"", "Does a shadow grow or shrink?", "Measure a carton's shadow twice (torch high, torch low) in hand spans, and say \"the lower the light, the longer the shadow\""]
+      - ten: "Bậc B · Cấp 2 · Cơ thể và bầu trời"
+        ten_en: "Level B · Level 2 · The body and the sky"
+        bai:
+          - [kh-43, "Hít vào, thở ra: ngực đổi thế nào?", "Đo vòng ngực 2 lần bằng sợi len, đánh dấu và so sánh, và nói \"hít vào thì ngực phồng ra vì phổi chứa thêm không khí\"", "Breathing in and out: how does your chest change?", "Measure the chest twice with yarn, mark and compare, and say \"breathing in, the chest gets bigger because the lungs fill with air\""]
+          - [kh-44, "Tay gập được ở đâu?", "Đếm đúng số khớp trên 1 ngón tay (3 chỗ gập), và giải thích bằng 1 câu vì sao không có khớp khuỷu tay thì khó đưa thức ăn lên miệng", "Where can your arm bend?", "Count the bending places on 1 finger (3), and explain in 1 sentence why eating is hard without an elbow joint"]
+          - [kh-45, "Tay, tai, mũi đoán đồ vật giỏi đến đâu?", "Đoán 9 đồ vật bằng 3 giác quan (mỗi giác quan 3 vật), ghi đúng sai, và nói \"giác quan gửi tin lên não, não đoán ra\"", "How well can hands, ears and nose guess things?", "Guess 9 objects with 3 senses (3 each), record right and wrong, and say \"the senses send messages to the brain, and the brain works it out\""]
+          - [kh-46, "Mặt Trời mọc ở đâu?", "Chỉ đúng hướng Mặt Trời mọc và lặn nhìn từ nhà mình, và gọi tên hướng đông, tây", "Where does the Sun rise?", "Point to where the Sun rises and sets as seen from home, and name east and west"]
+          - [kh-47, "Vì sao có ngày và đêm?", "Xoay quả cam trước đèn pin và chỉ ra nửa ngày, nửa đêm, rồi nói \"Trái Đất tự quay nên có ngày và đêm\"", "Why do we have day and night?", "Turn an orange in front of a torch, show the day half and the night half, and say \"the Earth spins, so we get day and night\""]
+          - [kh-48, "Mặt Trăng đổi hình thế nào?", "Vẽ Mặt Trăng ít nhất 5 tối trong 2 tuần, xếp đúng thứ tự từ lưỡi liềm đến tròn, và nói \"trăng không thay đổi thật, ta thấy phần được chiếu sáng khác nhau\"", "How does the Moon change shape?", "Draw the Moon on at least 5 evenings in 2 weeks, put the drawings in order from crescent to full, and say \"the Moon doesn't really change; we see different amounts of its lit side\""]
       - ten: "Bậc C (lớp 4–5) · Cấp 1 · Chất và lực"
         ten_en: "Level C (grades 4–5) · Level 1 · Materials and forces"
         bai:

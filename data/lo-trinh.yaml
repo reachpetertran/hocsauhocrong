@@ -95,6 +95,16 @@ giai_doan:
     moc_en: "Published, each lesson reviewed by Peter on 16/12/2026. Not yet tried at home"
     dem_tu: 11
     dem_den: 30
+  - so: 11
+    mach: khoa-hoc
+    ten: Khoa học bậc B (lớp 1–3)
+    ten_en: Science, level B (grades 1–3)
+    bai: "12 bài mới (kh-37 đến kh-48): quan sát, phân loại; cơ thể và bầu trời"
+    bai_en: "12 new lessons (kh-37 to kh-48): observing and sorting; the body and the sky"
+    moc: Đã đăng 17/12/2026. Chưa dạy thử
+    moc_en: Published 17/12/2026. Not yet tried at home
+    dem_tu: 37
+    dem_den: 48
 
 # Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
 khung:

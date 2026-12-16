@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 238,
+ "so_bai": 250,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -2240,6 +2240,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-01/"
   },
   {
+   "id": "kh-b/kh-37",
+   "khoa": "kh-b",
+   "cap": 1,
+   "tieu_de": "Vật nào chìm, vật nào nổi?",
+   "mo_ta": "Đoán trước rồi thả 8 đồ vật trong nhà vào chậu nước, xếp thành hai nhóm chìm và nổi.",
+   "muc_tieu": [
+    "đoán trước cho 8 vật, thả thử, xếp đúng hai nhóm chìm và nổi, và tự khoanh những lần mình đoán sai"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-37/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-37/"
+  },
+  {
    "id": "kh-c/kh-02",
    "khoa": "kh-c",
    "cap": 1,
@@ -2253,6 +2268,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-02/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-02/"
+  },
+  {
+   "id": "kh-b/kh-38",
+   "khoa": "kh-b",
+   "cap": 1,
+   "tieu_de": "Nam châm hút những gì?",
+   "mo_ta": "Dùng nam châm tủ lạnh thử 8 đồ vật, xếp thành nhóm bị hút và không bị hút, rồi tìm điểm chung.",
+   "muc_tieu": [
+    "thử 8 vật với nam châm, xếp đúng 2 nhóm, và nói được \"nam châm hút một số vật bằng sắt, không hút gỗ, nhựa, giấy\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-38/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-38/"
   },
   {
    "id": "kh-c/kh-03",
@@ -2270,6 +2300,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-03/"
   },
   {
+   "id": "kh-b/kh-39",
+   "khoa": "kh-b",
+   "cap": 1,
+   "tieu_de": "Âm thanh từ đâu ra?",
+   "mo_ta": "Sờ cổ khi nói, gõ bát phủ màng bọc có hạt gạo, và thấy âm thanh đi cùng sự rung.",
+   "muc_tieu": [
+    "chỉ ra được 3 chỗ \"đang rung\" khi có tiếng (cổ, màng bọc, dây chun), và nói \"có tiếng là có cái gì đó rung\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-39/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-39/"
+  },
+  {
    "id": "kh-c/kh-04",
    "khoa": "kh-c",
    "cap": 1,
@@ -2283,6 +2328,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-04/"
+  },
+  {
+   "id": "kh-b/kh-40",
+   "khoa": "kh-b",
+   "cap": 1,
+   "tieu_de": "Vũng nước đi đâu mất?",
+   "mo_ta": "Đặt 2 đĩa nước, một chỗ nắng một chỗ râm, vẽ vạch mực nước mỗi giờ và xem nước \"bay\" đi đâu.",
+   "muc_tieu": [
+    "đánh dấu mực nước 3 lần, nói được đĩa nào cạn nhanh hơn, và nói \"nước không mất, nước bay vào không khí\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-40/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-40/"
   },
   {
    "id": "kh-c/kh-05",
@@ -2300,6 +2360,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-05/"
   },
   {
+   "id": "kh-b/kh-41",
+   "khoa": "kh-b",
+   "cap": 1,
+   "tieu_de": "Cái gì cho ánh sáng đi qua?",
+   "mo_ta": "Chiếu đèn pin qua 6 vật, xếp vào ba nhóm: thấy rõ, thấy mờ, không thấy gì.",
+   "muc_tieu": [
+    "thử 6 vật với đèn pin, xếp đúng 3 nhóm (trong suốt, mờ, chắn sáng), và chỉ ra 1 đồ dùng trong nhà cần mỗi loại"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-41/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-41/"
+  },
+  {
    "id": "kh-c/kh-06",
    "khoa": "kh-c",
    "cap": 1,
@@ -2313,6 +2388,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-06/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-06/"
+  },
+  {
+   "id": "kh-b/kh-42",
+   "khoa": "kh-b",
+   "cap": 1,
+   "tieu_de": "Bóng dài ra hay ngắn lại?",
+   "mo_ta": "Chiếu đèn pin vào một hộp sữa từ cao xuống thấp, đo bóng bằng gang tay, rồi đoán bóng của mình lúc sáng sớm và buổi trưa.",
+   "muc_tieu": [
+    "đo bóng hộp sữa 2 lần (đèn cao, đèn thấp) bằng gang tay, và nói được \"đèn càng thấp, bóng càng dài\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-42/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-42/"
   },
   {
    "id": "kh-c/kh-07",
@@ -2330,6 +2420,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-07/"
   },
   {
+   "id": "kh-b/kh-43",
+   "khoa": "kh-b",
+   "cap": 2,
+   "tieu_de": "Hít vào, thở ra: ngực đổi thế nào?",
+   "mo_ta": "Đo vòng ngực bằng sợi len khi hít sâu và khi thở ra hết, so sánh hai vạch.",
+   "muc_tieu": [
+    "đo vòng ngực 2 lần bằng sợi len, đánh dấu và so sánh, và nói \"hít vào thì ngực phồng ra vì phổi chứa thêm không khí\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-43/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-43/"
+  },
+  {
    "id": "kh-c/kh-08",
    "khoa": "kh-c",
    "cap": 2,
@@ -2343,6 +2448,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-08/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-08/"
+  },
+  {
+   "id": "kh-b/kh-44",
+   "khoa": "kh-b",
+   "cap": 2,
+   "tieu_de": "Tay gập được ở đâu?",
+   "mo_ta": "Đếm khớp trên ngón tay và cánh tay, rồi thử ăn một miếng bánh khi khuỷu tay bị nẹp thẳng bằng ống giấy.",
+   "muc_tieu": [
+    "đếm đúng số khớp trên 1 ngón tay (3 chỗ gập), và giải thích bằng 1 câu vì sao không có khớp khuỷu tay thì khó đưa thức ăn lên miệng"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-44/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-44/"
   },
   {
    "id": "kh-c/kh-09",
@@ -2360,6 +2480,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-09/"
   },
   {
+   "id": "kh-b/kh-45",
+   "khoa": "kh-b",
+   "cap": 2,
+   "tieu_de": "Tay, tai, mũi đoán đồ vật giỏi đến đâu?",
+   "mo_ta": "Chơi hộp bí mật: chỉ sờ, chỉ nghe, chỉ ngửi để đoán đồ vật, rồi đếm giác quan nào đoán đúng nhiều nhất.",
+   "muc_tieu": [
+    "đoán 9 đồ vật bằng 3 giác quan (mỗi giác quan 3 vật), ghi đúng sai, và nói \"giác quan gửi tin lên não, não đoán ra\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-45/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-45/"
+  },
+  {
    "id": "kh-c/kh-10",
    "khoa": "kh-c",
    "cap": 2,
@@ -2373,6 +2508,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-10/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-10/"
+  },
+  {
+   "id": "kh-b/kh-46",
+   "khoa": "kh-b",
+   "cap": 2,
+   "tieu_de": "Mặt Trời mọc ở đâu?",
+   "mo_ta": "Đánh dấu chỗ có nắng chiếu vào nhà buổi sáng và buổi chiều, rồi tìm hướng đông, tây của nhà mình.",
+   "muc_tieu": [
+    "chỉ đúng hướng Mặt Trời mọc và lặn nhìn từ nhà mình, và gọi tên hướng đông, tây"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-46/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-46/"
   },
   {
    "id": "kh-c/kh-11",
@@ -2390,6 +2540,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-11/"
   },
   {
+   "id": "kh-b/kh-47",
+   "khoa": "kh-b",
+   "cap": 2,
+   "tieu_de": "Vì sao có ngày và đêm?",
+   "mo_ta": "Dùng quả cam và đèn pin làm Trái Đất và Mặt Trời, xoay quả cam để thấy một nửa sáng, một nửa tối.",
+   "muc_tieu": [
+    "xoay quả cam trước đèn pin và chỉ ra nửa ngày, nửa đêm, rồi nói \"Trái Đất tự quay nên có ngày và đêm\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-47/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-47/"
+  },
+  {
    "id": "kh-c/kh-12",
    "khoa": "kh-c",
    "cap": 2,
@@ -2403,6 +2568,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-12/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-12/"
+  },
+  {
+   "id": "kh-b/kh-48",
+   "khoa": "kh-b",
+   "cap": 2,
+   "tieu_de": "Mặt Trăng đổi hình thế nào?",
+   "mo_ta": "Vẽ hình Mặt Trăng mỗi tối có thể trong 2 tuần, rồi xếp các hình theo thứ tự và thấy trăng to dần.",
+   "muc_tieu": [
+    "vẽ Mặt Trăng ít nhất 5 tối trong 2 tuần, xếp đúng thứ tự từ lưỡi liềm đến tròn, và nói \"trăng không thay đổi thật, ta thấy phần được chiếu sáng khác nhau\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-48/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-48/"
   },
   {
    "id": "kh-d/kh-13",
