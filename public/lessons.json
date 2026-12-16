@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 284,
+ "so_bai": 290,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -830,6 +830,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-06/"
   },
   {
+   "id": "tvm/tt-06",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Hàm số: một đầu vào, đúng một đầu ra",
+   "mo_ta": "Hàm là quy tắc gán cho mỗi đầu vào đúng một đầu ra. Cùng một hàm có thể viết bằng công thức, bảng, sơ đồ mũi tên hay đồ thị; mỗi cách cho thấy một điều khác.",
+   "muc_tieu": [
+    "Viết 1 tình huống đời thường thành hàm theo 3 cách (công thức, bảng, đồ thị) và kiểm nó có đúng là hàm không"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-06/"
+  },
+  {
    "id": "tvm/tv-06",
    "khoa": "tvm",
    "cap": 5,
@@ -903,6 +918,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-07/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-07/"
+  },
+  {
+   "id": "tvm/tt-07",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Hình học: tìm cái không đổi khi mọi thứ thay đổi",
+   "mo_ta": "Vẽ tam giác nào cũng được, tổng ba góc vẫn 180°. Dịch, xoay, lật một hình thì kích thước không đổi. Tìm \"cái bất biến\" là một cách nghĩ mạnh của toán học.",
+   "muc_tieu": [
+    "Kiểm bằng giấy rằng tổng 3 góc của 3 tam giác khác nhau đều bằng 180°, và gọi tên 3 phép biến hình giữ nguyên kích thước"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-07/"
   },
   {
    "id": "tvm/tv-07",
@@ -980,6 +1010,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-08/"
   },
   {
+   "id": "tvm/tt-08",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Vô hạn và giới hạn: cộng mãi mà không vượt quá 2",
+   "mo_ta": "1 + 1/2 + 1/4 + 1/8 + … có vô số số hạng nhưng tổng tiến tới 2. Còn 1 + 1/2 + 1/3 + 1/4 + … thì lớn mãi. Vô hạn không đi theo trực giác.",
+   "muc_tieu": [
+    "Tính 6 tổng riêng của 2 chuỗi, nhận ra chuỗi nào hội tụ, và giải thích \"hội tụ\" bằng lời của mình"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-08/"
+  },
+  {
    "id": "tvm/tv-08",
    "khoa": "tvm",
    "cap": 5,
@@ -1053,6 +1098,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-09/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-09/"
+  },
+  {
+   "id": "tvm/tt-09",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Thống kê đọc báo: trung bình, trung vị, biểu đồ gây hiểu lầm",
+   "mo_ta": "Một con số cực lớn kéo trung bình lên, còn trung vị đứng yên. Một biểu đồ cắt trục làm chênh lệch nhỏ trông khổng lồ. Hai mẹo này đủ để đọc tin số liệu tỉnh táo hơn.",
+   "muc_tieu": [
+    "Với 1 bộ số có giá trị ngoại lai, tính trung bình và trung vị, và chỉ ra 1 biểu đồ có trục không bắt đầu từ 0"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-09/"
   },
   {
    "id": "tvm/tv-09",
@@ -1130,6 +1190,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-10/"
   },
   {
+   "id": "tvm/tt-10",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Tương quan không phải nhân quả",
+   "mo_ta": "Hai thứ cùng tăng không có nghĩa là cái này gây ra cái kia. Thường có một biến thứ ba ẩn phía sau. Đây là lỗi đọc số liệu hay gặp nhất trong tin sức khỏe, giáo dục.",
+   "muc_tieu": [
+    "Với 3 tin dạng \"A gắn với B\", nêu 1 biến thứ ba có thể giải thích cả hai"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-10/"
+  },
+  {
    "id": "tvm/tv-10",
    "khoa": "tvm",
    "cap": 5,
@@ -1203,6 +1278,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-11/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-11/"
+  },
+  {
+   "id": "tvm/tt-11",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Mô hình hóa: tuyến tính, mũ, và khi nào tăng trưởng dừng",
+   "mo_ta": "Mô hình toán là công thức đơn giản hóa thực tế để dự đoán. Chọn sai loại mô hình thì dự đoán sai xa. Tăng trưởng mũ không kéo dài mãi; mô hình logistic thêm \"trần\".",
+   "muc_tieu": [
+    "Với 3 tình huống, chọn mô hình tuyến tính, mũ hoặc logistic và nêu 1 lý do; nêu 1 giả định của mô hình"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-11/"
   },
   {
    "id": "tvm/tv-11",
