@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 266,
+ "so_bai": 274,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -1535,6 +1535,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-05/"
   },
   {
+   "id": "doc-b/doc-06",
+   "khoa": "doc-b",
+   "cap": 3,
+   "tieu_de": "Đoán trước khi đọc",
+   "mo_ta": "Nhìn tên truyện và trang đầu, đoán chuyện gì sẽ xảy ra, rồi đọc để kiểm lời đoán.",
+   "muc_tieu": [
+    "nói 1 lời đoán có \"vì…\" trước khi đọc, và sau khi đọc nói lời đoán đúng, sai hay đúng một phần"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-06/"
+  },
+  {
    "id": "p4c/p1",
    "khoa": "p4c",
    "cap": 1,
@@ -1548,6 +1563,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p1/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p1/"
+  },
+  {
+   "id": "doc-b/doc-07",
+   "khoa": "doc-b",
+   "cap": 3,
+   "tieu_de": "Hỏi trong khi đọc",
+   "mo_ta": "Dừng 3 lần khi đọc, mỗi lần con đặt 1 câu hỏi \"vì sao\" hoặc \"nếu… thì sao\", rồi tìm câu trả lời trong truyện.",
+   "muc_tieu": [
+    "đặt 3 câu hỏi trong lúc đọc, và với 1 câu chỉ ra chỗ trong truyện có câu trả lời (hoặc nói \"truyện không nói\")"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-07/"
   },
   {
    "id": "p4c/p2",
@@ -1565,6 +1595,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p2/"
   },
   {
+   "id": "doc-b/doc-08",
+   "khoa": "doc-b",
+   "cap": 3,
+   "tieu_de": "Gặp từ khó thì làm gì?",
+   "mo_ta": "Tập ba cách làm rõ một từ khó: đọc lại cả câu, nhìn tranh và chữ xung quanh, rồi mới hỏi người lớn.",
+   "muc_tieu": [
+    "với 2 từ khó trong đoạn văn, đoán nghĩa bằng câu xung quanh, nói \"con đoán… vì…\", rồi kiểm với người lớn hoặc từ điển"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-08/"
+  },
+  {
    "id": "p4c/p3",
    "khoa": "p4c",
    "cap": 1,
@@ -1578,6 +1623,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p3/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p3/"
+  },
+  {
+   "id": "doc-b/doc-09",
+   "khoa": "doc-b",
+   "cap": 3,
+   "tieu_de": "Kể lại bằng 3 câu",
+   "mo_ta": "Sau khi đọc một truyện ngắn, con kể lại đúng 3 câu: đầu truyện, giữa truyện, cuối truyện.",
+   "muc_tieu": [
+    "kể lại 1 truyện bằng 3 câu đúng thứ tự đầu, giữa, cuối, mỗi câu có tên nhân vật"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-09/"
   },
   {
    "id": "p4c/p4",
@@ -1595,6 +1655,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p4/"
   },
   {
+   "id": "doc-c/doc-10",
+   "khoa": "doc-c",
+   "cap": 4,
+   "tieu_de": "Sách thông tin đọc khác truyện thế nào?",
+   "mo_ta": "Dùng mục lục, tiêu đề, chú thích để tìm nhanh một thông tin trong sách mà không đọc từ đầu.",
+   "muc_tieu": [
+    "tìm đúng 2 thông tin trong 1 cuốn sách thông tin trong 5 phút, và nói đã dùng mục lục, tiêu đề hay chú thích"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-10/"
+  },
+  {
    "id": "p4c/p5",
    "khoa": "p4c",
    "cap": 1,
@@ -1608,6 +1683,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p5/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p5/"
+  },
+  {
+   "id": "doc-c/doc-11",
+   "khoa": "doc-c",
+   "cap": 4,
+   "tieu_de": "Ý chính của đoạn là gì?",
+   "mo_ta": "Đọc một đoạn văn tự viết, gạch các chi tiết, rồi viết 1 câu nói ý chung của cả đoạn.",
+   "muc_tieu": [
+    "viết 1 câu ý chính cho 2 đoạn văn, câu đó bao được ít nhất 3 chi tiết trong đoạn"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-11/"
   },
   {
    "id": "p4c/p6",
@@ -1625,6 +1715,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p6/"
   },
   {
+   "id": "doc-c/doc-12",
+   "khoa": "doc-c",
+   "cap": 4,
+   "tieu_de": "Sự thật hay ý kiến?",
+   "mo_ta": "Đọc một tờ quảng cáo tự viết của tiệm bánh, xếp từng câu vào \"kiểm được\" (sự thật) hay \"người viết nghĩ\" (ý kiến).",
+   "muc_tieu": [
+    "xếp đúng 6/8 câu vào sự thật và ý kiến, và với 1 sự thật nói cách kiểm"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-12/"
+  },
+  {
    "id": "p4c/p7",
    "khoa": "p4c",
    "cap": 1,
@@ -1638,6 +1743,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p7/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p7/"
+  },
+  {
+   "id": "doc-c/doc-13",
+   "khoa": "doc-c",
+   "cap": 4,
+   "tieu_de": "Hai bài viết về cùng một chuyện",
+   "mo_ta": "Đọc hai đoạn tự viết của hai bạn kể về cùng một buổi hội thao, tìm điều giống, điều khác và vì sao khác.",
+   "muc_tieu": [
+    "lập bảng 2 điều giống, 2 điều khác giữa 2 bài, và nói 1 lý do vì sao hai bạn viết khác nhau"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-13/"
   },
   {
    "id": "p4c/p8",

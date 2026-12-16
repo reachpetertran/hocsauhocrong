@@ -19,8 +19,8 @@ giai_doan:
     ten_en: Reading and P4C
     bai: "5 bài mới (doc-01 đến doc-05) + 24 buổi P4C chuyển từ app (p1–p24)"
     bai_en: "5 new lessons (doc-01 to doc-05) + 24 P4C sessions moved from the app (p1–p24)"
-    moc: Đã đăng 29 bài. Chưa dạy thử
-    moc_en: 29 published. Not yet tried at home
+    moc: Đã đăng. Chưa dạy thử. Từ 17/12 thêm 8 bài đọc ở mục 14, nên số bên phải tính cả mạch
+    moc_en: Published. Not yet tried at home. From 17/12, 8 more reading lessons (item 14) are included in the count
   - so: 3
     mach: khoa-hoc
     ten: Khoa học bậc C
@@ -126,6 +126,17 @@ giai_doan:
     moc_en: Published, reviewed by Peter on 17/12/2026. Not yet tried at home
     dem_tu: 9
     dem_den: 16
+  - so: 14
+    mach: doc-p4c
+    ten: Đọc thêm bậc B và C
+    ten_en: More reading, levels B and C
+    bai: "8 bài mới: doc-06 đến doc-09 (đoán, hỏi, làm rõ từ khó, kể lại 3 câu), doc-10 đến doc-13 (sách thông tin, ý chính, sự thật hay ý kiến, hai bài cùng một chuyện)"
+    bai_en: "8 new lessons: doc-06 to doc-09 (predict, question, clarify hard words, retell in 3 sentences), doc-10 to doc-13 (information books, main idea, fact or opinion, two accounts)"
+    moc: Đã đăng 17/12/2026. Chưa dạy thử
+    moc_en: Published 17/12/2026. Not yet tried at home
+    tien_to: "doc-"
+    dem_tu: 6
+    dem_den: 13
 
 # Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
 khung:

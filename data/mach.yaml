@@ -330,6 +330,20 @@ mach:
         bai:
           - ["doc-04", "Nói dối để người khác vui có được không?", "Con nói \"con đồng ý / không đồng ý vì…\" và nêu được 1 cách nói thật mà vẫn tử tế", "Is it OK to lie to make someone happy?", "Say \"I agree / disagree because…\" and name 1 way to be honest and still kind"]
           - ["doc-05", "Bạn bè là gì?", "Con phân biệt 2 trường hợp, nói trường hợp nào giống bạn bè hơn và vì sao", "What is a friend?", "Tell 2 cases apart, saying which is more like a friend and why"]
+      - ten: "Đọc cùng con · Cấp 3 · Bốn việc của người đọc giỏi"
+        ten_en: "Reading together · Level 3 · Four things good readers do"
+        bai:
+          - [doc-06, "Đoán trước khi đọc", "Nói 1 lời đoán có \"vì…\" trước khi đọc, và sau khi đọc nói lời đoán đúng, sai hay đúng một phần", "Predict before you read", "Make 1 prediction with \"because…\" before reading, and afterwards say whether it was right, wrong or partly right"]
+          - [doc-07, "Hỏi trong khi đọc", "Đặt 3 câu hỏi trong lúc đọc, và với 1 câu chỉ ra chỗ trong truyện có câu trả lời (hoặc nói \"truyện không nói\")", "Ask questions while you read", "Ask 3 questions while reading, and for 1 of them point to where the story answers it (or say \"the story doesn't say\")"]
+          - [doc-08, "Gặp từ khó thì làm gì?", "Với 2 từ khó trong đoạn văn, đoán nghĩa bằng câu xung quanh, nói \"con đoán… vì…\", rồi kiểm với người lớn hoặc từ điển", "What do I do with a hard word?", "For 2 hard words in a passage, guess the meaning from the sentence around them, say \"I think… because…\", then check with an adult or a dictionary"]
+          - [doc-09, "Kể lại bằng 3 câu", "Kể lại 1 truyện bằng 3 câu đúng thứ tự đầu, giữa, cuối, mỗi câu có tên nhân vật", "Retell in 3 sentences", "Retell 1 story in 3 sentences in order (beginning, middle, end), each naming the character"]
+      - ten: "Đọc bậc C (lớp 4–5) · Cấp 4 · Sách thông tin, đọc có phán đoán"
+        ten_en: "Reading, level C (grades 4–5) · Level 4 · Information books, reading with judgement"
+        bai:
+          - [doc-10, "Sách thông tin đọc khác truyện thế nào?", "Tìm đúng 2 thông tin trong 1 cuốn sách thông tin trong 5 phút, và nói đã dùng mục lục, tiêu đề hay chú thích", "How is an information book read differently from a story?", "Find 2 facts in an information book within 5 minutes, and say whether you used the contents, headings or captions"]
+          - [doc-11, "Ý chính của đoạn là gì?", "Viết 1 câu ý chính cho 2 đoạn văn, câu đó bao được ít nhất 3 chi tiết trong đoạn", "What is the main idea of a paragraph?", "Write a 1-sentence main idea for 2 paragraphs, each covering at least 3 details"]
+          - [doc-12, "Sự thật hay ý kiến?", "Xếp đúng 6/8 câu vào sự thật và ý kiến, và với 1 sự thật nói cách kiểm", "Fact or opinion?", "Sort 6 of 8 sentences into fact and opinion, and for 1 fact say how to check it"]
+          - [doc-13, "Hai bài viết về cùng một chuyện", "Lập bảng 2 điều giống, 2 điều khác giữa 2 bài, và nói 1 lý do vì sao hai bạn viết khác nhau", "Two pieces about the same event", "Make a table of 2 similarities and 2 differences between the pieces, and give 1 reason why they differ"]
       - ten: "P4C · Cấp 1 · Nói \"con nghĩ… vì…\" (p1–p8)"
         ten_en: "P4C · Level 1 · Saying \"I think… because…\" (p1–p8)"
         bai:

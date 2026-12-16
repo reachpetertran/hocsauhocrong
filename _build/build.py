@@ -857,6 +857,7 @@ def build(out, preview):
                 if 'dem_tu' in g or 'dem_den' in g:
                     tu, den = g.get('dem_tu', 0), g.get('dem_den', 10 ** 6)
                     n = sum(1 for b in dang if b.mach == mc['slug'] and b.dang and b.lang == 'vi'
+                            and b.id.startswith(g.get('tien_to', ''))
                             and tu <= int(re.sub(r'\D', '', b.id) or 0) <= den)
                 else:
                     n = dem[mc['slug']]
