@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 48,
+ "so_bai": 54,
  "bai": [
   {
    "id": "toan-b/toan-01",
@@ -723,6 +723,96 @@
    "url": "https://hocsauhocrong.com/toan/toan-48/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-48/"
+  },
+  {
+   "id": "toan-c/toan-49",
+   "khoa": "toan-c",
+   "cap": 4,
+   "tieu_de": "Tủ quần áo nhà mình màu gì nhiều nhất?",
+   "mo_ta": "Đếm áo của cả nhà theo màu, ghi dãy số liệu, vẽ biểu đồ cột rồi đọc lại.",
+   "muc_tieu": [
+    "Thu số liệu áo theo màu, vẽ biểu đồ cột đúng tên trục và độ cao cột, trả lời đúng 3 câu hỏi đọc từ biểu đồ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-49/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-49/"
+  },
+  {
+   "id": "toan-c/toan-50",
+   "khoa": "toan-c",
+   "cap": 4,
+   "tieu_de": "Nắp chai rơi xuống: ngửa hay úp nhiều hơn?",
+   "mo_ta": "Tung nắp chai 40 lần, ghi số lần ngửa và úp, viết tỉ số so với tổng số lần tung.",
+   "muc_tieu": [
+    "Tung nắp chai 2 lượt 20 lần, ghi kiểm đếm đúng, viết tỉ số số lần ngửa so với tổng số lần tung, nói vì sao hai lượt ra khác nhau"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-50/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-50/"
+  },
+  {
+   "id": "toan-c/toan-51",
+   "khoa": "toan-c",
+   "cap": 4,
+   "tieu_de": "Hai chồng sách: biết tổng và hơn kém, mỗi chồng mấy quyển?",
+   "mo_ta": "Dựng lại bài toán tổng–hiệu bằng sách thật, rồi vẽ sơ đồ đoạn thẳng để thấy vì sao bớt phần hơn rồi chia đôi.",
+   "muc_tieu": [
+    "Dựng lại 2 bài tổng–hiệu bằng đồ thật, vẽ sơ đồ đoạn thẳng, giải thích bằng lời vì sao bớt phần hơn rồi chia đôi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-51/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-51/"
+  },
+  {
+   "id": "toan-c/toan-52",
+   "khoa": "toan-c",
+   "cap": 4,
+   "tieu_de": "Một ngày 24 giờ của con chia thế nào?",
+   "mo_ta": "Chia đĩa giấy thành 24 phần, tô thời gian của một ngày, rồi đọc biểu đồ hình quạt bằng phân số và phần trăm.",
+   "muc_tieu": [
+    "Vẽ biểu đồ hình quạt tròn cho một ngày của con trên đĩa 24 phần; đọc đúng phần nào chiếm 1/4, 1/2 ngày và nói 6 giờ là 25% của ngày"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-52/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-52/"
+  },
+  {
+   "id": "toan-c/toan-53",
+   "khoa": "toan-c",
+   "cap": 4,
+   "tieu_de": "Trên bản đồ 1 cm, ngoài đời bao xa?",
+   "mo_ta": "Vẽ phòng khách theo tỉ lệ 1 : 100, rồi đọc ngược bản đồ để tìm khoảng cách thật và đi đo kiểm.",
+   "muc_tieu": [
+    "Vẽ sơ đồ phòng theo tỉ lệ 1 : 100; đo 3 khoảng cách trên giấy, đổi ra mét thật bằng phép nhân, đi đo kiểm lệch dưới 30 cm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-53/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-53/"
+  },
+  {
+   "id": "toan-c/toan-54",
+   "khoa": "toan-c",
+   "cap": 4,
+   "tieu_de": "Chia 20 nắp chai theo tỉ số 2 : 3 thế nào?",
+   "mo_ta": "Xếp nắp chai thành các phần bằng nhau để hiểu bài toán tổng–tỉ và hiệu–tỉ, rồi vẽ sơ đồ.",
+   "muc_tieu": [
+    "Chia đồ thật theo tỉ số bằng cách xếp các phần bằng nhau; vẽ sơ đồ và làm đúng 1 bài tổng–tỉ, 1 bài hiệu–tỉ bằng đồ thật"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-54/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-54/"
   }
  ]
 }

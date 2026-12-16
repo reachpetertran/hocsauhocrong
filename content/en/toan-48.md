@@ -13,7 +13,7 @@ o_truong_goi_la: "vận tốc, quãng đường, thời gian (speed, distance, t
 nhay_cam: false
 chua_day_thu: true
 trang_thai: da_dang
-ban_goc: "toan-48 v1 (Vietnamese)"
+ban_goc: "toan-48 v2 (Vietnamese)"
 kiem_ngay: 2026-12-16
 ---
 
@@ -59,7 +59,7 @@ kiem_ngay: 2026-12-16
 
 **Little sibling joining in:** the toddler stands at the finish and claps (an adult holds them, out of the way).
 
-**Next:** end of Maths level C. Level D opens with negative numbers (toan-13).
+**Next:** end of level 3. Level 4 reads our own family data: bar charts (toan-49).
 
 ---
 

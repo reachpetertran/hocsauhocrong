@@ -61,7 +61,7 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Em nhỏ ngồi cùng:** em đứng ở vạch đích vỗ tay (người lớn giữ em, tránh va chạm).
 
-**Nối rộng:** hết Toán bậc C. Bậc D mở đầu bằng số âm (toan-13).
+**Nối rộng:** hết cấp 3. Cấp 4 đọc số liệu nhà mình: biểu đồ cột (toan-49).
 
 ---
 *Nguồn: Peter Tran soạn, có hỗ trợ của công cụ AI. Giấy phép CC BY-NC-SA 4.0. Tình trạng: chưa dạy thử.*
