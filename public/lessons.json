@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 279,
+ "so_bai": 284,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -138,6 +138,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-01/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-01/"
+  },
+  {
+   "id": "tvm/tt-01",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Toán học nghĩ thế nào: ví dụ, phản ví dụ, chứng minh",
+   "mo_ta": "Vài ví dụ đúng chưa đủ để nói \"luôn đúng\". Một phản ví dụ là đủ để nói \"không luôn đúng\". Đó là thói quen nghĩ đáng mang ra khỏi môn Toán.",
+   "muc_tieu": [
+    "Với 3 câu khẳng định \"mọi…\", tìm 1 phản ví dụ hoặc giải thích vì sao chưa tìm được"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-01/"
   },
   {
    "id": "tvm/tv-01",
@@ -290,6 +305,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-02/"
   },
   {
+   "id": "tvm/tt-02",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Hệ ghi số vị trí: phát minh nhỏ, tác dụng lớn",
+   "mo_ta": "Cùng chữ số 4 nhưng 4, 40, 400 khác nhau vì vị trí. Ý tưởng đó, cùng số 0 giữ chỗ, làm phép tính viết tay trở nên dễ.",
+   "muc_tieu": [
+    "Viết 1 số có số 0 ở giữa dưới dạng tổng các lũy thừa của 10, và giải thích số 0 làm việc gì"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-02/"
+  },
+  {
    "id": "tvm/tv-02",
    "khoa": "tvm",
    "cap": 5,
@@ -438,6 +468,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-03/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-03/"
+  },
+  {
+   "id": "tvm/tt-03",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Lập luận tỉ lệ: nhân công thức, so giá, đổi đơn vị",
+   "mo_ta": "Tỉ lệ là so sánh hai số; hai tỉ lệ bằng nhau gọi là tỉ lệ thức. Một công cụ dùng hằng ngày, từ nấu ăn tới so giá ở siêu thị.",
+   "muc_tieu": [
+    "Giải 2 bài tỉ lệ thức đời thường (nhân công thức, so giá theo đơn vị) và kiểm kết quả bằng ước lượng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-03/"
   },
   {
    "id": "tvm/tv-03",
@@ -590,6 +635,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-04/"
   },
   {
+   "id": "tvm/tt-04",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Tăng trưởng mũ: vì sao trực giác ta sai",
+   "mo_ta": "Lãi kép tính lãi trên cả lãi, nên số tiền tăng nhanh dần. Trực giác quen cộng đều, nên ta hay đánh giá thấp tăng trưởng mũ, cả khi vay lẫn khi tiết kiệm.",
+   "muc_tieu": [
+    "Tính giá trị một khoản tiền sau nhiều năm bằng công thức lãi kép và so với lãi đơn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-04/"
+  },
+  {
    "id": "tvm/tv-04",
    "khoa": "tvm",
    "cap": 5,
@@ -678,6 +738,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-05/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-05/"
+  },
+  {
+   "id": "tvm/tt-05",
+   "khoa": "tvm",
+   "cap": 7,
+   "tieu_de": "Xác suất: lý thuyết và thực nghiệm",
+   "mo_ta": "Tung đồng xu 10 lần có thể ra 7 mặt ngửa; tung 200 lần thì tỉ lệ gần một nửa hơn. Hai cách tính xác suất, và vì sao \"lần trước ra sấp thì lần này chắc ngửa\" là sai.",
+   "muc_tieu": [
+    "Tung đồng xu 50 lần, so xác suất thực nghiệm với xác suất lý thuyết, và giải thích ngụy biện con bạc"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tt-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tt-05/"
   },
   {
    "id": "tvm/tv-05",

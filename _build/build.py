@@ -33,7 +33,7 @@ NHAN = {'Đã xác nhận': 'xac-nhan', 'Verified': 'xac-nhan', 'Suy luận': 's
 TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', 'hoi-nguon'),
            ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan'), ('ch-', 'cach-hoc-cach-nghi'),
            ('tr-', 'cach-hoc-cach-nghi'), ('tl-', 'cach-hoc-cach-nghi'), ('hh-', 'cach-hoc-cach-nghi'), ('ks-', 'cach-hoc-cach-nghi'), ('tv-', 'cach-hoc-cach-nghi'),
-           ('ln-', 'cach-hoc-cach-nghi')]
+           ('ln-', 'cach-hoc-cach-nghi'), ('tt-', 'cach-hoc-cach-nghi')]
 CHCN = 'cach-hoc-cach-nghi'  # phần "Cách học, cách nghĩ" cho người lớn: bài ch-NN, URL /cach-hoc-cach-nghi/<id>/ và /en/how-to-learn/<id>/
 
 # Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
@@ -335,7 +335,7 @@ def build(out, preview):
     mon = data.get('mon_nguoi_lon', [])  # Thư viện môn: Triết học tr-, Tâm lý học tl-, Hoá học hh-, Khoa học ks-, Thiên văn tv-
     SLUG_MON = [('triet-hoc', 'philosophy'), ('tam-ly-hoc', 'psychology'), ('hoa-hoc', 'chemistry'),
                 ('vat-li-sinh-hoc', 'physics-biology'), ('thien-van-hoc', 'astronomy'),
-                ('lien-nganh', 'cross-subject')]
+                ('lien-nganh', 'cross-subject'), ('toan-hoc', 'mathematics')]
     MON_NAV.clear()
     for n, (sv, se) in zip(mon, SLUG_MON):
         n['duong_dan'] = (P['mon'][0] + sv + '/', P['mon'][1] + se + '/')
@@ -721,8 +721,8 @@ def build(out, preview):
                 k(f'{so_nl} bài nền: học sâu, học rộng, ghi chú, tự học, áp dụng vào đời sống.',
                   f'{so_nl} core articles: learning deep and wide, notes, self-study, everyday use.')),
                (P['mon'][en], k('Thư viện môn', 'Subject library'),
-                k(f'{so_mon} bài: Triết học, Tâm lý học, Hóa học, Vật lí và Sinh học, Thiên văn học, và Câu hỏi liên ngành.',
-                  f'{so_mon} articles: philosophy, psychology, chemistry, physics and biology, astronomy, and cross-subject questions.'))]
+                k(f'{so_mon} bài: Triết học, Tâm lý học, Hóa học, Vật lí và Sinh học, Thiên văn học, Câu hỏi liên ngành và Toán học.',
+                  f'{so_mon} articles: philosophy, psychology, chemistry, physics and biology, astronomy, cross-subject questions and mathematics.'))]
         s_ = (f'<h1>{k("Người lớn tự học", "For adults")}</h1><p class="lead">'
               + k('Cho bố mẹ, người đi làm và học sinh từ lớp 10. Mỗi bài 10 phút đọc, 15 phút thực hành, in vừa một trang A4, '
                   'có nguồn và nhãn mức chắc chắn.',
