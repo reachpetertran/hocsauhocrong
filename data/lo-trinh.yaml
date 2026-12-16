@@ -10,8 +10,8 @@ giai_doan:
     ten_en: Maths, level B
     bai: "12 bài mới (toan-01 đến toan-12)"
     bai_en: "12 new lessons (toan-01 to toan-12)"
-    moc: Trước tháng 9/2027
-    moc_en: Before September 2027
+    moc: Đã đăng. Chưa dạy thử
+    moc_en: Published. Not yet tried at home
     dem_den: 12
   - so: 2
     mach: doc-p4c
@@ -68,8 +68,8 @@ giai_doan:
     ten_en: Maths, levels D–E (grades 6–12)
     bai: "24 bài mới (toan-13 đến toan-36)"
     bai_en: "24 new lessons (toan-13 to toan-36)"
-    moc: Đang viết. Chưa dạy thử
-    moc_en: Being written. Not yet tried at home
+    moc: Đã đăng. Chưa dạy thử
+    moc_en: Published. Not yet tried at home
     dem_tu: 13
     dem_den: 36
   - so: 9
