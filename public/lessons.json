@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 83,
+ "so_bai": 95,
  "bai": [
   {
    "id": "doc-b/doc-01",
@@ -438,6 +438,186 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p24/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p24/"
+  },
+  {
+   "id": "kh-c/kh-01",
+   "khoa": "kh-c",
+   "cap": 1,
+   "tieu_de": "Đường biến đi đâu khi hoà vào nước?",
+   "mo_ta": "Cân cốc nước và đường trước và sau khi khuấy tan, nếm thử, rồi nói đường không mất mà tan vào nước.",
+   "muc_tieu": [
+    "Cân và ghi đúng 2 số trước và sau khi đường tan; nói được \"đường không mất, mà tan vào nước\" kèm 2 bằng chứng (số cân, vị ngọt)"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-01/"
+  },
+  {
+   "id": "kh-c/kh-02",
+   "khoa": "kh-c",
+   "cap": 1,
+   "tieu_de": "Cái gì tan, cái gì không, vì sao khó đoán?",
+   "mo_ta": "Đoán rồi thử 6 loại bột trong bếp, xếp vào 3 nhóm, và tìm ra vì sao nhìn bằng mắt thì khó đoán.",
+   "muc_tieu": [
+    "Đoán trước rồi thử 6 chất trong cùng một cách thử; xếp vào 3 nhóm tan hết, tan một phần, không tan; chỉ ra ít nhất 1 chất mình đoán sai"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-02/"
+  },
+  {
+   "id": "kh-c/kh-03",
+   "khoa": "kh-c",
+   "cap": 1,
+   "tieu_de": "Nước đá tan nhanh hơn ở đâu?",
+   "mo_ta": "Đặt 2 viên đá giống nhau lên khay inox và thớt, chỉ đổi một điều, rồi tìm ra vì sao kim loại sờ thấy lạnh mà làm đá tan nhanh.",
+   "muc_tieu": [
+    "Làm thí nghiệm chỉ đổi 1 yếu tố (mặt đặt đá), ghi kết quả sau 10 phút; nói được \"kim loại dẫn nhiệt tốt nên đá trên kim loại tan nhanh hơn\""
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-03/"
+  },
+  {
+   "id": "kh-c/kh-04",
+   "khoa": "kh-c",
+   "cap": 1,
+   "tieu_de": "Vật nặng có rơi nhanh hơn không?",
+   "mo_ta": "Thả cùng lúc chai đầy và chai rỗng, rồi tờ giấy phẳng và tờ giấy vo tròn; nghe tiếng chạm và tự sửa điều mình đoán.",
+   "muc_tieu": [
+    "Thả cùng lúc 2 cặp vật, mỗi cặp 3 lần, ghi kết quả; nói được lời đoán nào sai và sửa lại bằng 1 câu có \"vì\""
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-04/"
+  },
+  {
+   "id": "kh-c/kh-05",
+   "khoa": "kh-c",
+   "cap": 1,
+   "tieu_de": "Đẩy, kéo: ai thắng?",
+   "mo_ta": "Đẩy sách từ hai phía, dùng dây chun làm \"cân lực\" để kéo sách trên bàn và trên khăn, vẽ mũi tên lực và gặp ma sát.",
+   "muc_tieu": [
+    "Vẽ đúng mũi tên lực cho 2 tình huống (đứng yên, chuyển động); đo độ giãn dây chun ở 3 lần kéo; nói được \"trên khăn ma sát lớn hơn nên phải kéo mạnh hơn\""
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-05/"
+  },
+  {
+   "id": "kh-c/kh-06",
+   "khoa": "kh-c",
+   "cap": 1,
+   "tieu_de": "Mặt nào trơn nhất?",
+   "mo_ta": "Thả cùng một hộp từ cùng một dốc xuống 4 mặt sàn, đo quãng trượt 3 lần mỗi mặt, lập bảng và xếp thứ tự.",
+   "muc_tieu": [
+    "Đo quãng trượt trên 4 mặt, mỗi mặt 3 lần; lập bảng, lấy số ở giữa; xếp đúng 4 mặt từ trơn nhất đến nhám nhất"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-06/"
+  },
+  {
+   "id": "kh-c/kh-07",
+   "khoa": "kh-c",
+   "cap": 2,
+   "tieu_de": "Làm đèn sáng cần mấy dây?",
+   "mo_ta": "Nối pin AA với bóng đèn pin, tìm ra cần một vòng khép kín, rồi tự làm công tắc.",
+   "muc_tieu": [
+    "Lắp mạch pin AA, dây, bóng đèn cho đèn sáng; chỉ tay theo vòng khép kín từ một đầu pin qua đèn về đầu kia; nhìn 3 hình nối, chọn đúng hình đèn sáng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-07/"
+  },
+  {
+   "id": "kh-c/kh-08",
+   "khoa": "kh-c",
+   "cap": 2,
+   "tieu_de": "Cái gì cho điện đi qua?",
+   "mo_ta": "Dùng mạch đèn có chỗ hở để thử 8 vật trong nhà, xếp thành vật cho điện đi qua và vật không cho đi qua.",
+   "muc_tieu": [
+    "Đoán rồi thử 8 vật bằng mạch có chỗ hở; xếp đúng 2 nhóm; nêu điểm chung của nhóm cho điện đi qua (đều bằng kim loại)"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-08/"
+  },
+  {
+   "id": "kh-c/kh-09",
+   "khoa": "kh-c",
+   "cap": 2,
+   "tieu_de": "Tim đập bao nhiêu lần một phút?",
+   "mo_ta": "Tự bắt mạch, đếm 15 giây rồi nhân 4, đo lúc ngồi yên, ngay sau khi nhảy và sau khi nghỉ.",
+   "muc_tieu": [
+    "Tự tìm mạch ở cổ tay hoặc cổ; đếm 15 giây và nhân 4 ra nhịp mỗi phút; đo 3 lần (ngồi yên, sau khi nhảy, sau 3 phút nghỉ) và nói được vì sao số thay đổi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-09/"
+  },
+  {
+   "id": "kh-c/kh-10",
+   "khoa": "kh-c",
+   "cap": 2,
+   "tieu_de": "Phổi thổi ra được bao nhiêu hơi?",
+   "mo_ta": "Thổi một hơi vào chai nước úp ngược trong chậu, đọc vạch để biết mình thở ra được bao nhiêu, đo 2 lần và so sánh.",
+   "muc_tieu": [
+    "Kẻ vạch chai bằng cốc đong; đo lượng hơi thở ra một lần, 2 lần; đọc đúng vạch và nói 2 số chênh nhau bao nhiêu, vì sao"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-10/"
+  },
+  {
+   "id": "kh-c/kh-11",
+   "khoa": "kh-c",
+   "cap": 2,
+   "tieu_de": "Hạt đậu cần gì để nảy mầm?",
+   "mo_ta": "Gieo đậu xanh trong 3 hộp chỉ khác một điều (khô, ẩm sáng, ẩm tối), đếm hạt nảy mầm 7 ngày, và tìm ra hạt cần gì.",
+   "muc_tieu": [
+    "Bày 3 hộp chỉ khác 1 điều; ghi nhật ký 7 ngày (số hạt nảy mầm, mầm dài nhất); nói được hạt cần nước để nảy mầm, còn lúc mới nảy mầm thì chưa cần ánh sáng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-11/"
+  },
+  {
+   "id": "kh-c/kh-12",
+   "khoa": "kh-c",
+   "cap": 2,
+   "tieu_de": "Bánh mì để lâu có gì lạ?",
+   "mo_ta": "Quan sát 2 lát bánh mì (khô và ẩm) qua túi dán kín trong 5 ngày, vẽ và đếm đốm mốc, rồi nói nấm mốc cần gì.",
+   "muc_tieu": [
+    "Ghi 5 ngày quan sát qua túi kín (hình vẽ, số đốm, màu); nói được \"đốm đó là nấm mốc, mọc nhanh hơn ở chỗ ẩm\" và 1 cách giữ bánh lâu mốc"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-12/"
   },
   {
    "id": "toan-b/toan-01",

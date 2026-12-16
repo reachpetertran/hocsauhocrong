@@ -25,10 +25,10 @@ giai_doan:
     mach: khoa-hoc
     ten: Khoa học bậc C
     ten_en: Science, level C
-    bai: "12 bài mới"
-    bai_en: "12 new lessons"
-    moc: Bắt đầu trước tháng 9/2027
-    moc_en: Starts before September 2027
+    bai: "12 bài mới (kh-01 đến kh-12)"
+    bai_en: "12 new lessons (kh-01 to kh-12)"
+    moc: Đã đăng. Chưa dạy thử
+    moc_en: Published. Not yet tried at home
   - so: 4
     mach: hoi-nguon
     ten: Lịch sử hỏi nguồn bậc C
