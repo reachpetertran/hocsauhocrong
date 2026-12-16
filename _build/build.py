@@ -31,7 +31,8 @@ NHAN = {'Đã xác nhận': 'xac-nhan', 'Verified': 'xac-nhan', 'Suy luận': 's
         'Cần kiểm chứng': 'can-kiem-chung', 'To verify': 'can-kiem-chung',
         'Ví dụ giả định': 'suy-luan', 'Hypothetical example': 'suy-luan'}
 TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', 'hoi-nguon'),
-           ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan'), ('ch-', 'cach-hoc-cach-nghi')]
+           ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan'), ('ch-', 'cach-hoc-cach-nghi'),
+           ('tr-', 'cach-hoc-cach-nghi'), ('tl-', 'cach-hoc-cach-nghi'), ('hh-', 'cach-hoc-cach-nghi'), ('ks-', 'cach-hoc-cach-nghi')]
 CHCN = 'cach-hoc-cach-nghi'  # phần "Cách học, cách nghĩ" cho người lớn: bài ch-NN, URL /cach-hoc-cach-nghi/<id>/ và /en/how-to-learn/<id>/
 
 # Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
@@ -306,6 +307,7 @@ def the_mach(m, so_dang, en):
 def build(out, preview):
     data = yaml.safe_load(open(os.path.join(GOC, 'data', 'mach.yaml'), encoding='utf-8'))
     mach, nhom = data['mach'], data['nhom_nguoi_lon']
+    mon = data.get('mon_nguoi_lon', [])  # Thư viện môn: Triết học tr-, Tâm lý học tl-, Hoá học hh-, Khoa học ks-
     slug_en = {m['slug']: m['slug_en'] for m in mach}
     slug_en[CHCN] = 'how-to-learn'
     ds = doc_bai(slug_en)
@@ -526,11 +528,13 @@ def build(out, preview):
         def k(a, b_):
             return b_ if en else a
         s = (f'<h1>{k("Cách học, cách nghĩ", "How to learn, how to think")}</h1><p class="lead">'
-             + k('Cho người lớn và học sinh từ lớp 10. Mười sáu bài ngắn về cách học sâu, học rộng, ghi chú, tự học và dùng '
-                 'cách nghĩ đó trong đời sống. Bố mẹ học cách hỏi, cách nhớ, rồi dùng chính cách đó khi học cùng con.',
-                 'For adults and students from grade 10. Sixteen short articles on learning deep and wide, taking notes, '
-                 'studying on your own and using these ways of thinking in daily life. Parents learn how to ask and how to '
-                 'remember, then use the same methods with their children.') + '</p>')
+             + k('Cho người lớn và học sinh từ lớp 10. Mười sáu bài nền về cách học sâu, học rộng, ghi chú, tự học và dùng '
+                 'cách nghĩ đó trong đời sống, rồi thư viện "Đi sâu từng môn" để thấy mỗi ngành nghĩ theo cách riêng. '
+                 'Bố mẹ học cách hỏi, cách nhớ, rồi dùng chính cách đó khi học cùng con.',
+                 'For adults and students from grade 10. Sixteen core articles on learning deep and wide, taking notes, '
+                 'studying on your own and using these ways of thinking in daily life, plus a "Go deeper by subject" library '
+                 'showing how each field thinks in its own way. Parents learn how to ask and how to remember, then use the same '
+                 'methods with their children.') + '</p>')
         s += ('<div class="box"><p><strong>' + k('Mỗi bài có gì', 'What each article has') + '</strong></p><ul>'
               + k('<li>10 phút đọc, 15 phút thực hành, in vừa một trang A4.</li>'
                   '<li>Một mục tiêu đo được: bạn làm được gì sau bài.</li>'
@@ -545,6 +549,15 @@ def build(out, preview):
               + '</ul></div>')
         for i, n in enumerate(nhom, 1):
             s += (f'<h2 class="cap-h">{i}. {e(n["ten_en" if en else "ten"])}</h2>' + ds_nhom(n, en))
+        if mon:
+            s += ('<h2>' + k('Đi sâu từng môn', 'Go deeper by subject') + '</h2><p>'
+                  + k('Mỗi môn mở bằng một bài cổng về cách nghĩ riêng của môn, rồi đến các ý lớn, viết dần theo đợt. '
+                      'Tên bài chưa có link là bài dự kiến.',
+                      'Each subject opens with a gateway article on how that field thinks, followed by its big ideas, written in '
+                      'batches. Titles without a link are planned.') + '</p>')
+            for i, n in enumerate(mon, 1):
+                s += (f'<h3 class="cap-h">{e(n["ten_en" if en else "ten"])}</h3>'
+                      f'<p class="small muted">{e(n["y_en" if en else "y"])}</p>' + ds_nhom(n, en))
         s += ('<h2>' + k('Chủ đề ở trang anh em', 'Topics on sister sites') + '</h2><ul>'
               + k('<li>Kỹ năng nghề, họp, làm việc nhóm: <a href="https://kynanglamviec.com">kynanglamviec.com</a></li>'
                   '<li>Căng thẳng, trì hoãn, sức khoẻ tinh thần: <a href="https://tamhonkhoe.com">tamhonkhoe.com</a></li>'
@@ -558,8 +571,8 @@ def build(out, preview):
                                                     'Articles not yet field-tested say so. Each article lists its sources at the end.') + '</p>')
         return s
     hai('chcn', ('Cách học, cách nghĩ', 'How to learn, how to think'),
-        ('Mười sáu bài ngắn về học sâu, học rộng, ghi chú, tự học suốt đời và áp dụng vào đời sống, cho người lớn và học sinh lớn.',
-         'Sixteen short articles on learning deep and wide, note-taking, lifelong self-study and everyday use, for adults and older students.'),
+        ('Bài ngắn về học sâu, học rộng, ghi chú, tự học suốt đời, áp dụng vào đời sống, và thư viện từng môn: Triết học, Tâm lý học, Hóa học, Vật lí, Sinh học.',
+         'Short articles on learning deep and wide, note-taking, lifelong self-study and everyday use, plus a library by subject: philosophy, psychology, chemistry, physics, biology.'),
         (trang_chcn(False), trang_chcn(True)))
 
     # Lộ trình: kế hoạch tổng thể (data/lo-trinh.yaml)
@@ -651,14 +664,26 @@ def build(out, preview):
         s += (f'<h2 class="lt-mach"><span class="so">{g6.get("so", 6)}</span> <a href="{P["chcn"][en]}">'
               f'{k("Cách học, cách nghĩ", "How to learn, how to think")}</a></h2>'
               f'<p class="small muted">{k("Người lớn, học sinh từ lớp 10", "Adults, students from grade 10")} · {e(g6.get(k("bai", "bai_en"), ""))}</p>'
-              '<p>' + k('Phần cho người lớn, gồm 4 nhóm, mỗi nhóm 4 bài. Nghiên cứu riêng cho phần này làm ngày 16/12/2026.',
-                        'The adult part, in 4 groups of 4 articles. Its own research was done on 16 December 2026.') + '</p>')
+              '<p>' + k('Phần cho người lớn: 16 bài nền (4 nhóm × 4 bài) và thư viện "Đi sâu từng môn" (Triết học, Tâm lý học, Hóa học, '
+                        'Vật lí và Sinh học), mỗi môn một bài cổng và các ý lớn. Nghiên cứu riêng cho phần này làm ngày 16/12/2026.',
+                        'The adult part: 16 core articles (4 groups × 4) and a "Go deeper by subject" library (philosophy, psychology, '
+                        'chemistry, physics and biology), each with a gateway article and its big ideas. Its own research was done on '
+                        '16 December 2026.') + '</p>')
         if CHCN in khung:
             s += khoi_khung(khung[CHCN], en)
         s += ('<details class="lt-ds"><summary>' + k(f'Danh sách {sum(len(n.get("bai", [])) for n in nhom)} bài',
                                                     f'List of {sum(len(n.get("bai", [])) for n in nhom)} articles') + '</summary>'
               + ''.join(f'<h3 class="cap-h">{i}. {e(n["ten_en" if en else "ten"])}</h3>' + ds_nhom(n, en) for i, n in enumerate(nhom, 1))
               + '</details>')
+        if mon:
+            n_mon = sum(len(n.get('bai', [])) for n in mon)
+            d_mon = sum(1 for n in mon for x in n.get('bai', []) if theo_id.get(('vi', x[0])))
+            s += ('<details class="lt-ds"><summary>' + k(f'Đi sâu từng môn: {d_mon}/{n_mon} bài đã đăng',
+                                                        f'Go deeper by subject: {d_mon} of {n_mon} articles published') + '</summary>'
+                  + ''.join(f'<h3 class="cap-h">{e(n["ten_en" if en else "ten"])}</h3>' + ds_nhom(n, en) for n in mon)
+                  + '<p class="small muted">' + k('Một số bài về chủ đề nhạy cảm được đọc duyệt riêng trước khi ghi tên lên đây.',
+                                                  'A few articles on sensitive topics are reviewed separately before being listed here.')
+                  + '</p></details>')
         s += (f'<h2 class="lt-mach"><span class="so">9–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
               + k('<li>Khoa học bậc D–E: đủ 24 bài (kh-13 đến kh-36) đã đăng, ghi ở mục 3, chưa dạy thử.</li>'
                   '<li>Lịch sử bậc D–E: đã đăng 20 bài (su-11 đến su-30), ghi ở mục 4. Chưa dạy thử.</li>',

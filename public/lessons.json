@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 173,
+ "so_bai": 185,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -65,6 +65,66 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-13/"
   },
   {
+   "id": "tvm/hh-01",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Hóa học nghĩ ở ba tầng",
+   "mo_ta": "Bài cổng của môn Hóa học: thấy được (vĩ mô), hạt quá nhỏ để thấy, và ký hiệu. Hóa học khó vì phải đi lại giữa ba tầng cùng lúc.",
+   "muc_tieu": [
+    "Mô tả 1 hiện tượng trong bếp ở đủ 3 tầng (thấy gì, hạt làm gì, viết bằng ký hiệu gì) và chỉ ra tầng mình yếu nhất"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-01/"
+  },
+  {
+   "id": "tvm/ks-01",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Khoa học nghĩ bằng mô hình, dự đoán và thí nghiệm công bằng",
+   "mo_ta": "Bài cổng của Vật lí và Sinh học: mô hình tốt nhất hiện có, dự đoán trước khi làm, và thí nghiệm chỉ đổi một yếu tố.",
+   "muc_tieu": [
+    "Thiết kế và làm 1 thí nghiệm công bằng ở nhà: ghi dự đoán trước, chỉ đổi 1 yếu tố, giữ nguyên ít nhất 3 yếu tố, ghi kết quả sau 5 ngày"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-01/"
+  },
+  {
+   "id": "tvm/tl-01",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Tâm lý học là khoa học: bốn câu hỏi trước một tin \"tâm lý\"",
+   "mo_ta": "Bài cổng của môn Tâm lý học: đo cái gì, so với nhóm nào, đã lặp lại chưa, lớn cỡ nào. Bốn câu này lọc được phần lớn tin tâm lý trên mạng.",
+   "muc_tieu": [
+    "Với 1 tin tâm lý trên mạng, trả lời đủ 4 câu hỏi (đo gì, so với ai, lặp lại chưa, lớn cỡ nào) và xếp tin vào 1 trong 3 mức tin"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-01/"
+  },
+  {
+   "id": "tvm/tr-01",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Triết học hỏi gì, và hỏi thế nào?",
+   "mo_ta": "Bài cổng của môn Triết học: tách một câu nói thành mệnh đề rõ nghĩa, tìm lý do ủng hộ và phản bác mạnh nhất, rồi kết luận có mức độ.",
+   "muc_tieu": [
+    "Với một câu nói phổ biến, viết lại thành 1 mệnh đề rõ nghĩa, nêu 1 lý do ủng hộ và 1 phản ví dụ mạnh nhất"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-01/"
+  },
+  {
    "id": "chcn/ch-02",
    "khoa": "chcn",
    "cap": 1,
@@ -123,6 +183,36 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-14/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-14/"
+  },
+  {
+   "id": "tvm/hh-02",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Ba tầng của một cốc nước: tan, bay hơi, đông đá",
+   "mo_ta": "Ba hiện tượng quen trong nhà, mỗi hiện tượng giải thích đủ ba tầng. Tập nói \"hạt làm gì\" trước khi viết công thức.",
+   "muc_tieu": [
+    "Giải thích 3 hiện tượng (tan, bay hơi, đông đá) bằng bảng 3 tầng, đúng ít nhất 8/9 ô, kể cả 1 câu dự đoán kiểm được"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-02/"
+  },
+  {
+   "id": "tvm/tr-02",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Tách một lập luận thành tiền đề và kết luận",
+   "mo_ta": "Viết lập luận thành sơ đồ: các tiền đề, kết luận, và tiền đề ẩn. Rồi hỏi hai câu riêng: có hợp lệ không, tiền đề có đúng không.",
+   "muc_tieu": [
+    "Tách 1 bài đăng hoặc quảng cáo thành tiền đề, kết luận và 1 tiền đề ẩn; chấm riêng \"hợp lệ\" và \"tiền đề đúng\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-02/"
   },
   {
    "id": "chcn/ch-03",
@@ -185,6 +275,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-15/"
   },
   {
+   "id": "tvm/tl-03",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Vì sao nhiều thí nghiệm tâm lý nổi tiếng không lặp lại được?",
+   "mo_ta": "Mẫu nhỏ, chỉ đăng kết quả \"đẹp\", phân tích nhiều cách rồi chọn cách ra kết quả. Biết ba lý do này để đọc tin tâm lý tỉnh táo hơn.",
+   "muc_tieu": [
+    "Nêu được 3 lý do một kết quả không lặp lại, và với 1 hiệu ứng nổi tiếng, tìm xem đã có nghiên cứu lặp lại lớn chưa"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-03/"
+  },
+  {
    "id": "chcn/ch-04",
    "khoa": "chcn",
    "cap": 1,
@@ -243,6 +348,81 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-16/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-16/"
+  },
+  {
+   "id": "tvm/ks-04",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Vì sao vật không cần lực để tiếp tục chạy?",
+   "mo_ta": "Trực giác bảo \"muốn chạy phải đẩy\". Newton bảo vật cứ chạy thẳng đều nếu không có lực làm thay đổi. Ma sát mới là thứ làm vật dừng.",
+   "muc_tieu": [
+    "Lăn 1 quả bóng trên 3 mặt sàn, ghi quãng đường, và giải thích kết quả bằng ma sát chứ không bằng \"hết lực\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-04/"
+  },
+  {
+   "id": "tvm/tl-06",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Trí nhớ không phải máy quay",
+   "mo_ta": "Mỗi lần nhớ lại, ta dựng lại câu chuyện và có thể thêm, bớt. Một từ trong câu hỏi cũng đổi được điều ta \"nhớ\".",
+   "muc_tieu": [
+    "Cùng 1 người thân viết riêng về 1 sự việc chung, so 2 bản và đếm số chi tiết khác nhau; viết 1 câu hỏi mở không gợi ý"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-06/"
+  },
+  {
+   "id": "tvm/tr-08",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Ba cách nghĩ về đúng sai",
+   "mo_ta": "Cùng một tình huống, xét theo hệ quả, theo bổn phận và theo phẩm chất. Không chọn hộ người đọc; chỉ giúp thấy mỗi cách hỏi gì.",
+   "muc_tieu": [
+    "Phân tích 1 tình huống khó trong đời mình theo 3 cách nghĩ, mỗi cách 1 câu, và nêu 1 điểm mạnh, 1 điểm yếu của mỗi cách"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-08/"
+  },
+  {
+   "id": "tvm/ks-09",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Cây lớn lên từ không khí",
+   "mo_ta": "Phần lớn khối lượng khô của cây đến từ khí CO₂ trong không khí, không phải từ đất. Thí nghiệm cây liễu 5 năm của van Helmont là manh mối đầu tiên.",
+   "muc_tieu": [
+    "Giải thích bằng 3 câu vì sao đất trong chậu gần như không vơi khi cây lớn, dùng số liệu van Helmont và chữ \"quang hợp\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-09/"
+  },
+  {
+   "id": "tvm/hh-13",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Tự nhiên không có nghĩa là an toàn, hóa học không có nghĩa là độc",
+   "mo_ta": "Mọi thứ đều là chất hóa học. Độc hay không tùy chất, liều và cách tiếp xúc, không tùy chữ \"tự nhiên\" trên nhãn.",
+   "muc_tieu": [
+    "Viết lại 3 câu quảng cáo \"tự nhiên, không hóa chất\" thành câu kiểm chứng được (chất gì, liều bao nhiêu, bằng chứng đâu)"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-13/"
   },
   {
    "id": "cd-c/cd-01",

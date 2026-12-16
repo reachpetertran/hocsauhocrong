@@ -49,10 +49,10 @@ giai_doan:
     moc_en: Published, each lesson reviewed by Peter on 16/12/2026. Not yet tried at home
   - so: 6
     mach: cach-hoc-cach-nghi
-    ten: "Cách học, cách nghĩ (4 nhóm)"
-    ten_en: "How to learn, how to think (4 groups)"
-    bai: "16 bài (ch-01 đến ch-16), 4 nhóm × 4 bài"
-    bai_en: "16 articles (ch-01 to ch-16), 4 groups × 4"
+    ten: "Cách học, cách nghĩ (4 nhóm + thư viện môn)"
+    ten_en: "How to learn, how to think (4 groups + subject library)"
+    bai: "16 bài nền (ch-01 đến ch-16) + thư viện 4 môn: 12 bài đầu đã đăng 16/12/2026 (tr-, tl-, hh-, ks-)"
+    bai_en: "16 core articles (ch-01 to ch-16) + a 4-subject library: first 12 published 16/12/2026 (tr-, tl-, hh-, ks-)"
     moc: Đã đăng 16/12/2026. Chưa thử áp dụng
     moc_en: Published 16/12/2026. Not yet field-tested
   - so: 7
@@ -184,12 +184,14 @@ khung:
       - "Tự kiểm tra: phân tích gộp 118 bài, 272 hiệu ứng, g = 0,61 so với các cách khác (Adesope và cộng sự 2017). Giãn cách: khoảng ôn tốt nhất khoảng 20–40% thời gian đến lúc thi nếu thi sau 1 tuần, 5–10% nếu sau 1 năm (Cepeda và cộng sự 2008)."
       - "Phong cách học: chưa có cơ sở bằng chứng đủ để dùng (Pashler và cộng sự 2008). Ghi tay hay gõ máy: lặp lại thí nghiệm không thấy khác biệt rõ (Urry và cộng sự 2021)."
       - "Áp dụng: kế hoạch Nếu–Thì (Gollwitzer và Sheeran 2006, 94 nghiên cứu, d = 0,65); rút kinh nghiệm sau khi làm (Tannenbaum và Cerasoli 2013, khoảng 25%). Phần lớn nghiên cứu làm với học sinh, sinh viên hoặc trong tổ chức; dùng ở gia đình là suy luận."
+      - "Thư viện môn: mỗi môn có \"câu hỏi gốc\" riêng. Dạy tư duy phản biện gắn với nội dung môn cho tác dụng lớn hơn dạy chung (g = 0,57 so với 0,30; Abrami và cộng sự 2015). Khung ý lớn của khoa học theo Harlen 2010; Hóa học theo ba tầng của Johnstone; Tâm lý học đặt chuyện tái lập lên sớm (Open Science Collaboration 2015: 97% bản gốc có ý nghĩa thống kê, 36% bản làm lại)."
     y_en:
       - "Review of 10 study techniques (Dunlosky et al. 2013): practice testing and distributed practice rated high utility; self-explanation, elaborative interrogation and interleaving moderate; rereading, highlighting and summarising low."
       - "IES 2007 practice guide (Organizing Instruction and Study): space learning over time, interleave worked examples with problems, combine graphics with words (moderate evidence); use quizzes to re-expose content and ask deep explanatory questions (strong evidence)."
       - "Self-testing: meta-analysis of 118 articles, 272 effects, g = 0.61 versus other conditions (Adesope et al. 2017). Spacing: the best review gap is about 20–40% of the time to the test for a 1-week test, 5–10% for a 1-year test (Cepeda et al. 2008)."
       - "Learning styles: no adequate evidence base for using them (Pashler et al. 2008). Longhand vs laptop notes: a replication found no clear difference (Urry et al. 2021)."
       - "Application: If–Then plans (Gollwitzer and Sheeran 2006, 94 studies, d = 0.65); debriefs after action (Tannenbaum and Cerasoli 2013, about 25%). Most studies involve students or organisations; use at home is an inference."
+      - "Subject library: each field has its own root question. Critical thinking taught within subject content works better than generic teaching (g = 0.57 vs 0.30; Abrami et al. 2015). Science big ideas follow Harlen 2010; chemistry follows Johnstone's three levels; psychology puts replication early (Open Science Collaboration 2015: 97% of originals significant, 36% of replications)."
     nguon:
       - ["Dunlosky và cộng sự 2013", "https://doi.org/10.1177/1529100612453266"]
       - ["IES Practice Guide 2007-2004", "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf"]
