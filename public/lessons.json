@@ -2,8 +2,248 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 113,
+ "so_bai": 129,
  "bai": [
+  {
+   "id": "chcn/ch-01",
+   "khoa": "chcn",
+   "cap": 1,
+   "tieu_de": "Hiểu khác thuộc ở đâu?",
+   "mo_ta": "Tự giải thích \"vì sao\" khi đọc, rồi nói lại bằng lời mình để thấy chỗ mình chỉ thuộc mà chưa hiểu.",
+   "muc_tieu": [
+    "Giải thích một khái niệm hoặc quy trình trong 3 phút không nhìn tài liệu, và chỉ ra ít nhất 1 câu \"vì sao\" mình chưa trả lời được"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-01/"
+  },
+  {
+   "id": "chcn/ch-05",
+   "khoa": "chcn",
+   "cap": 2,
+   "tieu_de": "Một câu hỏi, ba môn trả lời",
+   "mo_ta": "Nhìn một câu hỏi đời thường qua ba lăng kính môn học, rồi chọn một lăng kính để đào sâu có nguồn.",
+   "muc_tieu": [
+    "Viết 3 câu hỏi con từ 3 môn cho một câu hỏi đời thường, và trả lời sâu 1 câu có ghi nguồn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-05/"
+  },
+  {
+   "id": "chcn/ch-09",
+   "khoa": "chcn",
+   "cap": 3,
+   "tieu_de": "Ghi chú bằng lời của mình",
+   "mo_ta": "Viết tay hay gõ máy không phải điều quan trọng nhất. Quan trọng là viết lại bằng lời mình và dùng ghi chú để tự hỏi.",
+   "muc_tieu": [
+    "Ghi một buổi học/họp theo khuôn 3 phần (ghi chú, 3 câu hỏi, tóm tắt 2 câu), hôm sau trả lời đúng ít nhất 2/3 câu hỏi mà không nhìn ghi chú"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-09/"
+  },
+  {
+   "id": "chcn/ch-13",
+   "khoa": "chcn",
+   "cap": 4,
+   "tieu_de": "Ra quyết định khi thiếu thông tin: thử nghĩ ngược",
+   "mo_ta": "Trước khi chốt, viết ba lý do vì sao điều ngược lại có thể đúng, và một tín hiệu sẽ làm mình đổi ý.",
+   "muc_tieu": [
+    "Với một quyết định đang cân nhắc, viết ít nhất 3 lý do cho phương án ngược lại và 1 \"tín hiệu đổi ý\" đo được"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-13/"
+  },
+  {
+   "id": "chcn/ch-02",
+   "khoa": "chcn",
+   "cap": 1,
+   "tieu_de": "Tự kiểm tra thay vì đọc lại",
+   "mo_ta": "Gấp sách, viết ra mọi điều còn nhớ, rồi mới mở ra so. Cách này giúp nhớ lâu hơn đọc lại, dù lúc làm thấy khó hơn.",
+   "muc_tieu": [
+    "Làm 3 lượt \"gấp sách, viết ra, so lại\" trong 1 tuần cho cùng một chủ đề, và ghi số ý nhớ đúng mỗi lượt"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-02/"
+  },
+  {
+   "id": "chcn/ch-06",
+   "khoa": "chcn",
+   "cap": 2,
+   "tieu_de": "Mượn ý từ ngành khác mà không hiểu sai",
+   "mo_ta": "Phép so sánh giúp hiểu nhanh nhưng dễ dẫn sai. Lập bảng: giống ở đâu, khác ở đâu, chỗ nào phép so sánh gãy.",
+   "muc_tieu": [
+    "Với một phép so sánh mình hay dùng, chỉ ra 2 điểm giống, 2 điểm khác và 1 chỗ phép so sánh gãy"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-06/"
+  },
+  {
+   "id": "chcn/ch-10",
+   "khoa": "chcn",
+   "cap": 3,
+   "tieu_de": "Ôn giãn cách bằng sổ giấy",
+   "mo_ta": "Ôn rải ra nhiều lần nhớ lâu hơn ôn dồn một lần. Một cuốn sổ chia 4 ô là đủ, không cần ứng dụng.",
+   "muc_tieu": [
+    "Lập sổ 4 ô với 20 thẻ, ôn ít nhất 5 buổi trong 2 tuần, và ghi số thẻ lên được ô 3"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-10/"
+  },
+  {
+   "id": "chcn/ch-14",
+   "khoa": "chcn",
+   "cap": 4,
+   "tieu_de": "Viết ra lý do trước, xem lại sau",
+   "mo_ta": "Sổ dự đoán: ghi điều mình nghĩ sẽ xảy ra, chắc bao nhiêu phần trăm, vì sao. Một tháng sau đối chiếu để biết mình hay chắc quá hay chưa đủ chắc.",
+   "muc_tieu": [
+    "Ghi 5 dự đoán có phần trăm và lý do, sau 1 tháng đối chiếu và đếm tỉ lệ trúng ở mỗi mức chắc chắn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-14/"
+  },
+  {
+   "id": "chcn/ch-03",
+   "khoa": "chcn",
+   "cap": 1,
+   "tieu_de": "Tách điều biết, điều đoán, điều chưa biết",
+   "mo_ta": "Chấm mức hiểu, thử giải thích từng bước, chấm lại. Rồi chia các câu khẳng định vào ba cột: biết có nguồn, đoán, chưa biết.",
+   "muc_tieu": [
+    "Chấm mức hiểu trước và sau khi giải thích một cơ chế; xếp 10 câu khẳng định vào 3 cột Biết (có nguồn) / Đoán / Chưa biết"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-03/"
+  },
+  {
+   "id": "chcn/ch-07",
+   "khoa": "chcn",
+   "cap": 2,
+   "tieu_de": "Rộng đến đâu thì đủ?",
+   "mo_ta": "Kiến thức nền rộng giúp đọc hiểu và học cái mới. Vẽ hình chữ T của mình: một mảng sâu, vài mảng rộng vừa đủ.",
+   "muc_tieu": [
+    "Vẽ hình chữ T với 1 mảng sâu và 5 mảng rộng, chọn 1 tài liệu nhập môn cho 1 mảng rộng và đọc xong trong tháng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-07/"
+  },
+  {
+   "id": "chcn/ch-11",
+   "khoa": "chcn",
+   "cap": 3,
+   "tieu_de": "Lịch tự học cho người bận",
+   "mo_ta": "Không cần nhiều giờ trống. Gắn 10–20 phút học vào một việc đã có sẵn trong ngày bằng câu \"Nếu–Thì\", và có sẵn phương án khi lỡ.",
+   "muc_tieu": [
+    "Viết 3 kế hoạch \"Nếu–Thì\" và 1 phương án dự phòng; trong 2 tuần học ít nhất 4 buổi mỗi tuần và đánh dấu lên lịch"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-11/"
+  },
+  {
+   "id": "chcn/ch-15",
+   "khoa": "chcn",
+   "cap": 4,
+   "tieu_de": "Học cùng con 20 phút mỗi tối",
+   "mo_ta": "Dùng chính các cách ở phần này khi học cùng con: hỏi nhớ lại trước, để con đoán và giải thích, quay lại ý cũ sau vài ngày.",
+   "muc_tieu": [
+    "Trong 1 tuần làm 3 buổi 20 phút, mỗi buổi mở đầu bằng 2 câu nhớ lại, và ghi 1 điều con tự giải thích được"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-15/"
+  },
+  {
+   "id": "chcn/ch-04",
+   "khoa": "chcn",
+   "cap": 1,
+   "tieu_de": "\"Phong cách học\" có thật không?",
+   "mo_ta": "Ý \"người học bằng mắt, người học bằng tai\" chưa có bằng chứng tốt. Chọn cách học theo nội dung, không theo kiểu người.",
+   "muc_tieu": [
+    "Nói được thí nghiệm nào cần có để chứng minh \"phong cách học\", và chọn cách học hợp nội dung cho 3 việc mình đang học"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-04/"
+  },
+  {
+   "id": "chcn/ch-08",
+   "khoa": "chcn",
+   "cap": 2,
+   "tieu_de": "Đọc tỉ lệ phần trăm cho đúng: đổi ra số người",
+   "mo_ta": "Câu hỏi xác suất khó với phần trăm nhưng dễ hơn khi đổi ra \"trong 1 000 trường hợp\". Một công cụ dùng được ở mọi ngành.",
+   "muc_tieu": [
+    "Từ ba con số (tỉ lệ gốc, tỉ lệ bắt đúng, tỉ lệ báo nhầm), vẽ cây 1 000 trường hợp và tính đúng tỉ lệ \"báo động là thật\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-08/"
+  },
+  {
+   "id": "chcn/ch-12",
+   "khoa": "chcn",
+   "cap": 3,
+   "tieu_de": "Học kỹ năng mới từ ví dụ đã giải",
+   "mo_ta": "Khi mới học, xen một ví dụ giải sẵn với một bài tự làm. Thạo dần thì bỏ bớt bước có sẵn.",
+   "muc_tieu": [
+    "Làm 4 cặp \"ví dụ – bài tương tự\" cho một kỹ năng mới, rồi tự giải đúng 1 bài mới không nhìn ví dụ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-12/"
+  },
+  {
+   "id": "chcn/ch-16",
+   "khoa": "chcn",
+   "cap": 4,
+   "tieu_de": "Học từ việc vừa xảy ra: 4 câu hỏi sau mỗi lần làm",
+   "mo_ta": "Sau một việc quan trọng, ngồi 10 phút với 4 câu hỏi. Kết luận phải là một việc cụ thể cho lần sau, không phải \"cố gắng hơn\".",
+   "muc_tieu": [
+    "Sau 1 sự việc trong tuần, trả lời 4 câu hỏi và viết 1 thay đổi cụ thể; lần sau làm việc đó, kiểm tra đã áp dụng chưa"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ch-16/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-16/"
+  },
   {
    "id": "cd-c/cd-01",
    "khoa": "cd-c",

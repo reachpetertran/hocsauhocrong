@@ -46,12 +46,13 @@ giai_doan:
     moc: Đã đăng, Peter duyệt từng bài 16/12/2026. Chưa dạy thử
     moc_en: Published, each lesson reviewed by Peter on 16/12/2026. Not yet tried at home
   - so: 6
+    mach: cach-hoc-cach-nghi
     ten: "Cách học, cách nghĩ (4 nhóm)"
     ten_en: "How to learn, how to think (4 groups)"
-    bai: "Chưa định số bài"
-    bai_en: "Number of articles not set"
-    moc: Sau khi có nghiên cứu riêng cho người lớn
-    moc_en: After separate research for adults
+    bai: "16 bài (ch-01 đến ch-16), 4 nhóm × 4 bài"
+    bai_en: "16 articles (ch-01 to ch-16), 4 groups × 4"
+    moc: Đã đăng 16/12/2026. Chưa thử áp dụng
+    moc_en: Published 16/12/2026. Not yet field-tested
   - so: 7
     mach: toan
     ten: Toán bậc C (lớp 4–5)
@@ -166,4 +167,22 @@ khung:
       - "We found no strong trials of civic education in primary school, so this strand comes last."
     nguon:
       - ["Luật Trẻ em, văn bản hợp nhất 108/VBHN-VPQH (chinhphu.vn)", "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/108-vbhn-vpqh.pdf"]
-
+  - mach: cach-hoc-cach-nghi
+    y:
+      - "Tổng quan 10 cách học (Dunlosky và cộng sự 2013): tự kiểm tra và ôn giãn cách được xếp tác dụng cao; tự giải thích, hỏi vì sao, ôn xen kẽ ở mức trung bình; đọc lại, tô đậm, tóm tắt ở mức thấp."
+      - "Hướng dẫn IES 2007 (Organizing Instruction and Study): rải việc học theo thời gian, xen ví dụ giải sẵn với bài tự làm, kết hợp hình với lời (bằng chứng trung bình); dùng câu hỏi để ôn và hỏi câu giải thích sâu (bằng chứng mạnh)."
+      - "Tự kiểm tra: phân tích gộp 118 bài, 272 hiệu ứng, g = 0,61 so với các cách khác (Adesope và cộng sự 2017). Giãn cách: khoảng ôn tốt nhất khoảng 20–40% thời gian đến lúc thi nếu thi sau 1 tuần, 5–10% nếu sau 1 năm (Cepeda và cộng sự 2008)."
+      - "Phong cách học: chưa có cơ sở bằng chứng đủ để dùng (Pashler và cộng sự 2008). Ghi tay hay gõ máy: lặp lại thí nghiệm không thấy khác biệt rõ (Urry và cộng sự 2021)."
+      - "Áp dụng: kế hoạch Nếu–Thì (Gollwitzer và Sheeran 2006, 94 nghiên cứu, d = 0,65); rút kinh nghiệm sau khi làm (Tannenbaum và Cerasoli 2013, khoảng 25%). Phần lớn nghiên cứu làm với học sinh, sinh viên hoặc trong tổ chức; dùng ở gia đình là suy luận."
+    y_en:
+      - "Review of 10 study techniques (Dunlosky et al. 2013): practice testing and distributed practice rated high utility; self-explanation, elaborative interrogation and interleaving moderate; rereading, highlighting and summarising low."
+      - "IES 2007 practice guide (Organizing Instruction and Study): space learning over time, interleave worked examples with problems, combine graphics with words (moderate evidence); use quizzes to re-expose content and ask deep explanatory questions (strong evidence)."
+      - "Self-testing: meta-analysis of 118 articles, 272 effects, g = 0.61 versus other conditions (Adesope et al. 2017). Spacing: the best review gap is about 20–40% of the time to the test for a 1-week test, 5–10% for a 1-year test (Cepeda et al. 2008)."
+      - "Learning styles: no adequate evidence base for using them (Pashler et al. 2008). Longhand vs laptop notes: a replication found no clear difference (Urry et al. 2021)."
+      - "Application: If–Then plans (Gollwitzer and Sheeran 2006, 94 studies, d = 0.65); debriefs after action (Tannenbaum and Cerasoli 2013, about 25%). Most studies involve students or organisations; use at home is an inference."
+    nguon:
+      - ["Dunlosky và cộng sự 2013", "https://doi.org/10.1177/1529100612453266"]
+      - ["IES Practice Guide 2007-2004", "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf"]
+      - ["Adesope và cộng sự 2017", "https://doi.org/10.3102/0034654316689306"]
+      - ["Cepeda và cộng sự 2008", "https://pubmed.ncbi.nlm.nih.gov/19076480/"]
+      - ["Pashler và cộng sự 2008", "https://pubmed.ncbi.nlm.nih.gov/26162104/"]

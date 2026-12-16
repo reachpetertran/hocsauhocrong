@@ -31,7 +31,8 @@ NHAN = {'Đã xác nhận': 'xac-nhan', 'Verified': 'xac-nhan', 'Suy luận': 's
         'Cần kiểm chứng': 'can-kiem-chung', 'To verify': 'can-kiem-chung',
         'Ví dụ giả định': 'suy-luan', 'Hypothetical example': 'suy-luan'}
 TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', 'hoi-nguon'),
-           ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan')]
+           ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan'), ('ch-', 'cach-hoc-cach-nghi')]
+CHCN = 'cach-hoc-cach-nghi'  # phần "Cách học, cách nghĩ" cho người lớn: bài ch-NN, URL /cach-hoc-cach-nghi/<id>/ và /en/how-to-learn/<id>/
 
 # Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
 P = {'home': ('/', '/en/'), 'hcc': ('/hoc-cung-con/', '/en/learn-with-your-child/'),
@@ -306,6 +307,7 @@ def build(out, preview):
     data = yaml.safe_load(open(os.path.join(GOC, 'data', 'mach.yaml'), encoding='utf-8'))
     mach, nhom = data['mach'], data['nhom_nguoi_lon']
     slug_en = {m['slug']: m['slug_en'] for m in mach}
+    slug_en[CHCN] = 'how-to-learn'
     ds = doc_bai(slug_en)
     loi_tong, dang = [], []
     for b in ds:
@@ -341,7 +343,9 @@ def build(out, preview):
         m, en = b.meta, b.lang == 'en'
         gm = (b.cap.meta if en and b.cap else m)
         chua = gm.get('chua_day_thu', True)
-        nhan_thu = (f'<span class="nhan can-kiem-chung">{"not yet tried at home" if en else "chưa dạy thử"}</span>' if chua
+        nl = b.mach == CHCN
+        chua_txt = ("not yet field-tested" if en else "chưa thử áp dụng") if nl else ("not yet tried at home" if en else "chưa dạy thử")
+        nhan_thu = (f'<span class="nhan can-kiem-chung">{chua_txt}</span>' if chua
                     else f'<span class="nhan xac-nhan">{"tried at home" if en else "đã dạy thử"}</span>')
         nut = (f'<div class="print-row"><button class="btn btn-in" type="button" data-in>'
                f'{"Print on 1 A4 page" if en else "In 1 trang A4"}</button> {nhan_thu}</div>')
@@ -349,7 +353,7 @@ def build(out, preview):
             body = md_html(b.md).replace("</h1>", "</h1>" + nut, 1)
             hinh = khoi_hinh(b.id, b.lang)
             if hinh:
-                moc = '<p><strong>Talk (' if en else '<p><strong>Nói ('
+                moc = ('<p><strong>Practice (' if en else '<p><strong>Bài tập áp dụng (') if nl else ('<p><strong>Talk (' if en else '<p><strong>Nói (')
                 body = body.replace(moc, hinh + moc, 1) if moc in body else body + hinh
             body = f'<article class="lesson">{body}</article>'
         else:
@@ -501,21 +505,62 @@ def build(out, preview):
          '<li>Eating, movement, sleep: <a href="https://anuongvandong.com">anuongvandong.com</a></li>'
          '<li>English: <a href="https://tienganhcanban.com">tienganhcanban.com</a></li></ul>'))
 
-    def the_nhom(en):
-        return ''.join(f'<div class="card"><h3>{e(n["ten_en" if en else "ten"])}</h3>'
-                       f'<p class="small">{e(n["y_en" if en else "y"])}</p>'
-                       f'<span class="tag soon">{"Being researched" if en else "Đang nghiên cứu"}</span></div>'
-                       for n in nhom)
+    def ds_nhom(n, en):
+        """Danh sách bài của một nhóm người lớn, bài đã đăng có link."""
+        items = ''
+        for ma, t_vi, l_vi, t_en, l_en in n.get('bai', []):
+            bb = theo_id.get(('en' if en else 'vi', ma))
+            t = e(t_en if en else t_vi)
+            ten = f'<a href="{bb.url}">{t}</a>' if bb else t
+            if bb and not bb.dang:
+                ten += f' <span class="tag soon">{"draft" if en else "nháp"}</span>'
+            elif bb and (bb.cap.meta if en and bb.cap else bb.meta).get('chua_day_thu', True):
+                ten += f' <span class="nhan can-kiem-chung">{"not yet field-tested" if en else "chưa thử áp dụng"}</span>'
+            items += (f'<li><span class="ma">{e(ma)}</span><span>{ten}<span class="lam">'
+                      f'{"You will be able to" if en else "Bạn làm được"}: {e(l_en if en else l_vi)}</span></span></li>')
+        return f'<ul class="ds-bai">{items}</ul>'
+
+    so_nl = sum(1 for b in dang if b.mach == CHCN and b.dang and b.lang == 'vi')
+
+    def trang_chcn(en):
+        def k(a, b_):
+            return b_ if en else a
+        s = (f'<h1>{k("Cách học, cách nghĩ", "How to learn, how to think")}</h1><p class="lead">'
+             + k('Cho người lớn và học sinh từ lớp 10. Mười sáu bài ngắn về cách học sâu, học rộng, ghi chú, tự học và dùng '
+                 'cách nghĩ đó trong đời sống. Bố mẹ học cách hỏi, cách nhớ, rồi dùng chính cách đó khi học cùng con.',
+                 'For adults and students from grade 10. Sixteen short articles on learning deep and wide, taking notes, '
+                 'studying on your own and using these ways of thinking in daily life. Parents learn how to ask and how to '
+                 'remember, then use the same methods with their children.') + '</p>')
+        s += ('<div class="box"><p><strong>' + k('Mỗi bài có gì', 'What each article has') + '</strong></p><ul>'
+              + k('<li>10 phút đọc, 15 phút thực hành, in vừa một trang A4.</li>'
+                  '<li>Một mục tiêu đo được: bạn làm được gì sau bài.</li>'
+                  '<li>Bằng chứng có nhãn [Đã xác nhận] kèm nguồn, hoặc [Suy luận]; mục "Giới hạn của bằng chứng" nói rõ nghiên cứu chưa chứng minh điều gì.</li>'
+                  '<li>Bài tập áp dụng, một câu tự kiểm tra, và cách dùng khi học cùng con.</li>'
+                  '<li>Không hứa tăng điểm hay "học nhanh gấp mấy lần".</li>',
+                  '<li>10 minutes to read, 15 minutes to practise, fits on one A4 page.</li>'
+                  '<li>One measurable goal: what you can do afterwards.</li>'
+                  '<li>Evidence labelled [Verified] with a source, or [Inference]; a "Limits of the evidence" note says what research has not shown.</li>'
+                  '<li>A practice task, a self-check question, and how to use it with your child.</li>'
+                  '<li>No promises of higher marks or "learning X times faster".</li>')
+              + '</ul></div>')
+        for i, n in enumerate(nhom, 1):
+            s += (f'<h2 class="cap-h">{i}. {e(n["ten_en" if en else "ten"])}</h2>' + ds_nhom(n, en))
+        s += ('<h2>' + k('Chủ đề ở trang anh em', 'Topics on sister sites') + '</h2><ul>'
+              + k('<li>Kỹ năng nghề, họp, làm việc nhóm: <a href="https://kynanglamviec.com">kynanglamviec.com</a></li>'
+                  '<li>Căng thẳng, trì hoãn, sức khoẻ tinh thần: <a href="https://tamhonkhoe.com">tamhonkhoe.com</a></li>'
+                  '<li>Tiếng Anh: <a href="https://tienganhcanban.com">tienganhcanban.com</a></li>'
+                  '<li>Ăn uống, vận động, giấc ngủ: <a href="https://anuongvandong.com">anuongvandong.com</a></li>',
+                  '<li>Work skills, meetings, teamwork: <a href="https://kynanglamviec.com">kynanglamviec.com</a></li>'
+                  '<li>Stress, procrastination, mental health: <a href="https://tamhonkhoe.com">tamhonkhoe.com</a></li>'
+                  '<li>English: <a href="https://tienganhcanban.com">tienganhcanban.com</a></li>'
+                  '<li>Eating, movement, sleep: <a href="https://anuongvandong.com">anuongvandong.com</a></li>')
+              + '</ul><p class="small muted">' + k('Bài chưa được thử áp dụng có ghi rõ. Nguồn của từng bài ghi ở cuối bài.',
+                                                    'Articles not yet field-tested say so. Each article lists its sources at the end.') + '</p>')
+        return s
     hai('chcn', ('Cách học, cách nghĩ', 'How to learn, how to think'),
-        ('Cách học sâu, học rộng, ghi chú và tự học suốt đời cho người lớn và học sinh lớn.',
-         'Learning deep and wide, note-taking and lifelong self-study for adults and older students.'),
-        ('<h1>Cách học, cách nghĩ</h1><p class="lead">Cho người lớn và học sinh từ lớp 10. Bố mẹ học cách hỏi, '
-         'cách nhớ, rồi dùng chính cách đó khi học cùng con.</p><div class="grid">' + the_nhom(False) + '</div>'
-         '<p class="small muted">Các ý trên là hướng dự kiến. Phần này sẽ có bài sau khi nghiên cứu xong.</p>',
-         '<h1>How to learn, how to think</h1><p class="lead">For adults and students from grade 10. Parents learn how '
-         'to ask and how to remember, then use the same methods when learning with their children.</p>'
-         '<div class="grid">' + the_nhom(True) + '</div>'
-         '<p class="small muted">These are planned directions. Articles will follow once the research is done.</p>'))
+        ('Mười sáu bài ngắn về học sâu, học rộng, ghi chú, tự học suốt đời và áp dụng vào đời sống, cho người lớn và học sinh lớn.',
+         'Sixteen short articles on learning deep and wide, note-taking, lifelong self-study and everyday use, for adults and older students.'),
+        (trang_chcn(False), trang_chcn(True)))
 
     # Lộ trình: kế hoạch tổng thể (data/lo-trinh.yaml)
     lt = yaml.safe_load(open(os.path.join(GOC, 'data', 'lo-trinh.yaml'), encoding='utf-8'))
@@ -556,7 +601,10 @@ def build(out, preview):
         for g in lt['giai_doan']:
             mc = theo_slug.get(g.get('mach'))
             ten = e(g[k('ten', 'ten_en')])
-            if mc:
+            if g.get('mach') == CHCN:
+                ten = f'<a href="{P["chcn"][en]}">{ten}</a>'
+                tt = (f'{so_nl} {k("bài đã đăng", "published")}' if so_nl else k('Chưa đăng', 'Not yet'))
+            elif mc:
                 ten = f'<a href="{murl(mc, en)}">{ten}</a>'
                 if 'dem_tu' in g or 'dem_den' in g:
                     tu, den = g.get('dem_tu', 0), g.get('dem_den', 10 ** 6)
@@ -599,18 +647,20 @@ def build(out, preview):
                       + f'<details class="lt-ds"{" open" if mc["slug"] == "toan" else ""}><summary>'
                       + k(f'Danh sách {n_ds} bài dự kiến', f'List of {n_ds} planned lessons')
                       + '</summary>' + ds_bai(mc, en) + '</details>')
-        nh = ''.join(f'<div class="card"><h3>{e(n["ten_en" if en else "ten"])}</h3>'
-                     f'<p class="small">{e(n["y_en" if en else "y"])}</p></div>' for n in nhom)
-        s += (f'<h2 class="lt-mach"><span class="so">6</span> <a href="{P["chcn"][en]}">'
+        g6 = next((g for g in lt['giai_doan'] if g.get('mach') == CHCN), {})
+        s += (f'<h2 class="lt-mach"><span class="so">{g6.get("so", 6)}</span> <a href="{P["chcn"][en]}">'
               f'{k("Cách học, cách nghĩ", "How to learn, how to think")}</a></h2>'
-              '<p>' + k('Phần cho người lớn và học sinh từ lớp 10, gồm 4 nhóm. Mỗi nhóm có ba bài đầu đề xuất. '
-                        'Phần này cần một lượt nghiên cứu riêng trước khi viết.',
-                        'For adults and students from grade 10, in 4 groups. Each group has three proposed first '
-                        'articles. This part needs its own research before writing starts.')
-              + f'</p><div class="grid">{nh}</div>')
+              f'<p class="small muted">{k("Người lớn, học sinh từ lớp 10", "Adults, students from grade 10")} · {e(g6.get(k("bai", "bai_en"), ""))}</p>'
+              '<p>' + k('Phần cho người lớn, gồm 4 nhóm, mỗi nhóm 4 bài. Nghiên cứu riêng cho phần này làm ngày 16/12/2026.',
+                        'The adult part, in 4 groups of 4 articles. Its own research was done on 16 December 2026.') + '</p>')
+        if CHCN in khung:
+            s += khoi_khung(khung[CHCN], en)
+        s += ('<details class="lt-ds"><summary>' + k(f'Danh sách {sum(len(n.get("bai", [])) for n in nhom)} bài',
+                                                    f'List of {sum(len(n.get("bai", [])) for n in nhom)} articles') + '</summary>'
+              + ''.join(f'<h3 class="cap-h">{i}. {e(n["ten_en" if en else "ten"])}</h3>' + ds_nhom(n, en) for i, n in enumerate(nhom, 1))
+              + '</details>')
         s += (f'<h2 class="lt-mach"><span class="so">9–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
-              + k('<li>Toán bậc C (lớp 4–5): đang soạn chương trình; danh sách bài sẽ đăng ở đây.</li>'
-                  '<li>Khoa học bậc D–E: chưa có danh sách bài, dự kiến sau 2028.</li>'
+              + k('<li>Khoa học bậc D–E: chưa có danh sách bài, dự kiến sau 2028.</li>'
                   '<li>Lịch sử bậc D–E: chưa có danh sách bài, chưa xếp lịch.</li>',
                   '<li>Science levels D–E: no lesson list yet, planned for after 2028.</li>'
                   '<li>History levels D–E: no lesson list yet, not scheduled.</li>') + '</ul>')
@@ -628,7 +678,7 @@ def build(out, preview):
         ('<h1>Giới thiệu</h1><p class="lead">Học sâu, học rộng là trang tự học miễn phí của Peter Tran, '
          'cùng nhóm với daynentang.com.</p><h2>Hai phần</h2><ul>'
          '<li><strong>Học cùng con</strong>: bài 20 phút để bố mẹ dạy con ở nhà. Làm trước.</li>'
-         '<li><strong>Cách học, cách nghĩ</strong>: cho người lớn và học sinh lớn. Làm sau.</li></ul>'
+         '<li><strong>Cách học, cách nghĩ</strong>: cho người lớn và học sinh lớn.</li></ul>'
          '<h2>Cách viết</h2><ul><li>Viết từng đợt 4 bài, dạy thử trong gia đình, sửa rồi mới viết tiếp. '
          'Bài chưa dạy thử ghi rõ "chưa dạy thử".</li>'
          '<li>Không bịa số liệu, nghiên cứu hay đường link. Thông tin trong bài có nhãn: Đã xác nhận (kèm nguồn), '
@@ -640,7 +690,7 @@ def build(out, preview):
          '<h1>About</h1><p class="lead">Learn Deep, Learn Wide (Học sâu, học rộng) is a free self-study site by '
          'Peter Tran, a sister site of daynentang.com.</p><h2>Two parts</h2><ul>'
          '<li><strong>Learn with your child</strong>: 20-minute lessons for parents to do at home. Built first.</li>'
-         '<li><strong>How to learn, how to think</strong>: for adults and older students. Built later.</li></ul>'
+         '<li><strong>How to learn, how to think</strong>: for adults and older students.</li></ul>'
          '<h2>How lessons are written</h2><ul><li>Written in batches of 4, tried at home, revised, then the next '
          'batch. Lessons not yet tried say so.</li>'
          '<li>No made-up figures, studies or links. Claims carry labels: Verified (with source) or Inference.</li>'

@@ -282,20 +282,41 @@ mach:
       We start from game rules and house rules, then move to school rules and children's rights.
       Lessons quote current Vietnamese law accurately, without commentary.
 
+# Phần "Cách học, cách nghĩ" (người lớn, học sinh từ lớp 10). Bài ch-NN ở content/bai và content/en. 16/12/2026: 16 bài, 4 nhóm.
 nhom_nguoi_lon:
   - ten: Tư duy nền tảng, học sâu
     ten_en: Core thinking, deep learning
-    y: "Hiểu khác thuộc ở đâu? Tự kiểm tra thay vì đọc lại. Tách điều biết, điều đoán, điều chưa biết."
-    y_en: "How is understanding different from memorising? Test yourself instead of rereading. Separate what you know, what you guess and what you don't know yet."
+    y: "Hiểu khác thuộc. Tự kiểm tra thay vì đọc lại. Tách điều biết, điều đoán. Phong cách học có thật không?"
+    y_en: "Understanding vs memorising. Test yourself instead of rereading. Separate knowing from guessing. Are learning styles real?"
+    bai:
+      - [ch-01, "Hiểu khác thuộc ở đâu?", "Giải thích một khái niệm hoặc quy trình trong 3 phút không nhìn tài liệu, và chỉ ra ít nhất 1 câu \"vì sao\" mình chưa trả lời được", "How is understanding different from memorising?", "Explain a concept or procedure for 3 minutes without notes, and name at least 1 \"why\" question you cannot yet answer"]
+      - [ch-02, "Tự kiểm tra thay vì đọc lại", "Làm 3 lượt \"gấp sách, viết ra, so lại\" trong 1 tuần cho cùng một chủ đề, và ghi số ý nhớ đúng mỗi lượt", "Test yourself instead of rereading", "Do 3 rounds of \"close, write, check\" on one topic within a week, and record how many points you got right each time"]
+      - [ch-03, "Tách điều biết, điều đoán, điều chưa biết", "Chấm mức hiểu trước và sau khi giải thích một cơ chế; xếp 10 câu khẳng định vào 3 cột Biết (có nguồn) / Đoán / Chưa biết", "Separate what you know, what you guess and what you don't know", "Rate your understanding of a mechanism before and after explaining it; sort 10 claims into 3 columns: Know (with source) / Guess / Don't know"]
+      - [ch-04, "\"Phong cách học\" có thật không?", "Nói được thí nghiệm nào cần có để chứng minh \"phong cách học\", và chọn cách học hợp nội dung cho 3 việc mình đang học", "Are \"learning styles\" real?", "Say what experiment would be needed to prove \"learning styles\", and pick a content-fitting method for 3 things you are learning"]
   - ten: Liên ngành, học rộng
     ten_en: Across subjects, learning wide
-    y: "Một câu hỏi, ba môn trả lời. Mượn ý từ ngành khác mà không hiểu sai. Rộng đến đâu thì đủ?"
-    y_en: "One question, three subjects answer. Borrow ideas from other fields without getting them wrong. How wide is wide enough?"
+    y: "Một câu hỏi, ba môn. Mượn ý từ ngành khác mà không hiểu sai. Rộng đến đâu thì đủ. Đổi phần trăm ra số người."
+    y_en: "One question, three subjects. Borrowing ideas from other fields correctly. How wide is wide enough. Turning percentages into counts."
+    bai:
+      - [ch-05, "Một câu hỏi, ba môn trả lời", "Viết 3 câu hỏi con từ 3 môn cho một câu hỏi đời thường, và trả lời sâu 1 câu có ghi nguồn", "One question, three subjects answer", "Write 3 sub-questions from 3 subjects for one everyday question, and answer 1 of them in depth with a source"]
+      - [ch-06, "Mượn ý từ ngành khác mà không hiểu sai", "Với một phép so sánh mình hay dùng, chỉ ra 2 điểm giống, 2 điểm khác và 1 chỗ phép so sánh gãy", "Borrow ideas from other fields without getting them wrong", "For an analogy you often use, name 2 matches, 2 differences and 1 place where it breaks"]
+      - [ch-07, "Rộng đến đâu thì đủ?", "Vẽ hình chữ T với 1 mảng sâu và 5 mảng rộng, chọn 1 tài liệu nhập môn cho 1 mảng rộng và đọc xong trong tháng", "How wide is wide enough?", "Draw a T with 1 deep area and 5 wide areas, choose 1 introductory text for one wide area and finish it within the month"]
+      - [ch-08, "Đọc tỉ lệ phần trăm cho đúng: đổi ra số người", "Từ ba con số (tỉ lệ gốc, tỉ lệ bắt đúng, tỉ lệ báo nhầm), vẽ cây 1 000 trường hợp và tính đúng tỉ lệ \"báo động là thật\"", "Read percentages right: turn them into counts", "From three numbers (base rate, hit rate, false-alarm rate), draw a 1,000-case tree and correctly work out the share of alarms that are real"]
   - ten: Ghi chú, tự học suốt đời
     ten_en: Notes and lifelong self-study
-    y: "Ghi chú bằng lời của mình. Ôn giãn cách bằng sổ giấy. Lịch tự học cho người bận."
-    y_en: "Take notes in your own words. Spaced review with a paper notebook. A self-study plan for busy people."
+    y: "Ghi chú bằng lời mình. Ôn giãn cách bằng sổ giấy. Lịch tự học cho người bận. Học từ ví dụ đã giải."
+    y_en: "Notes in your own words. Spaced review with a paper notebook. A study plan for busy people. Learning from worked examples."
+    bai:
+      - [ch-09, "Ghi chú bằng lời của mình", "Ghi một buổi học/họp theo khuôn 3 phần (ghi chú, 3 câu hỏi, tóm tắt 2 câu), hôm sau trả lời đúng ít nhất 2/3 câu hỏi mà không nhìn ghi chú", "Take notes in your own words", "Take notes on one class/meeting in a 3-part layout (notes, 3 questions, 2-sentence summary), and next day answer at least 2 of the 3 questions without looking"]
+      - [ch-10, "Ôn giãn cách bằng sổ giấy", "Lập sổ 4 ô với 20 thẻ, ôn ít nhất 5 buổi trong 2 tuần, và ghi số thẻ lên được ô 3", "Spaced review with a paper notebook", "Set up a 4-section notebook with 20 cards, review in at least 5 sessions over 2 weeks, and record how many cards reach section 3"]
+      - [ch-11, "Lịch tự học cho người bận", "Viết 3 kế hoạch \"Nếu–Thì\" và 1 phương án dự phòng; trong 2 tuần học ít nhất 4 buổi mỗi tuần và đánh dấu lên lịch", "A self-study plan for busy people", "Write 3 \"If–Then\" plans and 1 backup; for 2 weeks study at least 4 sessions a week and tick them on a calendar"]
+      - [ch-12, "Học kỹ năng mới từ ví dụ đã giải", "Làm 4 cặp \"ví dụ – bài tương tự\" cho một kỹ năng mới, rồi tự giải đúng 1 bài mới không nhìn ví dụ", "Learn a new skill from worked examples", "Work through 4 \"example – similar problem\" pairs for a new skill, then solve 1 new problem correctly without examples"]
   - ten: Áp dụng vào đời sống
     ten_en: Using it in daily life
-    y: "Ra quyết định khi thiếu thông tin. Viết ra lý do trước, xem lại sau. Học cùng con 20 phút mỗi tối."
-    y_en: "Deciding with incomplete information. Write your reasons first, review later. Learning with your child 20 minutes an evening."
+    y: "Nghĩ ngược trước khi quyết. Viết lý do trước, xem lại sau. Học cùng con 20 phút. Rút kinh nghiệm bằng 4 câu hỏi."
+    y_en: "Consider the opposite before deciding. Write reasons first, review later. Learning with your child 20 minutes. A 4-question debrief."
+    bai:
+      - [ch-13, "Ra quyết định khi thiếu thông tin: thử nghĩ ngược", "Với một quyết định đang cân nhắc, viết ít nhất 3 lý do cho phương án ngược lại và 1 \"tín hiệu đổi ý\" đo được", "Deciding with incomplete information: consider the opposite", "For a decision you are weighing, write at least 3 reasons for the opposite option and 1 measurable \"signal to change my mind\""]
+      - [ch-14, "Viết ra lý do trước, xem lại sau", "Ghi 5 dự đoán có phần trăm và lý do, sau 1 tháng đối chiếu và đếm tỉ lệ trúng ở mỗi mức chắc chắn", "Write your reasons first, review later", "Write 5 predictions with a percentage and reasons, check them after 1 month and count the hit rate at each confidence level"]
+      - [ch-15, "Học cùng con 20 phút mỗi tối", "Trong 1 tuần làm 3 buổi 20 phút, mỗi buổi mở đầu bằng 2 câu nhớ lại, và ghi 1 điều con tự giải thích được", "Learning with your child 20 minutes an evening", "Over 1 week run 3 sessions of 20 minutes, each opening with 2 recall questions, and note 1 thing your child explained on their own"]
+      - [ch-16, "Học từ việc vừa xảy ra: 4 câu hỏi sau mỗi lần làm", "Sau 1 sự việc trong tuần, trả lời 4 câu hỏi và viết 1 thay đổi cụ thể; lần sau làm việc đó, kiểm tra đã áp dụng chưa", "Learn from what just happened: 4 questions after each try", "After 1 event this week, answer 4 questions and write 1 concrete change; next time you do it, check whether you applied it"]
