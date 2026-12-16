@@ -2,6 +2,67 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 0,
- "bai": []
+ "so_bai": 4,
+ "bai": [
+  {
+   "id": "toan-b/toan-01",
+   "khoa": "toan-b",
+   "cap": 1,
+   "tieu_de": "Cái bàn dài bao nhiêu gang tay?",
+   "mo_ta": "Đo bằng gang tay và tìm lý do hai người ra hai số khác nhau.",
+   "muc_tieu": [
+    "Đo 3 vật bằng gang tay, không hở, không chồng; nói được vì sao số của mẹ và con khác nhau"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-01/"
+  },
+  {
+   "id": "toan-b/toan-02",
+   "khoa": "toan-b",
+   "cap": 1,
+   "tieu_de": "Vì sao người ta cần cái thước?",
+   "mo_ta": "Từ gang tay đến xăng-ti-mét: một đơn vị chung để ai đo cũng ra cùng một số.",
+   "muc_tieu": [
+    "Đo 5 vật bằng thước, bắt đầu từ vạch 0; ít nhất 4/5 vật lệch dưới 1 cm so với mẹ"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-02/"
+  },
+  {
+   "id": "toan-b/toan-03",
+   "khoa": "toan-b",
+   "cap": 1,
+   "tieu_de": "1 lít to cỡ nào?",
+   "mo_ta": "Đoán trước rồi đong: 1 lít bằng mấy cốc nhà mình?",
+   "muc_tieu": [
+    "Đoán số cốc đầy một bình chưa đong, rồi đong; lệch không quá 1 cốc"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-03/"
+  },
+  {
+   "id": "toan-b/toan-04",
+   "khoa": "toan-b",
+   "cap": 1,
+   "tieu_de": "Nặng hơn hay nhẹ hơn 1 kg?",
+   "mo_ta": "Cầm gói 1 kg ở một tay, đoán vật kia nặng hơn hay nhẹ hơn, rồi cân.",
+   "muc_tieu": [
+    "Xếp 5 vật từ nhẹ đến nặng bằng tay, cân để kiểm; nói đúng vật nào nặng hơn 1 kg"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-04/"
+  }
+ ]
 }

@@ -123,6 +123,7 @@ def kiem_tra(b):
 
 
 def md_html(text):
+    text = re.sub(r'^  (?=[-*] )', '    ', text, flags=re.M)  # danh sách lồng thụt 2 dấu cách -> 4
     out = markdown.markdown(text, extensions=['tables', 'attr_list', 'sane_lists'])
     out = out.replace('<table>', '<div class="table-wrap"><table>').replace('</table>', '</table></div>')
 
@@ -324,7 +325,7 @@ def build(out, preview):
         nut = (f'<div class="print-row"><button class="btn btn-in" type="button" data-in>'
                f'{"Print on 1 A4 page" if en else "In 1 trang A4"}</button> {nhan_thu}</div>')
         if b.md.startswith('# '):
-            body = f'<article class="lesson">{nut}{md_html(b.md)}</article>'
+            body = f'<article class="lesson">{md_html(b.md).replace("</h1>", "</h1>" + nut, 1)}</article>'
         else:
             muc_tieu = ''.join(f'<li>{e(str(x))}</li>' for x in (m.get('muc_tieu') or []))
             dau = (f'<div class="lesson-meta"><span>{e(str(gm.get("phut", 20)))} {"minutes" if en else "phút"}</span>'

@@ -291,3 +291,15 @@ main a,main li,main td,main th{overflow-wrap:anywhere}
 .btn-in{font:inherit}
 @media print{.btn-in{display:none!important}.lesson{font-size:11pt}}
 .band .two{margin-top:1.4rem}.band .two+p{margin-top:1.2rem}
+.print-row{align-items:center}
+.print-row .nhan{display:inline-flex;align-items:center;min-height:0;padding:.1rem .7rem;font-size:.85rem}
+.lesson ul ul{margin-top:.2rem}
+@media print{
+  @page{size:A4;margin:10mm 12mm}
+  .lesson{font-size:11pt;line-height:1.3}
+  .lesson h1{font-size:17pt;margin:0 0 2pt}
+  .lesson p{margin:0 0 3.5pt}
+  .lesson ol,.lesson ul{margin:0 0 3.5pt;padding-left:14pt}
+  .lesson li{margin-bottom:1pt}
+  .lesson hr{margin:4pt 0}
+}
