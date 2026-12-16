@@ -405,7 +405,7 @@ nhom_nguoi_lon:
       - [ch-16, "Học từ việc vừa xảy ra: 4 câu hỏi sau mỗi lần làm", "Sau 1 sự việc trong tuần, trả lời 4 câu hỏi và viết 1 thay đổi cụ thể; lần sau làm việc đó, kiểm tra đã áp dụng chưa", "Learn from what just happened: 4 questions after each try", "After 1 event this week, answer 4 questions and write 1 concrete change; next time you do it, check whether you applied it"]
 
 # Thư viện môn cho người lớn (16/12/2026): mỗi môn 1 bài cổng (thu_tu 1) + thang ý lớn theo khung chương trình.
-# Bài nhạy cảm (công bằng xã hội, triết học tôn giáo, truyền thống tư tưởng châu Á: tr-10..12) chưa ghi tên, chờ Peter duyệt.
+# tr-10..12 (Rawls/Nozick, vấn đề cái ác, Khổng/Lão): nhạy cảm, Peter duyệt từng bài 16/12/2026.
 mon_nguoi_lon:
   - ten: "Triết học"
     ten_en: "Philosophy"
@@ -421,6 +421,9 @@ mon_nguoi_lon:
       - [tr-07, "Tự do ý chí và hoàn cảnh", "Với 1 thất bại của mình, tách phần do lựa chọn và phần do hoàn cảnh, mỗi phần 2 ý", "Free will and circumstance", "For 1 of your failures, separate what came from choice and from circumstance, 2 points each"]
       - [tr-08, "Ba cách nghĩ về đúng sai", "Phân tích 1 tình huống khó trong đời mình theo 3 cách nghĩ, mỗi cách 1 câu, và nêu 1 điểm mạnh, 1 điểm yếu của mỗi cách", "Three ways of thinking about right and wrong", "Analyse 1 hard situation from your own life with 3 views, one sentence each, and name 1 strength and 1 weakness of each"]
       - [tr-09, "\"Là\" và \"nên\": từ sự thật đến lời khuyên", "Tìm tiền đề giá trị bị ẩn trong 2 câu khuyên dạng \"vì X là Y nên phải Z\"", "\"Is\" and \"ought\": from facts to advice", "Find the hidden value premise in 2 pieces of advice of the form \"X is Y, so you must Z\""]
+      - [tr-10, "Thế nào là chia công bằng? Hai cách nghĩ của Rawls và Nozick", "Với 1 chuyện chia trong nhà hoặc nhóm, viết 1 đề xuất theo \"tấm màn không biết\" của Rawls và 1 câu hỏi theo \"lịch sử sở hữu\" của Nozick", "What is a fair share? Two ways of thinking from Rawls and Nozick", "For 1 sharing problem at home or in a group, write 1 proposal using Rawls's \"veil of ignorance\" and 1 question using Nozick's \"history of holdings\""]
+      - [tr-11, "Nếu có Đấng toàn năng và toàn thiện, sao còn khổ đau? Một câu hỏi triết học", "Phân biệt bản \"logic\" và bản \"bằng chứng\" của câu hỏi, và tóm tắt đúng 2 câu trả lời của người có đức tin, mỗi câu 1 dòng", "If there is an all-powerful, all-good God, why is there suffering? A philosophical question", "Tell the \"logical\" from the \"evidential\" version of the question, and summarise 2 answers from believers correctly, 1 line each"]
+      - [tr-12, "Khổng Tử và Lão Tử: hai cách nghĩ về sống tốt", "Nêu đúng 2 ý chính của Khổng Tử và 2 ý chính của Lão Tử, và áp dụng mỗi cách cho 1 tình huống của mình", "Confucius and Laozi: two ways of thinking about living well", "State 2 key ideas of Confucius and 2 of Laozi correctly, and apply each to 1 situation of your own"]
       - [tr-13, "Triết học của công nghệ và AI", "Viết 3 câu hỏi đạo đức về 1 công cụ AI mình dùng và 1 quy tắc cá nhân", "Philosophy of technology and AI", "Write 3 ethical questions about 1 AI tool you use, and 1 personal rule"]
   - ten: "Tâm lý học"
     ten_en: "Psychology"

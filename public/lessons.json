@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 188,
+ "so_bai": 191,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -453,6 +453,51 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-09/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-09/"
+  },
+  {
+   "id": "tvm/tr-10",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Thế nào là chia công bằng? Hai cách nghĩ của Rawls và Nozick",
+   "mo_ta": "Một cách nhìn kết quả chia cuối cùng (Rawls), một cách nhìn từng bước tài sản đến tay ai (Nozick). Tập dùng cả hai trên chuyện chia việc, chia thưởng.",
+   "muc_tieu": [
+    "Với 1 chuyện chia trong nhà hoặc nhóm, viết 1 đề xuất theo \"tấm màn không biết\" của Rawls và 1 câu hỏi theo \"lịch sử sở hữu\" của Nozick"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-10/"
+  },
+  {
+   "id": "tvm/tr-11",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Nếu có Đấng toàn năng và toàn thiện, sao còn khổ đau? Một câu hỏi triết học",
+   "mo_ta": "Bài không khẳng định hay phủ định niềm tin nào. Bài dùng câu hỏi lâu đời này để tập tách hai kiểu lập luận và nghe các câu trả lời ở bản mạnh nhất.",
+   "muc_tieu": [
+    "Phân biệt bản \"logic\" và bản \"bằng chứng\" của câu hỏi, và tóm tắt đúng 2 câu trả lời của người có đức tin, mỗi câu 1 dòng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-11/"
+  },
+  {
+   "id": "tvm/tr-12",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Khổng Tử và Lão Tử: hai cách nghĩ về sống tốt",
+   "mo_ta": "Khổng Tử nhấn lòng nhân, lễ và việc học; Lão Tử nhấn sự giản dị, mềm như nước, \"vô vi\" không phải là không làm gì. Đọc như hai cách hỏi, không như giáo điều.",
+   "muc_tieu": [
+    "Nêu đúng 2 ý chính của Khổng Tử và 2 ý chính của Lão Tử, và áp dụng mỗi cách cho 1 tình huống của mình"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-12/"
   },
   {
    "id": "tvm/hh-13",
