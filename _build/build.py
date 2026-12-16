@@ -40,9 +40,9 @@ P = {'home': ('/', '/en/'), 'hcc': ('/hoc-cung-con/', '/en/learn-with-your-child
      'chcn': ('/cach-hoc-cach-nghi/', '/en/how-to-learn/'), 'gt': ('/gioi-thieu/', '/en/about/'),
      'ngp': ('/nguon-va-giay-phep/', '/en/sources-and-license/'), 'rt': ('/rieng-tu/', '/en/privacy/'),
      'lt': ('/lo-trinh/', '/en/roadmap/'), 'mon': ('/cac-mon/', '/en/subjects/')}
-NAV = {'vi': [('home', 'Trang chủ'), ('hcc', 'Học cùng con'), ('chcn', 'Cách học, cách nghĩ'), ('mon', 'Các môn'), ('lt', 'Lộ trình'),
+NAV = {'vi': [('home', 'Trang chủ'), ('hcc', 'Học cùng con'), ('chcn', 'Cách học, cách nghĩ'), ('mon', 'Học sâu'), ('lt', 'Lộ trình'),
               ('gt', 'Giới thiệu')],
-       'en': [('home', 'Home'), ('hcc', 'Learn with your child'), ('chcn', 'How to learn'), ('mon', 'Subjects'), ('lt', 'Roadmap'),
+       'en': [('home', 'Home'), ('hcc', 'Learn with your child'), ('chcn', 'How to learn'), ('mon', 'Learn deep'), ('lt', 'Roadmap'),
               ('gt', 'About')]}
 ANH_EM = [('daynentang.com', 'https://daynentang.com'), ('anuongvandong.com', 'https://anuongvandong.com'),
           ('tamhonkhoe.com', 'https://tamhonkhoe.com'), ('tienganhcanban.com', 'https://tienganhcanban.com'),
@@ -57,6 +57,8 @@ HEADERS = '''/*
   Access-Control-Allow-Origin: *
 '''
 e = html.escape
+import hashlib
+PHIEN_BAN_CSS = hashlib.sha1(b''.join(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', f), 'rb').read() for f in ('style.css', 'in.js'))).hexdigest()[:8]
 MON_NAV = []  # [(đường dẫn vi, đường dẫn en, tên vi, tên en)] – nhánh "Các môn" trên mục lục, điền trong build()
 
 
@@ -205,8 +207,8 @@ def trang(out, path, title, desc, body, lang='vi', alt=None, current=None, previ
 <meta property="og:title" content="{e(full)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{SITE}/assets/logo/hocsauhocrong-logo-1024.png">
-<link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/in.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v={PHIEN_BAN_CSS}">
+<script src="/assets/in.js?v={PHIEN_BAN_CSS}" defer></script>
 </head>
 <body>
 <a class="skip" href="#noi-dung">{skip}</a>
@@ -383,7 +385,7 @@ def build(out, preview):
             body = f'<article class="lesson"><h1>{e(b.title)}</h1>{dau}{md_html(b.md)}</article>'
         mon_cua_bai = next((n for n in mon if any(x[0] == b.id for x in n.get('bai', []))), None)
         if mon_cua_bai:  # đường dẫn ngược: Các môn › Tên môn (ẩn khi in)
-            body = (f'<p class="small no-print"><a href="{P["mon"][en]}">{"Subjects" if en else "Các môn"}</a> › '
+            body = (f'<p class="small no-print"><a href="{P["mon"][en]}">{"Learn deep" if en else "Học sâu"}</a> › '
                     f'<a href="{mon_cua_bai["duong_dan"][en]}">{e(mon_cua_bai["ten_en" if en else "ten"])}</a></p>' + body)
         alt = b.cap.url if b.cap and b.cap in dang else None
         trang(out, b.url, b.title, str(m.get('mo_ta', b.title)), body, b.lang, alt, preview=preview, nhap=not b.dang)
@@ -601,7 +603,7 @@ def build(out, preview):
     def trang_mon_tong(en):
         def k(a, b_):
             return b_ if en else a
-        s = (f'<h1>{k("Các môn", "Subjects")}</h1><p class="lead">'
+        s = (f'<h1>{k("Học sâu: từng môn", "Learn deep: by subject")}</h1><p class="lead">'
              + k('Thư viện cho người lớn và học sinh từ lớp 10. Mỗi môn mở bằng một bài cổng về cách nghĩ riêng của môn, '
                  'rồi đến các ý lớn. Mỗi bài 10 phút đọc, 15 phút thực hành, in vừa một trang A4.',
                  'A library for adults and students from grade 10. Each subject opens with a gateway article on how the field thinks, '
@@ -618,7 +620,7 @@ def build(out, preview):
     def trang_mot_mon(n, en):
         def k(a, b_):
             return b_ if en else a
-        return (f'<p class="small"><a href="{P["mon"][en]}">{k("Các môn", "Subjects")}</a> ›</p>'
+        return (f'<p class="small"><a href="{P["mon"][en]}">{k("Học sâu", "Learn deep")}</a> ›</p>'
                 f'<h1>{e(n["ten_en" if en else "ten"])}</h1><p class="lead">{e(n["y_en" if en else "y"])}</p>'
                 f'<p class="small muted">{dem_mon(n, en)}/{len(n["bai"])} '
                 + k('bài đã đăng. Bài đầu là bài cổng; tên chưa có link là bài dự kiến.',
@@ -626,7 +628,7 @@ def build(out, preview):
                 + '</p>' + ds_nhom(n, en))
 
     if mon:
-        hai('mon', ('Các môn', 'Subjects'),
+        hai('mon', ('Học sâu: từng môn', 'Learn deep: by subject'),
             ('Thư viện từng môn cho người lớn: Triết học, Tâm lý học, Hóa học, Vật lí và Sinh học, Thiên văn học.',
              'A library by subject for adults: philosophy, psychology, chemistry, physics and biology, astronomy.'),
             (trang_mon_tong(False), trang_mon_tong(True)))
