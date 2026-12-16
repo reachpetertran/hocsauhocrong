@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 218,
+ "so_bai": 228,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -215,6 +215,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-02/"
   },
   {
+   "id": "tvm/ks-02",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Khoa học là mô hình tốt nhất hiện có",
+   "mo_ta": "Mô hình nguyên tử đã được sửa nhiều lần khi có bằng chứng mới. Sửa mô hình không phải là khoa học thất bại, mà là khoa học đang làm đúng việc.",
+   "muc_tieu": [
+    "Kể 1 mô hình khoa học đã được sửa và điều gì buộc nó phải sửa"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-02/"
+  },
+  {
    "id": "tvm/tl-02",
    "khoa": "tvm",
    "cap": 2,
@@ -318,6 +333,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-03/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-03/"
+  },
+  {
+   "id": "tvm/ks-03",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Vật chất gồm những hạt rất nhỏ",
+   "mo_ta": "Mở nắp lọ nước mắm ở góc bếp, lát sau cả nhà đều ngửi thấy. Mô hình hạt giải thích vì sao: các hạt luôn chuyển động và lan từ chỗ đặc sang chỗ loãng.",
+   "muc_tieu": [
+    "Dùng mô hình hạt giải thích vì sao mùi lan khắp phòng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-03/"
   },
   {
    "id": "tvm/tl-03",
@@ -500,6 +530,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-05/"
   },
   {
+   "id": "tvm/ks-05",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Năng lượng bảo toàn nhưng tiêu tán",
+   "mo_ta": "Năng lượng không tự sinh ra hay mất đi, chỉ đổi dạng. Nhưng mỗi lần đổi, một phần thành nhiệt tỏa ra xung quanh, khó dùng lại.",
+   "muc_tieu": [
+    "Vẽ chuỗi chuyển hóa năng lượng của 1 việc trong nhà và chỗ năng lượng thành nhiệt vô ích"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-05/"
+  },
+  {
    "id": "tvm/tl-05",
    "khoa": "tvm",
    "cap": 2,
@@ -560,6 +605,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-06/"
   },
   {
+   "id": "tvm/ks-06",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Tác dụng từ xa: hấp dẫn và từ trường",
+   "mo_ta": "Nam châm hút đinh ghim qua một tờ giấy; Trái Đất giữ Mặt Trăng dù không chạm vào. Khái niệm \"trường\" giúp mô tả lực tác dụng từ xa.",
+   "muc_tieu": [
+    "Giải thích vì sao nam châm vẫn hút qua một tờ giấy"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-06/"
+  },
+  {
    "id": "tvm/tl-06",
    "khoa": "tvm",
    "cap": 2,
@@ -605,6 +665,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-07/"
   },
   {
+   "id": "tvm/ks-07",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Sóng và ánh sáng",
+   "mo_ta": "Thấy chớp trước, nghe sấm sau, vì ánh sáng nhanh hơn âm thanh rất nhiều. Đếm giây giữa chớp và sấm để ước khoảng cách cơn dông, ở trong nhà.",
+   "muc_tieu": [
+    "Giải thích vì sao thấy chớp trước khi nghe sấm và ước khoảng cách cơn dông"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-07/"
+  },
+  {
    "id": "tvm/tl-07",
    "khoa": "tvm",
    "cap": 2,
@@ -648,6 +723,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-08/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-08/"
+  },
+  {
+   "id": "tvm/ks-08",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Sinh vật được cấu tạo từ tế bào",
+   "mo_ta": "Từ vi khuẩn đến con người, mọi sinh vật đều gồm một hoặc nhiều tế bào, và mọi tế bào đều có 4 thành phần chung.",
+   "muc_tieu": [
+    "Nêu 3 điểm chung của mọi tế bào"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-08/"
   },
   {
    "id": "tvm/tl-08",
@@ -755,6 +845,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-10/"
   },
   {
+   "id": "tvm/ks-10",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Thông tin di truyền: DNA",
+   "mo_ta": "Anh chị em ruột cùng bố mẹ mà không giống hệt nhau, vì mỗi lần tạo trứng hay tinh trùng, bộ nhiễm sắc thể được xáo trộn theo hàng triệu cách.",
+   "muc_tieu": [
+    "Giải thích vì sao anh chị em ruột giống nhau mà không giống hệt"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-10/"
+  },
+  {
    "id": "tvm/tl-10",
    "khoa": "tvm",
    "cap": 2,
@@ -798,6 +903,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-11/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-11/"
+  },
+  {
+   "id": "tvm/ks-11",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Tiến hóa không có mục đích",
+   "mo_ta": "\"Hươu cao cổ có cổ dài để với lá cao\" là cách nói quen nhưng sai. Chọn lọc tự nhiên chỉ giữ lại biến dị đã có sẵn, không nhắm tới mục tiêu nào.",
+   "muc_tieu": [
+    "Sửa 2 câu kiểu \"hươu cao cổ có cổ dài để với lá cao\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-11/"
   },
   {
    "id": "tvm/tl-11",
@@ -845,6 +965,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-12/"
   },
   {
+   "id": "tvm/ks-12",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Hệ thống và cân bằng trong cơ thể",
+   "mo_ta": "Trời nóng, cơ thể đổ mồ hôi và giãn mạch máu dưới da để giữ nhiệt độ gần mức ổn định. Đó là vòng điều hòa ngược.",
+   "muc_tieu": [
+    "Giải thích cơ thể giữ nhiệt độ thế nào khi trời nóng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-12/"
+  },
+  {
    "id": "tvm/tl-12",
    "khoa": "tvm",
    "cap": 2,
@@ -888,6 +1023,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-13/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-13/"
+  },
+  {
+   "id": "tvm/ks-13",
+   "khoa": "tvm",
+   "cap": 4,
+   "tieu_de": "Thang đo và ước lượng",
+   "mo_ta": "Tòa nhà 39 tầng cao bao nhiêu? Không cần thước: mỗi tầng cao khoảng hai người. Chia nhỏ câu hỏi là cách nhà khoa học ước lượng nhanh mà không sai quá xa.",
+   "muc_tieu": [
+    "Ước lượng 3 con số đời thường bằng cách chia nhỏ, sai không quá 10 lần"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-13/"
   },
   {
    "id": "tvm/tl-13",
