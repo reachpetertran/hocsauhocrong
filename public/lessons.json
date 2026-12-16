@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 12,
+ "so_bai": 36,
  "bai": [
   {
    "id": "toan-b/toan-01",
@@ -183,6 +183,366 @@
    "url": "https://hocsauhocrong.com/toan/toan-12/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-12/"
+  },
+  {
+   "id": "toan-d/toan-13",
+   "khoa": "toan-d",
+   "cap": 1,
+   "tieu_de": "Âm 18 độ lạnh hơn âm 5 độ bao nhiêu?",
+   "mo_ta": "Dựng trục số trên sàn nhà bằng băng dính, đi bộ giữa các nhiệt độ để hiểu khoảng chênh qua số 0.",
+   "muc_tieu": [
+    "Đặt đúng 6 số nguyên lên trục số và tính đúng 3 khoảng chênh nhiệt độ, có ít nhất 1 khoảng đi qua số 0"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-13/"
+  },
+  {
+   "id": "toan-d/toan-14",
+   "khoa": "toan-d",
+   "cap": 1,
+   "tieu_de": "Cốc nào ngọt hơn?",
+   "mo_ta": "Pha ba cốc nước đường theo ba công thức, so bằng tỉ số trước, nếm sau.",
+   "muc_tieu": [
+    "Xếp đúng 3 cốc nước đường từ nhạt đến ngọt bằng tỉ số trước khi nếm, và giải thích vì sao 2:3 và 4:6 ngọt như nhau"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-14/"
+  },
+  {
+   "id": "toan-d/toan-15",
+   "khoa": "toan-d",
+   "cap": 1,
+   "tieu_de": "Căn phòng của con có vừa một tờ A4?",
+   "mo_ta": "Đo phòng, chọn tỉ lệ, vẽ sơ đồ lên A4 rồi kiểm lại bằng một khoảng đo thật.",
+   "muc_tieu": [
+    "Vẽ sơ đồ phòng và 3 đồ vật theo một tỉ lệ tự chọn; một khoảng cách đo trên giấy đổi ra thật lệch dưới 10% so với đo thật"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-15/"
+  },
+  {
+   "id": "toan-d/toan-16",
+   "khoa": "toan-d",
+   "cap": 1,
+   "tieu_de": "Phóng to 20% rồi thu nhỏ 20% có về như cũ?",
+   "mo_ta": "Dùng băng giấy 10 cm để thấy vì sao hai lần 20% không triệt tiêu nhau.",
+   "muc_tieu": [
+    "Giải thích bằng băng giấy và phép nhân vì sao 10 cm tăng 20% rồi giảm 20% còn 9,6 cm; đoán đúng kết quả cho một cặp phần trăm mới"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-16/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-16/"
+  },
+  {
+   "id": "toan-d/toan-17",
+   "khoa": "toan-d",
+   "cap": 2,
+   "tieu_de": "Hình thứ 100 cần bao nhiêu que?",
+   "mo_ta": "Xếp que thành dãy ô vuông, tìm quy luật rồi viết thành biểu thức chữ.",
+   "muc_tieu": [
+    "Viết đúng biểu thức 3n + 1 (hoặc dạng tương đương) cho số que của hình thứ n, chỉ được trên que từng phần của biểu thức, và tính đúng hình thứ 100"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-17/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-17/"
+  },
+  {
+   "id": "toan-d/toan-18",
+   "khoa": "toan-d",
+   "cap": 2,
+   "tieu_de": "Dưới mỗi cốc có bao nhiêu nắp chai?",
+   "mo_ta": "Cốc úp giấu cùng một số nắp chai; hai bên bàn bằng nhau. Bỏ cùng một thứ ở hai bên để tìm số bí ẩn.",
+   "muc_tieu": [
+    "Giải 2 bài cốc úp bằng cách bỏ cùng một thứ ở hai bên, viết phương trình tương ứng, mở cốc thấy đúng"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-18/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-18/"
+  },
+  {
+   "id": "toan-d/toan-19",
+   "khoa": "toan-d",
+   "cap": 2,
+   "tieu_de": "Thêm một cốc nước, mực nước dâng bao nhiêu?",
+   "mo_ta": "Đổ từng cốc nước vào hai lọ thẳng thành, đo mực nước, vẽ đồ thị và đọc độ dốc.",
+   "muc_tieu": [
+    "Ghi bảng 5 lần đổ cho 2 lọ, vẽ 2 đồ thị trên cùng hệ trục, nói đúng đường nào dốc hơn và vì sao"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-19/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-19/"
+  },
+  {
+   "id": "toan-d/toan-20",
+   "khoa": "toan-d",
+   "cap": 2,
+   "tieu_de": "(a + b)² có bằng a² + b² không?",
+   "mo_ta": "Cắt một hình vuông cạnh 7 cm thành 4 mảnh để thấy phần 2ab bị bỏ quên.",
+   "muc_tieu": [
+    "Cắt ghép hình vuông cạnh a + b thành 4 mảnh, chỉ ra 2 mảnh ab, viết đúng (a + b)² = a² + 2ab + b² và dùng nó tính nhẩm 21²"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-20/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-20/"
+  },
+  {
+   "id": "toan-d/toan-21",
+   "khoa": "toan-d",
+   "cap": 3,
+   "tieu_de": "Cái cây cao bao nhiêu, không cần trèo?",
+   "mo_ta": "Đo bóng của một cây gậy và bóng của cây cùng lúc, dùng tỉ số để tính chiều cao.",
+   "muc_tieu": [
+    "Đo chiều cao một vật đã biết bằng bóng nắng, lệch dưới 10%; rồi đo một cây hoặc cột bằng 2 gậy khác nhau, hai kết quả lệch nhau dưới 10%"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-21/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-21/"
+  },
+  {
+   "id": "toan-d/toan-22",
+   "khoa": "toan-d",
+   "cap": 3,
+   "tieu_de": "Góc tường nhà mình có vuông không?",
+   "mo_ta": "Dùng sợi dây 12 đoạn bằng nhau dựng tam giác 3–4–5, rồi kiểm góc thật bằng 30–40–50 cm.",
+   "muc_tieu": [
+    "Dựng góc vuông bằng dây 3–4–5; kiểm 2 góc thật trong nhà và nói đúng góc nào vuông, góc nào rộng hơn hoặc hẹp hơn góc vuông"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-22/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-22/"
+  },
+  {
+   "id": "toan-d/toan-23",
+   "khoa": "toan-d",
+   "cap": 3,
+   "tieu_de": "Tung 2 xúc xắc: tổng nào hay ra nhất?",
+   "mo_ta": "Đoán, tung 50 lần, rồi dùng bảng 36 ô để giải thích kết quả.",
+   "muc_tieu": [
+    "Lập đúng bảng 6 × 6 các kết quả, giải thích bằng bảng vì sao tổng 7 có xác suất lớn nhất (6/36), và so được với kết quả tung thật"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-23/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-23/"
+  },
+  {
+   "id": "toan-d/toan-24",
+   "khoa": "toan-d",
+   "cap": 3,
+   "tieu_de": "Biểu đồ này có nói dối không?",
+   "mo_ta": "Vẽ hai biểu đồ cột từ cùng số liệu, một trục bắt đầu từ 0, một trục bị cắt, rồi so cảm giác với số thật.",
+   "muc_tieu": [
+    "Vẽ 2 biểu đồ cột từ cùng số liệu và nói đúng: trông gấp mấy lần, thật ra gấp mấy lần; kiểm trục của 1 biểu đồ có sẵn"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-24/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-24/"
+  },
+  {
+   "id": "toan-e/toan-25",
+   "khoa": "toan-e",
+   "cap": 1,
+   "tieu_de": "Tia nước có phải đường parabol?",
+   "mo_ta": "Cầm vòi nước nằm ngang trước tấm bìa kẻ ô, đánh dấu 5 điểm của tia nước và kiểm bằng y = ax².",
+   "muc_tieu": [
+    "Đo độ rơi y ở 5 khoảng cách x, tính y/x² cho từng điểm và kết luận có cơ sở: tia nước gần parabol nếu các tỉ số lệch nhau dưới 20%"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-25/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-25/"
+  },
+  {
+   "id": "toan-e/toan-26",
+   "khoa": "toan-e",
+   "cap": 1,
+   "tieu_de": "Gấp tờ giấy 42 lần có chạm tới Mặt Trăng?",
+   "mo_ta": "Đo độ dày một tờ giấy, nhân đôi liên tiếp và so tăng theo cấp số nhân với tăng đều.",
+   "muc_tieu": [
+    "Đo độ dày 1 tờ qua 100 tờ, tính độ dày sau n lần gấp bằng 2ⁿ, tìm n nhỏ nhất vượt khoảng cách Trái Đất – Mặt Trăng, và so với cách thêm từng tờ"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-26/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-26/"
+  },
+  {
+   "id": "toan-e/toan-27",
+   "khoa": "toan-e",
+   "cap": 1,
+   "tieu_de": "Xếp một người và cả nước lên cùng một sợi dây?",
+   "mo_ta": "Đặt 1, 4, 40, 1000 và 100 triệu lên dây 1 m, một lần theo thang đều, một lần theo thang lôgarit.",
+   "muc_tieu": [
+    "Đặt đúng 5 số lên dây theo thang đều và thang lôgarit, tính vị trí bằng log₁₀, nói được 1 trường hợp nên dùng thang lôgarit"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-27/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-27/"
+  },
+  {
+   "id": "toan-e/toan-28",
+   "khoa": "toan-e",
+   "cap": 1,
+   "tieu_de": "Hộp giấy nào đựng được nhiều nhất?",
+   "mo_ta": "Cắt 4 góc vuông của tờ A4 với 5 cỡ khác nhau, gấp hộp, đong gạo, rồi tìm cỡ tốt nhất bằng đạo hàm.",
+   "muc_tieu": [
+    "Gấp 5 hộp và đong để thấy có cỡ tốt nhất; viết V(x) = x(21 − 2x)(29,7 − 2x), giải V'(x) = 0 ra x ≈ 4 cm"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-28/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-28/"
+  },
+  {
+   "id": "toan-e/toan-29",
+   "khoa": "toan-e",
+   "cap": 2,
+   "tieu_de": "23 người có hay trùng ngày sinh?",
+   "mo_ta": "Mô phỏng bằng một xúc xắc, rồi tính xác suất trùng ngày sinh bằng biến cố đối.",
+   "muc_tieu": [
+    "Mô phỏng 20 lượt bằng xúc xắc và so với 1 − 360/1296 ≈ 72%; tính đúng xác suất có ít nhất 2 người trùng ngày sinh trong 23 người (≈ 50,7%) bằng biến cố đối"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-29/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-29/"
+  },
+  {
+   "id": "toan-e/toan-30",
+   "khoa": "toan-e",
+   "cap": 2,
+   "tieu_de": "Xét nghiệm dương tính thì chắc chắn mắc bệnh?",
+   "mo_ta": "Vẽ cây tần số cho 1000 người giả định để tính xác suất mắc bệnh khi xét nghiệm dương tính.",
+   "muc_tieu": [
+    "Vẽ cây tần số cho 1000 người giả định, tính P(bệnh | dương tính) ≈ 27%, giải thích vì sao thấp hơn 90%, và tính lại đúng khi tỉ lệ bệnh là 20%"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-30/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-30/"
+  },
+  {
+   "id": "toan-e/toan-31",
+   "khoa": "toan-e",
+   "cap": 2,
+   "tieu_de": "Ai ném đều tay hơn?",
+   "mo_ta": "Hai người ném nắp chai về một vạch 2 m, đo khoảng cách, tính trung bình và độ lệch chuẩn.",
+   "muc_tieu": [
+    "Ghi 8 lần ném của 2 người, tính đúng số trung bình, khoảng biến thiên và độ lệch chuẩn; chọn người đều tay hơn và nói lý do bằng số"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-31/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-31/"
+  },
+  {
+   "id": "toan-e/toan-32",
+   "khoa": "toan-e",
+   "cap": 2,
+   "tieu_de": "Đúng 40 lần có phải luôn đúng?",
+   "mo_ta": "Kiểm công thức n² + n + 41 cho ra số nguyên tố, tìm phản ví dụ, rồi tự chứng minh một mệnh đề nhỏ.",
+   "muc_tieu": [
+    "Tìm phản ví dụ n = 40 cho mệnh đề 'n² + n + 41 luôn là số nguyên tố', nói khác biệt giữa kiểm tra và chứng minh, và chứng minh được n² + n luôn chẵn"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-32/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-32/"
+  },
+  {
+   "id": "toan-e/toan-33",
+   "khoa": "toan-e",
+   "cap": 3,
+   "tieu_de": "Đo chiều cao toà nhà mà không đến được chân nhà?",
+   "mo_ta": "Tự làm thước đo góc nâng, đo từ hai chỗ đứng và tính chiều cao bằng lượng giác.",
+   "muc_tieu": [
+    "Làm thước đo góc nâng, kiểm trên một vật biết chiều cao (lệch dưới 10%), rồi đo một toà nhà từ 2 chỗ đứng và tính được chiều cao"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-33/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-33/"
+  },
+  {
+   "id": "toan-e/toan-34",
+   "khoa": "toan-e",
+   "cap": 3,
+   "tieu_de": "Bánh xe quay thì một điểm trên vành vẽ ra đường gì?",
+   "mo_ta": "Xoay một đĩa giấy mỗi lần 45°, đo độ cao của một chấm trên vành, vẽ đồ thị và nhận ra hàm sin.",
+   "muc_tieu": [
+    "Đo độ cao chấm ở 9 vị trí từ 0° đến 360°, vẽ đồ thị, nhận ra dạng y = R sin x, nói đúng biên độ và chu kỳ"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-34/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-34/"
+  },
+  {
+   "id": "toan-e/toan-35",
+   "khoa": "toan-e",
+   "cap": 3,
+   "tieu_de": "Vẽ thẳng mà sao nét bút lại chéo?",
+   "mo_ta": "Vẽ dọc theo một cây thước đang bị kéo ngang. Nét chéo trên giấy là tổng của hai vectơ.",
+   "muc_tieu": [
+    "Tạo nét chéo bằng thước trượt, vẽ hai vectơ và tổng của chúng theo quy tắc hình bình hành, và chỉ được hướng cần vẽ để nét đi thẳng lên"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/toan/toan-35/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-35/"
+  },
+  {
+   "id": "toan-e/toan-36",
+   "khoa": "toan-e",
+   "cap": 3,
+   "tieu_de": "Ba khoảng cách có tìm ra một điểm?",
+   "mo_ta": "Trò tìm điểm bí mật: biết khoảng cách tới 3 trạm, vẽ 3 đường tròn bằng compa, rồi viết phương trình đường tròn.",
+   "muc_tieu": [
+    "Tìm đúng điểm bí mật từ 3 khoảng cách bằng compa (lệch dưới 3 mm), giải thích vì sao 2 khoảng cách chưa đủ, viết đúng phương trình 1 đường tròn trên hệ trục"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-36/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-36/"
   }
  ]
 }
