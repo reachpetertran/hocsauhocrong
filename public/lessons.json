@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 208,
+ "so_bai": 218,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -305,6 +305,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-15/"
   },
   {
+   "id": "tvm/hh-03",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Nguyên tử và bảng tuần hoàn",
+   "mo_ta": "Mỗi ô của bảng tuần hoàn là một tấm thẻ căn cước của nguyên tố. Bảng còn giúp Mendeleev đoán trước những nguyên tố chưa ai tìm ra.",
+   "muc_tieu": [
+    "Đọc ô của một nguyên tố và nói 3 thông tin từ ô đó"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-03/"
+  },
+  {
    "id": "tvm/tl-03",
    "khoa": "tvm",
    "cap": 2,
@@ -410,6 +425,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ch-16/"
   },
   {
+   "id": "tvm/hh-04",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Liên kết: vì sao nguyên tử dính với nhau",
+   "mo_ta": "Muối và đường đều trắng, đều tan trong nước, nhưng ở tầng hạt rất khác nhau: muối là các ion trái dấu hút nhau, đường là các phân tử.",
+   "muc_tieu": [
+    "Giải thích muối và đường khác nhau thế nào ở tầng hạt"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-04/"
+  },
+  {
    "id": "tvm/ks-04",
    "khoa": "tvm",
    "cap": 4,
@@ -453,6 +483,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-04/"
+  },
+  {
+   "id": "tvm/hh-05",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Cấu trúc quyết định tính chất",
+   "mo_ta": "Kim cương và ruột bút chì (than chì) đều chỉ là cacbon. Cách các nguyên tử nối với nhau làm một thứ cứng nhất, một thứ mềm đến mức viết được.",
+   "muc_tieu": [
+    "Giải thích vì sao kim cương và than chì cùng là cacbon mà khác nhau"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-05/"
   },
   {
    "id": "tvm/tl-05",
@@ -500,6 +545,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-05/"
   },
   {
+   "id": "tvm/hh-06",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Lực giữa các phân tử: màng mặt của nước",
+   "mo_ta": "Một đồng xu chứa được bao nhiêu giọt nước trước khi tràn? Nhiều hơn bạn nghĩ, vì phân tử nước kéo nhau tạo một \"lớp da\" trên mặt.",
+   "muc_tieu": [
+    "Đếm số giọt nước trên một đồng xu và giải thích bằng lực giữa các phân tử"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-06/"
+  },
+  {
    "id": "tvm/tl-06",
    "khoa": "tvm",
    "cap": 2,
@@ -528,6 +588,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-06/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-06/"
+  },
+  {
+   "id": "tvm/hh-07",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Phản ứng hóa học và bảo toàn khối lượng",
+   "mo_ta": "Đá tan là biến đổi vật lí; trứng chín, sắt gỉ là biến đổi hóa học. Trong mọi phản ứng, nguyên tử không mất đi, chỉ đổi cách nối.",
+   "muc_tieu": [
+    "Phân biệt biến đổi vật lí và hóa học trong 5 việc ở bếp"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-07/"
   },
   {
    "id": "tvm/tl-07",
@@ -560,6 +635,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-07/"
   },
   {
+   "id": "tvm/hh-08",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Mol: đếm hạt bằng cách cân",
+   "mo_ta": "Không ai đếm được từng phân tử nước. Nhà hóa học cân rồi chia, như người bán hàng cân đinh thay vì đếm. Một thìa nước có khoảng 10²³ phân tử.",
+   "muc_tieu": [
+    "Ước số phân tử nước trong 1 thìa nước bằng phép tính mol"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-08/"
+  },
+  {
    "id": "tvm/tl-08",
    "khoa": "tvm",
    "cap": 2,
@@ -588,6 +678,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-08/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-08/"
+  },
+  {
+   "id": "tvm/hh-09",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Năng lượng trong phản ứng: tỏa nhiệt, thu nhiệt",
+   "mo_ta": "Bếp gas tỏa nhiệt; túi chườm lạnh hút nhiệt. Mỗi biến đổi đều đi kèm năng lượng vào hoặc ra.",
+   "muc_tieu": [
+    "Kể 2 phản ứng tỏa nhiệt và 1 phản ứng thu nhiệt trong đời sống"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-09/"
   },
   {
    "id": "tvm/ks-09",
@@ -635,6 +740,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-09/"
   },
   {
+   "id": "tvm/hh-10",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Tốc độ phản ứng",
+   "mo_ta": "Thức ăn để ngoài nhanh hỏng hơn trong tủ lạnh vì phản ứng chạy chậm khi lạnh. Bốn yếu tố làm phản ứng nhanh hay chậm.",
+   "muc_tieu": [
+    "Giải thích vì sao thức ăn trong tủ lạnh lâu hỏng hơn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-10/"
+  },
+  {
    "id": "tvm/tl-10",
    "khoa": "tvm",
    "cap": 2,
@@ -665,6 +785,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-10/"
   },
   {
+   "id": "tvm/hh-11",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Cân bằng hóa học: phản ứng đi cả hai chiều",
+   "mo_ta": "Chai nước có ga đóng kín trông yên tĩnh, nhưng khí CO₂ vẫn liên tục tan vào và thoát ra với tốc độ bằng nhau. Mở nắp là phá cân bằng đó.",
+   "muc_tieu": [
+    "Giải thích nước có ga xì hơi khi mở nắp bằng ý cân bằng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-11/"
+  },
+  {
    "id": "tvm/tl-11",
    "khoa": "tvm",
    "cap": 2,
@@ -693,6 +828,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-11/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-11/"
+  },
+  {
+   "id": "tvm/hh-12",
+   "khoa": "tvm",
+   "cap": 3,
+   "tieu_de": "Axit, bazơ và chất chỉ thị",
+   "mo_ta": "Nước bắp cải tím đổi màu theo chất bạn thêm vào: đỏ hồng với axit, xanh lá hoặc vàng với bazơ. Một chất chỉ thị làm từ rau trong bếp.",
+   "muc_tieu": [
+    "Xếp 5 chất ở bếp theo axit hay bazơ bằng nước bắp cải tím"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-12/"
   },
   {
    "id": "tvm/tl-12",
