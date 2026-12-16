@@ -41,10 +41,10 @@ giai_doan:
     mach: cong-dan
     ten: Công dân nhỏ bậc C
     ten_en: Young citizens, level C
-    bai: "8 bài mới"
-    bai_en: "8 new lessons"
-    moc: Làm sau cùng. Duyệt từng bài
-    moc_en: Last. Each lesson reviewed
+    bai: "8 bài mới (cd-01 đến cd-08), cd-05 nâng cấp buổi n21 trong app"
+    bai_en: "8 new lessons (cd-01 to cd-08); cd-05 upgrades app session n21"
+    moc: Đã đăng, Peter duyệt từng bài 16/12/2026. Chưa dạy thử
+    moc_en: Published, each lesson reviewed by Peter on 16/12/2026. Not yet tried at home
   - so: 6
     ten: "Cách học, cách nghĩ (4 nhóm)"
     ten_en: "How to learn, how to think (4 groups)"

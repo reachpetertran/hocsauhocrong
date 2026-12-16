@@ -2,8 +2,128 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 105,
+ "so_bai": 113,
  "bai": [
+  {
+   "id": "cd-c/cd-01",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Không có luật chơi thì sao?",
+   "mo_ta": "Cả nhà chơi một trò quen hai lần, lần đầu không có luật, lần sau có luật, rồi con nói luật chơi giúp được gì.",
+   "muc_tieu": [
+    "Nêu 2 việc đã xảy ra khi chơi không có luật, mỗi việc có \"vì…\", và nói 1 điều luật chơi giúp cả nhà"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-01/"
+  },
+  {
+   "id": "cd-c/cd-02",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Ai làm ra luật trong nhà mình?",
+   "mo_ta": "Con liệt kê luật đang có trong nhà, hỏi ai đặt và vì sao, rồi viết 3 luật nhà có lý do và đề xuất 1 luật mới để cả nhà bàn.",
+   "muc_tieu": [
+    "Viết 3 luật nhà, mỗi luật ghi ai đặt và lý do \"vì…\"; đề xuất 1 luật mới có lý do"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-02/"
+  },
+  {
+   "id": "cd-c/cd-03",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Luật tốt là luật thế nào?",
+   "mo_ta": "Con xét 3 luật giả định theo ba câu hỏi: có công bằng không, có rõ không, có làm được không, rồi sửa luật chưa tốt.",
+   "muc_tieu": [
+    "Xét 3 luật giả định theo 3 tiêu chí công bằng, rõ, làm được; chỉ đúng luật nào thiếu tiêu chí nào và viết lại 1 luật cho đủ 3 tiêu chí"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-03/"
+  },
+  {
+   "id": "cd-c/cd-04",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Nội quy lớp được làm ra thế nào?",
+   "mo_ta": "Con kể theo lời mình nội quy lớp có những gì và được làm ra qua các bước nào, tách điều con thấy với điều con đoán, rồi chọn một câu hỏi lịch sự để hỏi cô.",
+   "muc_tieu": [
+    "Kể ít nhất 3 bước nội quy lớp được làm ra, theo thứ tự, mỗi bước ghi \"con thấy\" hoặc \"con đoán\""
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-04/"
+  },
+  {
+   "id": "cd-c/cd-05",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Biển báo giao thông nói gì?",
+   "mo_ta": "Con tìm 5 biển báo quanh nhà, xếp vào nhóm theo hình dạng và màu, nói nghĩa của biển và vì sao biển đặt ở chỗ đó.",
+   "muc_tieu": [
+    "Xếp đúng 5 biển báo vào nhóm theo hình dạng và màu, nói nghĩa của từng biển và 1 lý do biển đặt ở chỗ đó"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-05/"
+  },
+  {
+   "id": "cd-c/cd-06",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Quyền khác \"muốn\" ở đâu?",
+   "mo_ta": "Con xếp 10 thẻ vào hai nhóm: quyền (điều mọi trẻ em cần để sống an toàn, khoẻ, lớn lên) và muốn (điều mình thích có), nói lý do từng thẻ.",
+   "muc_tieu": [
+    "Phân loại đúng ít nhất 8/10 thẻ vào nhóm \"quyền\" hoặc \"muốn\", nói lý do cho 2 thẻ khó"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-06/"
+  },
+  {
+   "id": "cd-c/cd-07",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Trẻ em có những quyền gì theo luật Việt Nam?",
+   "mo_ta": "Con đọc nguyên văn 4 điều về quyền và 1 khoản về bổn phận trong Luật Trẻ em, nói lại bằng lời mình và nối mỗi điều với một việc trong nhà.",
+   "muc_tieu": [
+    "Nêu đúng 3 quyền và 1 bổn phận của trẻ em theo Luật Trẻ em, mỗi điều kèm 1 ví dụ trong nhà"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-07/"
+  },
+  {
+   "id": "cd-c/cd-08",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Khi bị bắt nạt, con nhờ ai?",
+   "mo_ta": "Con nhận ra bắt nạt qua 3 dấu hiệu, vẽ bàn tay 5 người tin cậy, nhớ số 111, và tập nói một câu nhờ giúp.",
+   "muc_tieu": [
+    "Nêu 3 người hoặc kênh giúp (trong đó có 1 người ở trường và tổng đài 111) và nói được 1 câu nhờ giúp có: chuyện gì, ở đâu, bao lâu"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-08/"
+  },
   {
    "id": "doc-b/doc-01",
    "khoa": "doc-b",
