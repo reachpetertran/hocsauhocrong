@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 228,
+ "so_bai": 238,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -260,6 +260,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-02/"
   },
   {
+   "id": "tvm/tv-02",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Bầu trời nhìn từ Trái Đất: chuyển động biểu kiến",
+   "mo_ta": "Mặt Trăng mọc ở phía đông, lặn ở phía tây, nhưng mỗi tối lại lệch về phía đông một chút. Ghi 3 tối liền là thấy hai chuyển động chồng lên nhau.",
+   "muc_tieu": [
+    "Ghi vị trí Mặt Trăng 3 tối liền và giải thích vì sao nó đổi chỗ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-02/"
+  },
+  {
    "id": "chcn/ch-03",
    "khoa": "chcn",
    "cap": 1,
@@ -515,6 +530,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-04/"
   },
   {
+   "id": "tvm/tv-04",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Hấp dẫn chi phối vũ trụ",
+   "mo_ta": "Mặt Trăng luôn bị Trái Đất kéo, vậy sao nó không rơi xuống? Câu trả lời: nó đang rơi, chỉ là nó cũng đang bay ngang đủ nhanh.",
+   "muc_tieu": [
+    "Giải thích vì sao Mặt Trăng không rơi xuống Trái Đất"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-04/"
+  },
+  {
    "id": "tvm/hh-05",
    "khoa": "tvm",
    "cap": 3,
@@ -650,6 +680,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-06/"
   },
   {
+   "id": "tvm/tv-06",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Đo khoảng cách tới sao: thị sai",
+   "mo_ta": "Giơ ngón tay, nháy mắt trái rồi mắt phải: ngón tay như nhảy chỗ. Nhà thiên văn làm đúng việc đó, nhưng hai \"mắt\" là hai đầu quỹ đạo Trái Đất.",
+   "muc_tieu": [
+    "Làm thí nghiệm nháy từng mắt nhìn ngón tay và nối với cách đo thị sai"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-06/"
+  },
+  {
    "id": "tvm/hh-07",
    "khoa": "tvm",
    "cap": 3,
@@ -708,6 +753,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-07/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-07/"
+  },
+  {
+   "id": "tvm/tv-07",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Hệ Mặt Trời hình thành thế nào",
+   "mo_ta": "Vì sao các hành tinh đều quay cùng chiều, gần như trên một mặt phẳng, và vì sao hành tinh đá ở trong còn hành tinh khí khổng lồ ở ngoài? Một mô hình giải thích được cả ba.",
+   "muc_tieu": [
+    "Kể 3 bước hình thành Hệ Mặt Trời theo mô hình hiện nay"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-07/"
   },
   {
    "id": "tvm/hh-08",
@@ -770,6 +830,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-08/"
   },
   {
+   "id": "tvm/tv-08",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Vòng đời của sao",
+   "mo_ta": "Khối lượng quyết định số phận một ngôi sao. Sao như Mặt Trời kết thúc êm đềm; sao rất lớn kết thúc bằng một vụ nổ.",
+   "muc_tieu": [
+    "Nêu số phận của một sao nhỏ và một sao lớn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-08/"
+  },
+  {
    "id": "tvm/hh-09",
    "khoa": "tvm",
    "cap": 3,
@@ -828,6 +903,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-09/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-09/"
+  },
+  {
+   "id": "tvm/tv-09",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Chúng ta làm từ bụi sao",
+   "mo_ta": "Oxy trong hơi thở, sắt trong máu: phần lớn các nguyên tố này được tạo ra trong lòng những ngôi sao đã chết từ trước khi Mặt Trời ra đời.",
+   "muc_tieu": [
+    "Giải thích các nguyên tố trong cơ thể người đến từ đâu"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-09/"
   },
   {
    "id": "tvm/hh-10",
@@ -890,6 +980,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-10/"
   },
   {
+   "id": "tvm/tv-10",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Thiên hà và vật chất tối",
+   "mo_ta": "Các sao ở rìa Dải Ngân Hà quay quá nhanh so với lượng vật chất ta thấy. Có thêm khối lượng mà ta không nhìn thấy: chắc chắn đến đâu, và chưa biết gì?",
+   "muc_tieu": [
+    "Nêu 1 bằng chứng cho vật chất tối và mức chắc chắn của nó"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-10/"
+  },
+  {
    "id": "tvm/hh-11",
    "khoa": "tvm",
    "cap": 3,
@@ -948,6 +1053,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-11/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-11/"
+  },
+  {
+   "id": "tvm/tv-11",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Vũ trụ giãn nở",
+   "mo_ta": "\"Big Bang\" nghe như một quả bom nổ giữa khoảng trống. Mô hình khoa học nói khác: chính không gian giãn ra, ở mọi nơi cùng lúc, và không có tâm.",
+   "muc_tieu": [
+    "Giải thích vì sao Big Bang không phải vụ nổ vào một khoảng trống"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-11/"
   },
   {
    "id": "tvm/hh-12",
@@ -1010,6 +1130,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-12/"
   },
   {
+   "id": "tvm/tv-12",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Ngoại hành tinh và khả năng có sự sống",
+   "mo_ta": "Ta đã biết hàng nghìn hành tinh quanh các sao khác. Nhưng \"tìm thấy hành tinh giống Trái Đất\" khác hẳn \"tìm thấy sự sống\".",
+   "muc_tieu": [
+    "Nêu 2 cách tìm ngoại hành tinh và mức bằng chứng về sự sống ngoài Trái Đất"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-12/"
+  },
+  {
    "id": "tvm/hh-13",
    "khoa": "tvm",
    "cap": 3,
@@ -1068,6 +1203,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-13/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-13/"
+  },
+  {
+   "id": "tvm/tv-13",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Thiên văn là hoạt động của con người: lịch, văn hóa, ô nhiễm ánh sáng",
+   "mo_ta": "Người xưa nhìn trời để làm lịch. Ngày nay nhiều người lớn lên mà chưa từng thấy Dải Ngân Hà. Đếm sao ở hai nơi là đo được sự khác biệt ấy.",
+   "muc_tieu": [
+    "Đếm số sao thấy được ở 2 nơi khác nhau và giải thích chênh lệch"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-13/"
   },
   {
    "id": "cd-c/cd-01",
