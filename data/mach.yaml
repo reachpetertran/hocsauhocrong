@@ -476,3 +476,21 @@ mon_nguoi_lon:
       - [ks-11, "Tiến hóa không có mục đích", "Sửa 2 câu kiểu \"hươu cao cổ có cổ dài để với lá cao\"", "Evolution has no goal", "Fix 2 sentences like \"giraffes grew long necks in order to reach high leaves\""]
       - [ks-12, "Hệ thống và cân bằng trong cơ thể", "Giải thích cơ thể giữ nhiệt độ thế nào khi trời nóng", "Systems and balance in the body", "Explain how the body keeps its temperature on a hot day"]
       - [ks-13, "Thang đo và ước lượng", "Ước lượng 3 con số đời thường bằng cách chia nhỏ, sai không quá 10 lần", "Scale and estimation", "Estimate 3 everyday numbers by breaking them down, within a factor of 10"]
+  - ten: "Thiên văn học"
+    ten_en: "Astronomy"
+    y: "Suy luận từ ánh sáng và những vật không thể chạm tới; luôn nhớ thang khoảng cách."
+    y_en: "Reason from light and from things we can never touch; keep the scale of distance in mind."
+    bai:
+      - [tv-01, "Thiên văn học: biết về những thứ không bao giờ chạm tới", "Dựng mô hình tỉ lệ Mặt Trời – Trái Đất bằng đồ trong nhà, và nói được 2 điều ta biết về Mặt Trời mà không cần chạm tới", "Astronomy: knowing things we can never touch", "Build a Sun–Earth scale model from household items, and state 2 things we know about the Sun without touching it"]
+      - [tv-02, "Bầu trời nhìn từ Trái Đất: chuyển động biểu kiến", "Ghi vị trí Mặt Trăng 3 tối liền và giải thích vì sao nó đổi chỗ", "The sky seen from Earth: apparent motion", "Record the Moon's position on 3 nights and explain why it moves"]
+      - [tv-03, "Vì sao có mùa?", "Dùng đèn pin và tờ giấy cho thấy nắng xiên trải rộng hơn nắng thẳng, và giải thích vì sao Úc vào hè khi miền Bắc Việt Nam vào đông", "Why are there seasons?", "Use a torch and paper to show slanted light spreads wider than direct light, and explain why Australia has summer when northern Vietnam has winter"]
+      - [tv-04, "Hấp dẫn chi phối vũ trụ", "Giải thích vì sao Mặt Trăng không rơi xuống Trái Đất", "Gravity shapes the Universe", "Explain why the Moon doesn't fall onto Earth"]
+      - [tv-05, "Ánh sáng kể gì về một ngôi sao?", "Dùng một đĩa CD cũ quan sát quang phổ của 2 loại đèn trong nhà, vẽ lại, và nêu 3 điều nhà thiên văn đọc được từ vạch quang phổ", "What does light tell us about a star?", "Use an old CD to look at the spectra of 2 kinds of household lamp, sketch them, and name 3 things astronomers read from spectral lines"]
+      - [tv-06, "Đo khoảng cách tới sao: thị sai", "Làm thí nghiệm nháy từng mắt nhìn ngón tay và nối với cách đo thị sai", "Measuring the distance to stars: parallax", "Do the one-eye-then-the-other finger test and link it to parallax"]
+      - [tv-07, "Hệ Mặt Trời hình thành thế nào", "Kể 3 bước hình thành Hệ Mặt Trời theo mô hình hiện nay", "How the Solar System formed", "Describe 3 stages of Solar System formation in the current model"]
+      - [tv-08, "Vòng đời của sao", "Nêu số phận của một sao nhỏ và một sao lớn", "The life of a star", "State the fate of a small star and a large star"]
+      - [tv-09, "Chúng ta làm từ bụi sao", "Giải thích các nguyên tố trong cơ thể người đến từ đâu", "We are made of stardust", "Explain where the elements in your body came from"]
+      - [tv-10, "Thiên hà và vật chất tối", "Nêu 1 bằng chứng cho vật chất tối và mức chắc chắn của nó", "Galaxies and dark matter", "Give 1 piece of evidence for dark matter and how certain it is"]
+      - [tv-11, "Vũ trụ giãn nở", "Giải thích vì sao Big Bang không phải vụ nổ vào một khoảng trống", "The expanding Universe", "Explain why the Big Bang was not an explosion into empty space"]
+      - [tv-12, "Ngoại hành tinh và khả năng có sự sống", "Nêu 2 cách tìm ngoại hành tinh và mức bằng chứng về sự sống ngoài Trái Đất", "Exoplanets and the possibility of life", "Name 2 ways to find exoplanets and the state of evidence for life elsewhere"]
+      - [tv-13, "Thiên văn là hoạt động của con người: lịch, văn hóa, ô nhiễm ánh sáng", "Đếm số sao thấy được ở 2 nơi khác nhau và giải thích chênh lệch", "Astronomy as a human activity: calendars, culture, light pollution", "Count visible stars in 2 places and explain the difference"]

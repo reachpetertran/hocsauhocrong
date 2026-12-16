@@ -32,7 +32,7 @@ NHAN = {'Đã xác nhận': 'xac-nhan', 'Verified': 'xac-nhan', 'Suy luận': 's
         'Ví dụ giả định': 'suy-luan', 'Hypothetical example': 'suy-luan'}
 TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', 'hoi-nguon'),
            ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan'), ('ch-', 'cach-hoc-cach-nghi'),
-           ('tr-', 'cach-hoc-cach-nghi'), ('tl-', 'cach-hoc-cach-nghi'), ('hh-', 'cach-hoc-cach-nghi'), ('ks-', 'cach-hoc-cach-nghi')]
+           ('tr-', 'cach-hoc-cach-nghi'), ('tl-', 'cach-hoc-cach-nghi'), ('hh-', 'cach-hoc-cach-nghi'), ('ks-', 'cach-hoc-cach-nghi'), ('tv-', 'cach-hoc-cach-nghi')]
 CHCN = 'cach-hoc-cach-nghi'  # phần "Cách học, cách nghĩ" cho người lớn: bài ch-NN, URL /cach-hoc-cach-nghi/<id>/ và /en/how-to-learn/<id>/
 
 # Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
@@ -307,7 +307,7 @@ def the_mach(m, so_dang, en):
 def build(out, preview):
     data = yaml.safe_load(open(os.path.join(GOC, 'data', 'mach.yaml'), encoding='utf-8'))
     mach, nhom = data['mach'], data['nhom_nguoi_lon']
-    mon = data.get('mon_nguoi_lon', [])  # Thư viện môn: Triết học tr-, Tâm lý học tl-, Hoá học hh-, Khoa học ks-
+    mon = data.get('mon_nguoi_lon', [])  # Thư viện môn: Triết học tr-, Tâm lý học tl-, Hoá học hh-, Khoa học ks-, Thiên văn tv-
     slug_en = {m['slug']: m['slug_en'] for m in mach}
     slug_en[CHCN] = 'how-to-learn'
     ds = doc_bai(slug_en)
@@ -571,8 +571,8 @@ def build(out, preview):
                                                     'Articles not yet field-tested say so. Each article lists its sources at the end.') + '</p>')
         return s
     hai('chcn', ('Cách học, cách nghĩ', 'How to learn, how to think'),
-        ('Bài ngắn về học sâu, học rộng, ghi chú, tự học suốt đời, áp dụng vào đời sống, và thư viện từng môn: Triết học, Tâm lý học, Hóa học, Vật lí, Sinh học.',
-         'Short articles on learning deep and wide, note-taking, lifelong self-study and everyday use, plus a library by subject: philosophy, psychology, chemistry, physics, biology.'),
+        ('Bài ngắn về học sâu, học rộng, ghi chú, tự học suốt đời, áp dụng vào đời sống, và thư viện từng môn: Triết học, Tâm lý học, Hóa học, Vật lí, Sinh học, Thiên văn học.',
+         'Short articles on learning deep and wide, note-taking, lifelong self-study and everyday use, plus a library by subject: philosophy, psychology, chemistry, physics, biology, astronomy.'),
         (trang_chcn(False), trang_chcn(True)))
 
     # Lộ trình: kế hoạch tổng thể (data/lo-trinh.yaml)
@@ -665,9 +665,9 @@ def build(out, preview):
               f'{k("Cách học, cách nghĩ", "How to learn, how to think")}</a></h2>'
               f'<p class="small muted">{k("Người lớn, học sinh từ lớp 10", "Adults, students from grade 10")} · {e(g6.get(k("bai", "bai_en"), ""))}</p>'
               '<p>' + k('Phần cho người lớn: 16 bài nền (4 nhóm × 4 bài) và thư viện "Đi sâu từng môn" (Triết học, Tâm lý học, Hóa học, '
-                        'Vật lí và Sinh học), mỗi môn một bài cổng và các ý lớn. Nghiên cứu riêng cho phần này làm ngày 16/12/2026.',
+                        'Vật lí và Sinh học, Thiên văn học), mỗi môn một bài cổng và các ý lớn. Nghiên cứu riêng cho phần này làm ngày 16/12/2026.',
                         'The adult part: 16 core articles (4 groups × 4) and a "Go deeper by subject" library (philosophy, psychology, '
-                        'chemistry, physics and biology), each with a gateway article and its big ideas. Its own research was done on '
+                        'chemistry, physics and biology, astronomy), each with a gateway article and its big ideas. Its own research was done on '
                         '16 December 2026.') + '</p>')
         if CHCN in khung:
             s += khoi_khung(khung[CHCN], en)

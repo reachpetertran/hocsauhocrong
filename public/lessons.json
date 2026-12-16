@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 185,
+ "so_bai": 188,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -123,6 +123,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-01/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-01/"
+  },
+  {
+   "id": "tvm/tv-01",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Thiên văn học: biết về những thứ không bao giờ chạm tới",
+   "mo_ta": "Bài cổng của môn Thiên văn: mọi điều ta biết về sao đến từ ánh sáng và từ phép suy luận. Bắt đầu bằng mô hình tỉ lệ Mặt Trời – Trái Đất.",
+   "muc_tieu": [
+    "Dựng mô hình tỉ lệ Mặt Trời – Trái Đất bằng đồ trong nhà, và nói được 2 điều ta biết về Mặt Trời mà không cần chạm tới"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-01/"
   },
   {
    "id": "chcn/ch-02",
@@ -290,6 +305,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-03/"
   },
   {
+   "id": "tvm/tv-03",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Vì sao có mùa?",
+   "mo_ta": "Mùa không do Trái Đất lúc gần lúc xa Mặt Trời. Nguyên nhân là trục Trái Đất nghiêng, làm ánh nắng chiếu lúc thẳng lúc xiên.",
+   "muc_tieu": [
+    "Dùng đèn pin và tờ giấy cho thấy nắng xiên trải rộng hơn nắng thẳng, và giải thích vì sao Úc vào hè khi miền Bắc Việt Nam vào đông"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-03/"
+  },
+  {
    "id": "chcn/ch-04",
    "khoa": "chcn",
    "cap": 1,
@@ -363,6 +393,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-04/"
+  },
+  {
+   "id": "tvm/tv-05",
+   "khoa": "tvm",
+   "cap": 5,
+   "tieu_de": "Ánh sáng kể gì về một ngôi sao?",
+   "mo_ta": "Tách ánh sáng thành dải màu, ta thấy các vạch riêng của từng nguyên tố. Từ đó biết sao làm bằng gì, nóng cỡ nào, đang chuyển động ra sao.",
+   "muc_tieu": [
+    "Dùng một đĩa CD cũ quan sát quang phổ của 2 loại đèn trong nhà, vẽ lại, và nêu 3 điều nhà thiên văn đọc được từ vạch quang phổ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tv-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tv-05/"
   },
   {
    "id": "tvm/tl-06",
