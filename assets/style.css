@@ -303,3 +303,14 @@ main a,main li,main td,main th{overflow-wrap:anywhere}
   .lesson li{margin-bottom:1pt}
   .lesson hr{margin:4pt 0}
 }
+
+/* Lộ trình */
+.buoc{counter-reset:b;list-style:none;padding:0;display:grid;gap:.5rem;margin:.6rem 0 1.4rem}
+.buoc li{counter-increment:b;position:relative;padding:.6rem .8rem .6rem 3.2rem;background:var(--c-surface);border:2px solid var(--c-line);border-radius:var(--bo-nho)}
+.buoc li::before{content:counter(b);position:absolute;left:.8rem;top:.5rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--m);color:#fff;font-family:var(--f-title);font-weight:800;text-align:center;line-height:1.7rem}
+.lt-mach{margin-top:2.4rem;padding-top:1rem;border-top:3px solid var(--c-line)}
+.lt-mach .so{display:inline-block;min-width:2.2rem;padding:0 .5rem;margin-right:.3rem;border-radius:999px;background:var(--m2);color:var(--m-on);text-align:center;font-size:.95em}
+.lt-mach.m-toan .so{background:#fff1c2}.lt-mach.m-kh .so{background:#dcedf5}.lt-mach.m-su .so{background:#efe3d6}.lt-mach.m-doc .so{background:#fde3e9}.lt-mach.m-cd .so{background:#e3e7f3}
+.lt-ds{margin:.6rem 0 1rem}
+.lt-ds summary{cursor:pointer;font-family:var(--f-title);font-weight:700;padding:.4rem 0}
+.lt-bang table{min-width:600px}

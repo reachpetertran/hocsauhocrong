@@ -1,0 +1,148 @@
+# Trang Lộ trình (song ngữ). Nguồn: file 01-tom-tat-quyet-dinh, 03-khung-noi-dung, 07-bao-cao-nghien-cuu (16/12/2026).
+# Mọi thứ tự và mốc là DỰ KIẾN [Suy luận], có thể đổi sau mỗi đợt dạy thử.
+# Mạch nhạy cảm (nhay_cam trong mach.yaml): KHÔNG ghi tên bài dự kiến lên trang công khai khi Peter chưa duyệt.
+# giai_doan.mach: slug trong mach.yaml -> trang tự đếm số bài đã đăng.
+
+giai_doan:
+  - so: 1
+    mach: toan
+    ten: Toán bậc B
+    ten_en: Maths, level B
+    bai: "12 bài mới"
+    bai_en: "12 new lessons"
+    moc: Trước tháng 9/2027
+    moc_en: Before September 2027
+  - so: 2
+    mach: doc-p4c
+    ten: Đọc và P4C
+    ten_en: Reading and P4C
+    bai: "5 bài mới + 24 buổi P4C chuyển từ app"
+    bai_en: "5 new lessons + 24 P4C sessions moved from the app"
+    moc: Trước tháng 9/2027
+    moc_en: Before September 2027
+  - so: 3
+    mach: khoa-hoc
+    ten: Khoa học bậc C
+    ten_en: Science, level C
+    bai: "12 bài mới"
+    bai_en: "12 new lessons"
+    moc: Bắt đầu trước tháng 9/2027
+    moc_en: Starts before September 2027
+  - so: 4
+    mach: hoi-nguon
+    ten: Lịch sử hỏi nguồn bậc C
+    ten_en: History by asking about sources, level C
+    bai: "10 bài mới hoặc nâng cấp + 24 buổi chuyển từ app"
+    bai_en: "10 new or upgraded lessons + 24 sessions moved from the app"
+    moc: Sau mạch Toán. Duyệt từng bài
+    moc_en: After Maths. Each lesson reviewed
+  - so: 5
+    mach: cong-dan
+    ten: Công dân nhỏ bậc C
+    ten_en: Young citizens, level C
+    bai: "8 bài mới"
+    bai_en: "8 new lessons"
+    moc: Làm sau cùng. Duyệt từng bài
+    moc_en: Last. Each lesson reviewed
+  - so: 6
+    ten: "Cách học, cách nghĩ (4 nhóm)"
+    ten_en: "How to learn, how to think (4 groups)"
+    bai: "Chưa định số bài"
+    bai_en: "Number of articles not set"
+    moc: Sau khi có nghiên cứu riêng cho người lớn
+    moc_en: After separate research for adults
+  - so: 7
+    ten: Toán và Khoa học bậc D–E
+    ten_en: Maths and Science, levels D–E
+    bai: "Chưa lên danh sách bài"
+    bai_en: "No lesson list yet"
+    moc: Sau 2028
+    moc_en: After 2028
+  - so: 8
+    ten: Lịch sử bậc D–E
+    ten_en: History, levels D–E
+    bai: "Chưa lên danh sách bài"
+    bai_en: "No lesson list yet"
+    moc: Chưa xếp lịch
+    moc_en: Not scheduled
+
+# Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
+khung:
+  - mach: chung
+    ten: Cả site
+    ten_en: The whole site
+    y:
+      - "Chương trình giàu kiến thức, có trình tự rõ (Core Knowledge, Grissmer và cộng sự 2023): điểm đọc lớp 3–6 tăng khoảng 16 bách phân vị ở nhóm theo học; toán không thấy khác biệt có ý nghĩa thống kê."
+      - "Đọc theo chủ đề (MORE, Kim và cộng sự): trẻ lớp 1–2 biết thêm từ vựng của chủ đề, nhưng điểm đọc tổng quát gần như không đổi."
+      - "Gợi nhớ (Adesope và cộng sự 2017, 272 hiệu ứng) và ôn xen kẽ (Rohrer và cộng sự 2020, toán lớp 7): mỗi bài mở đầu bằng 2 câu ôn bài cũ."
+      - "Chưa tìm được thử nghiệm tốt cho cách học “liên môn lỏng” ở tiểu học. Vì vậy site theo môn là chính, cứ 4–6 tuần có một “câu hỏi lớn” nối 3–4 bài của các môn."
+    y_en:
+      - "Knowledge-rich, sequenced curriculum (Core Knowledge, Grissmer et al. 2023): reading scores in grades 3–6 rose about 16 percentile points for children who attended; no statistically significant effect on maths."
+      - "Topic-based reading (MORE, Kim et al.): grade 1–2 children learned more topic vocabulary, but general reading scores barely changed."
+      - "Retrieval practice (Adesope et al. 2017, 272 effects) and interleaving (Rohrer et al. 2020, grade 7 maths): every lesson opens with 2 review questions."
+      - "We found no good trials of loose “cross-subject” units in primary school. So the site is organised by subject, with a “big question” every 4–6 weeks linking 3–4 lessons across subjects."
+    nguon:
+      - ["Grissmer và cộng sự, EdWorkingPaper 23-755 (2023)", "https://edworkingpapers.com/sites/default/files/ai23-755.pdf"]
+      - ["WWC, nghiên cứu MORE (91065)", "https://ies.ed.gov/ncee/WWC/Study/91065"]
+      - ["Rohrer và cộng sự 2020, ERIC", "https://eric.ed.gov/?id=EJ1237752"]
+  - mach: toan
+    y:
+      - "Đồ vật và hình vẽ là “giàn giáo tạm thời”; trục số (number line) là cách biểu diễn hiệu quả (EEF, Toán KS2–3)."
+      - "Phân số: lấy trục số làm công cụ trung tâm (IES Practice Guide về phân số, Siegler và cộng sự 2010)."
+      - "Toán tại nhà: một RCT với 587 học sinh lớp 1 thấy lợi ích khi bố mẹ làm toán cùng con khoảng 1 lần/tuần (Berkowitz và cộng sự, Science 2015). Kết quả này đã bị phản biện (Frank, Science 2016)."
+      - "Trình tự: đo bằng đơn vị tự chọn rồi đơn vị chuẩn → nhân là các nhóm bằng nhau → chia đều → phân số là phần bằng nhau → phân số trên trục số."
+    y_en:
+      - "Objects and drawings are “temporary scaffolding”; the number line is a powerful representation (EEF, Maths KS2–3)."
+      - "Fractions: make the number line the central tool (IES Practice Guide on fractions, Siegler et al. 2010)."
+      - "Maths at home: an RCT with 587 first-graders found benefits when parents did maths with their child about once a week (Berkowitz et al., Science 2015). The finding has been challenged (Frank, Science 2016)."
+      - "Sequence: measuring with informal then standard units → multiplication as equal groups → fair sharing → fractions as equal parts → fractions on the number line."
+    nguon:
+      - ["EEF, Improving Mathematics in KS2 and 3", "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/maths-ks-2-3"]
+      - ["IES Practice Guide: Developing Effective Fractions Instruction K–8", "https://ies.ed.gov/ncee/wwc/practiceguide/15"]
+      - ["Berkowitz và cộng sự, Science 2015", "http://science.sciencemag.org/content/350/6257/196.abstract"]
+  - mach: doc-p4c
+    y:
+      - "P4C: thử nghiệm EEF lần 1 (2015, 48 trường) thấy tiến bộ nhỏ; thử nghiệm lần 2 lớn hơn (2021, 198 trường) không thấy thêm tiến bộ ở đọc và toán."
+      - "Vì vậy site giữ P4C vì giá trị đối thoại và tư duy: nghe nhau, nêu lý do, đổi ý khi có lý do tốt hơn. Không hứa tăng điểm."
+      - "Ba câu hỏi lặp lại: Con thấy gì? Vì sao con nghĩ thế? Có ai nghĩ khác không?"
+    y_en:
+      - "P4C: EEF's first trial (2015, 48 schools) found small gains; the larger second trial (2021, 198 schools) found no extra progress in reading or maths."
+      - "So the site keeps P4C for the value of dialogue and thinking: listening, giving reasons, changing your mind for a better reason. No promise of higher marks."
+      - "Three repeating questions: What do you see? Why do you think so? Does anyone think differently?"
+    nguon:
+      - ["EEF, Philosophy for Children: effectiveness trial", "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/philosophy-for-children-effectiveness-trial"]
+      - ["NFER, Evaluation of Philosophy for Children", "https://www.nfer.ac.uk/publications/evaluation-of-philosophy-for-children-an-effectiveness-trial/"]
+  - mach: khoa-hoc
+    y:
+      - "Sáu khuyến nghị của EEF (Improving Primary Science, 2023), trong đó có: dạy từ vựng khoa học rõ ràng, để trẻ nói ra suy nghĩ, hướng dẫn trẻ “làm việc như nhà khoa học” kèm thảo luận."
+      - "Tìm tòi có hướng dẫn, không “cứ để trẻ tự khám phá”. Mỗi bài bắt đầu từ một điều trẻ hay đoán sai, ví dụ “vật nặng rơi nhanh hơn”."
+      - "An toàn trước: pin AA/AAA 1,5 V, nước ấm từ vòi, giấm, muối, đường. Không điện lưới, pin lithium, nước sôi, lửa, hoá chất tẩy rửa."
+    y_en:
+      - "EEF's six recommendations (Improving Primary Science, 2023), including: teach science vocabulary explicitly, let children explain their thinking, guide them to “work scientifically” with discussion."
+      - "Guided inquiry, not “let them discover on their own”. Each lesson starts from a common wrong guess, such as “heavy things fall faster”."
+      - "Safety first: 1.5 V AA/AAA batteries, warm tap water, vinegar, salt, sugar. No mains electricity, lithium batteries, boiling water, flames or cleaning chemicals."
+    nguon:
+      - ["EEF, Improving Primary Science (2023)", "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/primary-science-ks1-ks2"]
+  - mach: hoi-nguon
+    y:
+      - "Phương pháp hỏi nguồn của chương trình Reading Like a Historian (Đại học Stanford): học sinh trung học đọc tư liệu gốc tiến bộ hơn ở tư duy sử học và đọc hiểu. Bằng chứng cho trẻ lớp 3–5 còn mỏng."
+      - "Bậc C chỉ dùng đồ vật, ảnh và lời kể trong gia đình. Ba câu hỏi: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
+      - "Trình tự: đồ vật là nguồn → ai làm ra, khi nào → ảnh và điều nằm ngoài khung hình → trí nhớ có thể sai → hai người kể khác nhau → tìm nguồn thứ ba → viết “kết luận tạm” có “vì…”."
+    y_en:
+      - "Source-based method of Reading Like a Historian (Stanford University): secondary students who read primary sources improved in historical thinking and reading. Evidence for grades 3–5 is thin."
+      - "Level C uses only family objects, photos and stories. Three questions: Who says so? What is the evidence? Who tells it differently?"
+      - "Sequence: objects as sources → who made it, when → photos and what lies outside the frame → memory can be wrong → two people tell it differently → find a third source → write a “for now” conclusion with “because…”."
+    nguon:
+      - ["Digital Inquiry Group (Reading Like a Historian)", "https://www.inquirygroup.org/"]
+  - mach: cong-dan
+    y:
+      - "Đi từ luật chơi, luật trong nhà, nội quy lớp rồi mới đến luật của cộng đồng."
+      - "Phần quyền và bổn phận trích nguyên văn Luật Trẻ em số 102/2016/QH13 (văn bản hợp nhất 108/VBHN-VPQH), không bình luận. Văn bản được tra lại ngay trước khi đăng."
+      - "Chưa tìm được thử nghiệm mạnh về giáo dục công dân ở tiểu học, nên mạch này làm sau cùng."
+    y_en:
+      - "Start from game rules, house rules and class rules, then move to community rules."
+      - "Rights and duties are quoted word for word from the Law on Children No. 102/2016/QH13 (consolidated text 108/VBHN-VPQH), without commentary. The law is re-checked right before publishing."
+      - "We found no strong trials of civic education in primary school, so this strand comes last."
+    nguon:
+      - ["Luật Trẻ em, văn bản hợp nhất 108/VBHN-VPQH (chinhphu.vn)", "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/108-vbhn-vpqh.pdf"]
+

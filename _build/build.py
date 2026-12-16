@@ -36,9 +36,12 @@ TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', '
 # Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
 P = {'home': ('/', '/en/'), 'hcc': ('/hoc-cung-con/', '/en/learn-with-your-child/'),
      'chcn': ('/cach-hoc-cach-nghi/', '/en/how-to-learn/'), 'gt': ('/gioi-thieu/', '/en/about/'),
-     'ngp': ('/nguon-va-giay-phep/', '/en/sources-and-license/'), 'rt': ('/rieng-tu/', '/en/privacy/')}
-NAV = {'vi': [('home', 'Trang chủ'), ('hcc', 'Học cùng con'), ('chcn', 'Cách học, cách nghĩ'), ('gt', 'Giới thiệu')],
-       'en': [('home', 'Home'), ('hcc', 'Learn with your child'), ('chcn', 'How to learn'), ('gt', 'About')]}
+     'ngp': ('/nguon-va-giay-phep/', '/en/sources-and-license/'), 'rt': ('/rieng-tu/', '/en/privacy/'),
+     'lt': ('/lo-trinh/', '/en/roadmap/')}
+NAV = {'vi': [('home', 'Trang chủ'), ('hcc', 'Học cùng con'), ('chcn', 'Cách học, cách nghĩ'), ('lt', 'Lộ trình'),
+              ('gt', 'Giới thiệu')],
+       'en': [('home', 'Home'), ('hcc', 'Learn with your child'), ('chcn', 'How to learn'), ('lt', 'Roadmap'),
+              ('gt', 'About')]}
 ANH_EM = [('daynentang.com', 'https://daynentang.com'), ('anuongvandong.com', 'https://anuongvandong.com'),
           ('tamhonkhoe.com', 'https://tamhonkhoe.com'), ('tienganhcanban.com', 'https://tienganhcanban.com'),
           ('kynanglamviec.com', 'https://kynanglamviec.com'), ('trachnhiemxahoi.com', 'https://trachnhiemxahoi.com')]
@@ -338,6 +341,22 @@ def build(out, preview):
         trang(out, b.url, b.title, str(m.get('mo_ta', b.title)), body, b.lang, alt, preview=preview, nhap=not b.dang)
         da_co.add(b.url)
 
+    def ds_bai(mc, en):
+        """Danh sách bài dự kiến của một mạch, bài đã đăng có link."""
+        s = ''
+        for c in mc.get('cap', []):
+            items = ''
+            for ma, t_vi, l_vi, t_en, l_en in c['bai']:
+                bb = theo_id.get(('en' if en else 'vi', ma))
+                t = e(t_en if en else t_vi)
+                ten = f'<a href="{bb.url}">{t}</a>' if bb else t
+                if bb and not bb.dang:
+                    ten += f' <span class="tag soon">{"draft" if en else "nháp"}</span>'
+                items += (f'<li><span class="ma">{e(ma)}</span><span>{ten}<span class="lam">'
+                          f'{"Your child can" if en else "Con làm được"}: {e(l_en if en else l_vi)}</span></span></li>')
+            s += f'<h3 class="cap-h">{e(c["ten_en" if en else "ten"])}</h3><ul class="ds-bai">{items}</ul>'
+        return s
+
     # Trang mạch
     for mc in mach:
         bodies = []
@@ -356,17 +375,7 @@ def build(out, preview):
                                                    'Bài có link là bài đã đăng.',
                                                    'The list below is <strong>planned</strong> and may change. '
                                                    'Linked titles are published.') + '</p>')
-                for c in mc.get('cap', []):
-                    items = ''
-                    for ma, t_vi, l_vi, t_en, l_en in c['bai']:
-                        bb = theo_id.get(('en' if en else 'vi', ma))
-                        t = e(t_en if en else t_vi)
-                        ten = f'<a href="{bb.url}">{t}</a>' if bb else t
-                        if bb and not bb.dang:
-                            ten += f' <span class="tag soon">{k("nháp", "draft")}</span>'
-                        items += (f'<li><span class="ma">{e(ma)}</span><span>{ten}<span class="lam">'
-                                  f'{k("Con làm được", "Your child can")}: {e(l_en if en else l_vi)}</span></span></li>')
-                    s += f'<h2 class="cap-h">{e(c[k("ten", "ten_en")])}</h2><ul class="ds-bai">{items}</ul>'
+                s += ds_bai(mc, en).replace('<h3 class="cap-h">', '<h2 class="cap-h">').replace('</h3><ul', '</h2><ul')
             if mc['slug'] == 'toan':
                 s += ('<p class="small">' + k('Bài về tiền và đi chợ của trẻ: xem', 'For lessons on money and shopping, see')
                       + ' <a href="https://daynentang.com">daynentang.com</a>.</p>')
@@ -471,6 +480,104 @@ def build(out, preview):
          'to ask and how to remember, then use the same methods when learning with their children.</p>'
          '<div class="grid">' + the_nhom(True) + '</div>'
          '<p class="small muted">These are planned directions. Articles will follow once the research is done.</p>'))
+
+    # Lộ trình: kế hoạch tổng thể (data/lo-trinh.yaml)
+    lt = yaml.safe_load(open(os.path.join(GOC, 'data', 'lo-trinh.yaml'), encoding='utf-8'))
+    theo_slug = {mc['slug']: mc for mc in mach}
+    khung = {k['mach']: k for k in lt['khung']}
+
+    def tong_bai(mc):
+        return sum(len(c['bai']) for c in mc.get('cap', []))
+
+    def khoi_khung(k, en):
+        y = ''.join(f'<li>{e(x)}</li>' for x in k['y_en' if en else 'y'])
+        ng = ', '.join(f'<a href="{e(u)}" rel="noopener">{e(t)}</a>' for t, u in k.get('nguon', []))
+        return (f'<div class="box"><p><strong>{"Research basis" if en else "Cơ sở nghiên cứu"}</strong></p><ul>{y}</ul>'
+                + (f'<p class="small">{"Sources" if en else "Nguồn"}: {ng}</p>' if ng else '') + '</div>')
+
+    def lo_trinh(en):
+        def k(a, b_):
+            return b_ if en else a
+        s = (f'<h1>{k("Lộ trình", "Roadmap")}</h1><p class="lead">'
+             + k('Toàn bộ kế hoạch của site: viết gì, theo thứ tự nào, dựa trên nghiên cứu nào. '
+                 'Bài có link là bài đã đăng. Phần còn lại là dự kiến và sẽ đổi sau mỗi đợt dạy thử.',
+                 'The whole plan for the site: what we write, in what order, and on what research. '
+                 'Linked titles are published. Everything else is planned and will change after each home trial.')
+             + '</p>')
+        s += (f'<h2>{k("Mỗi đợt đi thế nào", "How each batch works")}</h2><ol class="buoc">'
+              + k('<li>Viết 4 bài theo mẫu: 1 trang A4, 20–25 phút, có bản 10 phút, có mục tiêu đo được.</li>'
+                  '<li>Peter Tran đọc duyệt.</li>'
+                  '<li>Gia đình dạy thử 4 tuần, mỗi tuần 2 buổi. Làm được ít nhất 6/8 buổi thì viết tiếp; '
+                  'dưới 6/8 thì rút gọn bài trước khi viết thêm.</li>'
+                  '<li>Sửa khuôn bài theo những gì học được, rồi mới viết đợt sau.</li>',
+                  '<li>Write 4 lessons to the template: 1 A4 page, 20–25 minutes, a 10-minute version, a measurable goal.</li>'
+                  '<li>Peter Tran reviews them.</li>'
+                  '<li>The family tries them for 4 weeks, 2 sessions a week. At least 6 of 8 sessions done: write the '
+                  'next batch. Fewer: shorten the lessons first.</li>'
+                  '<li>Adjust the template from what we learned, then write the next batch.</li>')
+              + '</ol>')
+        rows = ''
+        for g in lt['giai_doan']:
+            mc = theo_slug.get(g.get('mach'))
+            ten = e(g[k('ten', 'ten_en')])
+            if mc:
+                ten = f'<a href="{murl(mc, en)}">{ten}</a>'
+                n = dem[mc['slug']]
+                tt = (f'{n} {k("bài đã đăng", "published")}' if n else k('Chưa đăng', 'Not yet'))
+            else:
+                tt = '–'
+            rows += (f'<tr><td>{g["so"]}</td><td>{ten}</td><td>{e(g[k("bai", "bai_en")])}</td>'
+                     f'<td>{e(g[k("moc", "moc_en")])}</td><td>{tt}</td></tr>')
+        s += (f'<h2>{k("Thứ tự và mốc dự kiến", "Order and planned milestones")}</h2>'
+              '<div class="table-wrap lt-bang"><table><thead><tr>'
+              + k('<th>#</th><th>Phần</th><th>Khối lượng</th><th>Mốc dự kiến</th><th>Tiến độ</th>',
+                  '<th>#</th><th>Part</th><th>Size</th><th>Planned</th><th>Progress</th>')
+              + f'</tr></thead><tbody>{rows}</tbody></table></div>'
+              + '<p class="small muted">' + k('Thứ tự và mốc là đề xuất, có thể đổi sau mỗi đợt dạy thử.',
+                                              'Order and milestones are proposals and may change after each trial.')
+              + '</p>')
+        s += f'<h2>{k("Khung chung của cả site", "The framework for the whole site")}</h2>' + khoi_khung(khung['chung'], en)
+        for g in lt['giai_doan']:
+            mc = theo_slug.get(g.get('mach'))
+            if not mc:
+                continue
+            s += (f'<h2 class="lt-mach {mc["lop"]}"><span class="so">{g["so"]}</span> '
+                  f'<a href="{murl(mc, en)}">{e(mc[k("ten", "ten_en")])}</a></h2>'
+                  f'<p class="small muted">{k("Bậc", "Level")} {e(mc[k("bac", "bac_en")])} · {e(g[k("bai", "bai_en")])}</p>'
+                  f'<p>{e(mc[k("gioi_thieu", "gioi_thieu_en")])}</p>')
+            if mc['slug'] in khung:
+                s += khoi_khung(khung[mc['slug']], en)
+            if mc.get('nhay_cam'):
+                s += ('<p class="small">' + k('Tên từng bài sẽ hiện ở đây khi bài đã được đọc duyệt riêng.',
+                                              'Lesson titles will appear here once each lesson has been reviewed.')
+                      + '</p>')
+            else:
+                n_ds = tong_bai(mc)
+                s += (f'<details class="lt-ds"{" open" if mc["slug"] == "toan" else ""}><summary>'
+                      + k(f'Danh sách {n_ds} bài dự kiến', f'List of {n_ds} planned lessons')
+                      + '</summary>' + ds_bai(mc, en) + '</details>')
+        nh = ''.join(f'<div class="card"><h3>{e(n["ten_en" if en else "ten"])}</h3>'
+                     f'<p class="small">{e(n["y_en" if en else "y"])}</p></div>' for n in nhom)
+        s += (f'<h2 class="lt-mach"><span class="so">6</span> <a href="{P["chcn"][en]}">'
+              f'{k("Cách học, cách nghĩ", "How to learn, how to think")}</a></h2>'
+              '<p>' + k('Phần cho người lớn và học sinh từ lớp 10, gồm 4 nhóm. Mỗi nhóm có ba bài đầu đề xuất. '
+                        'Phần này cần một lượt nghiên cứu riêng trước khi viết.',
+                        'For adults and students from grade 10, in 4 groups. Each group has three proposed first '
+                        'articles. This part needs its own research before writing starts.')
+              + f'</p><div class="grid">{nh}</div>')
+        s += (f'<h2 class="lt-mach"><span class="so">7–8</span> {k("Bậc D–E", "Levels D–E")}</h2><p>'
+              + k('Toán, Khoa học và Lịch sử cho học sinh lớp 6–12 chưa có danh sách bài. '
+                  'Toán và Khoa học bậc D–E dự kiến làm sau 2028.',
+                  'Maths, Science and History for grades 6–12 have no lesson list yet. '
+                  'Maths and Science at levels D–E are planned for after 2028.') + '</p>')
+        s += ('<p class="small muted">' + k('Cập nhật: 16/12/2026. Nguồn: báo cáo nghiên cứu và khung nội dung của dự án.',
+                                            'Updated: 16 December 2026. Based on the project\'s research report and '
+                                            'content framework.') + '</p>')
+        return s
+    hai('lt', ('Lộ trình', 'Roadmap'),
+        ('Kế hoạch tổng thể của hocsauhocrong.com: thứ tự các mạch, mốc dự kiến, danh sách bài và cơ sở nghiên cứu.',
+         'The overall plan for hocsauhocrong.com: order of strands, planned milestones, lesson lists and research basis.'),
+        (lo_trinh(False), lo_trinh(True)))
 
     hai('gt', ('Giới thiệu', 'About'), ('Học sâu, học rộng là gì, ai viết, viết thế nào.',
                                         'What Learn Deep, Learn Wide is, who writes it and how.'),
