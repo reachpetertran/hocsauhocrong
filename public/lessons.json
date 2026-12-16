@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 191,
+ "so_bai": 198,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -305,6 +305,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-03/"
   },
   {
+   "id": "tvm/tr-03",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Ngụy biện và nguyên tắc thiện chí",
+   "mo_ta": "Ba cách tranh luận hỏng hay gặp: đánh vào người, bóp méo ý người kia, \"anh cũng vậy\". Thuốc giải là hiểu ý người kia ở bản hợp lý nhất và dùng một thước đo cho cả hai bên.",
+   "muc_tieu": [
+    "Gọi tên 3 ngụy biện trong 1 cuộc tranh luận và viết lại lập luận của phía kia ở bản mạnh nhất, đến mức họ đồng ý \"đúng ý tôi\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-03/"
+  },
+  {
    "id": "tvm/tv-03",
    "khoa": "tvm",
    "cap": 5,
@@ -395,6 +410,36 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-04/"
   },
   {
+   "id": "tvm/tr-04",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Biết là gì? Khi nào niềm tin thành tri thức",
+   "mo_ta": "Tin, tin có lý do, và biết là ba mức khác nhau. Một niềm tin đúng nhờ may thì chưa phải là biết: chiếc đồng hồ chết vẫn đúng giờ hai lần mỗi ngày.",
+   "muc_tieu": [
+    "Xếp 6 niềm tin của mình vào 3 mức (tin, tin có lý do, biết) và nêu 1 tình huống mình tin đúng mà chỉ nhờ may"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-04/"
+  },
+  {
+   "id": "tvm/tr-05",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Quy nạp và cách khoa học kiểm tra giả thuyết",
+   "mo_ta": "Thấy nghìn lần chưa chứng minh được \"luôn luôn\"; một phản ví dụ có thể bác bỏ. Học cách viết khẳng định sao cho có thể bị kiểm và bị sai.",
+   "muc_tieu": [
+    "Với 3 khẳng định đời thường, viết cho mỗi khẳng định 1 quan sát có thể bác bỏ nó, rồi kiểm 1 khẳng định trong 1 tuần"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-05/"
+  },
+  {
    "id": "tvm/tv-05",
    "khoa": "tvm",
    "cap": 5,
@@ -425,6 +470,36 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-06/"
   },
   {
+   "id": "tvm/tr-06",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Tâm trí và ý thức: câu hỏi còn mở",
+   "mo_ta": "Khoa học giải thích dần não làm gì. Nhưng vì sao lại có \"cảm giác\" khi thấy màu đỏ, nếm vị ngọt? Đó là \"câu hỏi khó\", và chưa ai có đáp án được đồng thuận.",
+   "muc_tieu": [
+    "Phân biệt 1 \"câu hỏi dễ\" và \"câu hỏi khó\" về ý thức, và nêu 2 quan điểm về quan hệ tâm trí – não, mỗi quan điểm 1 lý do ủng hộ, 1 lý do phản bác"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-06/"
+  },
+  {
+   "id": "tvm/tr-07",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Tự do ý chí và hoàn cảnh",
+   "mo_ta": "Ta có thật sự tự chọn không, hay mọi thứ đã được định sẵn? Triết học chưa ngã ngũ. Trong đời sống, tách phần do mình chọn và phần do hoàn cảnh giúp tránh cả tự trách quá mức lẫn buông xuôi.",
+   "muc_tieu": [
+    "Với 1 thất bại của mình, tách phần do lựa chọn và phần do hoàn cảnh (mỗi phần 2 ý), và viết 1 việc làm khác cho lần sau"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-07/"
+  },
+  {
    "id": "tvm/tr-08",
    "khoa": "tvm",
    "cap": 1,
@@ -453,6 +528,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-09/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-09/"
+  },
+  {
+   "id": "tvm/tr-09",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "\"Là\" và \"nên\": từ sự thật đến lời khuyên",
+   "mo_ta": "Từ \"rau có nhiều chất xơ\" không tự suy ra \"con phải ăn rau\". Cần thêm một tiền đề về giá trị. Tìm tiền đề đó giúp tranh luận rõ ràng hơn.",
+   "muc_tieu": [
+    "Tìm tiền đề giá trị bị ẩn trong 2 câu khuyên dạng \"vì X là Y nên phải Z\", và viết lại mỗi câu cho đủ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-09/"
   },
   {
    "id": "tvm/tr-10",
@@ -513,6 +603,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-13/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-13/"
+  },
+  {
+   "id": "tvm/tr-13",
+   "khoa": "tvm",
+   "cap": 1,
+   "tieu_de": "Triết học của công nghệ và AI",
+   "mo_ta": "Công cụ AI đặt ra câu hỏi cũ dưới dạng mới: riêng tư, thao túng, thiên lệch, ai chịu trách nhiệm. Với việc học, cách dùng quyết định AI giúp hay hại.",
+   "muc_tieu": [
+    "Viết 3 câu hỏi đạo đức về 1 công cụ AI mình dùng và 1 quy tắc cá nhân 3 dòng về dùng AI khi học"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-13/"
   },
   {
    "id": "cd-c/cd-01",
