@@ -44,8 +44,6 @@ hinh: ["hinh/toan-06-hinh-1-en.svg", "hinh/toan-06-hinh-2-en.svg", "hinh/toan-06
 4. Look at 3 plates of 4: write last lesson's multiplication, 4 × 3 = 12.
 5. Four quick ones: 10 for 2 toys, 15 for 3, 8 for 4, 6 for 3.
 
-![](hinh/toan-06-hinh-1-en.svg){width=32%} ![](hinh/toan-06-hinh-2-en.svg){width=32%} ![](hinh/toan-06-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "What makes it fair sharing?"

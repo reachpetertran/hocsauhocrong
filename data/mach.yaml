@@ -195,21 +195,51 @@ mach:
       right answer: the value lies in listening to each other, giving reasons and changing your mind
       when there is a better reason.
     cap:
-      - ten: "Đọc cùng con (viết mới)"
-        ten_en: "Reading together (new)"
+      - ten: "Đọc cùng con · Cấp 1 · Đọc to, nhìn tranh, kể lại"
+        ten_en: "Reading together · Level 1 · Read aloud, look, retell"
         bai:
-          - [doc-01, "Đọc to cùng nhau: từ mới hôm nay", "Dùng đúng 3 từ mới sau 1 tuần", "Reading aloud together: today's new words", "Use 3 new words correctly after a week"]
-          - [doc-02, "Nhân vật nghĩ gì lúc này?", "Nêu cảm xúc, chỉ dẫn chứng trong tranh", "What is the character thinking now?", "Name a feeling and point to evidence in the picture"]
-          - [doc-03, "Kết truyện khác thì sao?", "Kể kết khác, giữ đúng tính nhân vật", "What if the story ended differently?", "Tell a new ending that stays true to the characters"]
-          - [doc-04, "Nói dối để người khác vui có được không?", "Nói \"con đồng ý / không đồng ý vì…\"", "Is it OK to lie to make someone happy?", "Say \"I agree / disagree because…\""]
-          - [doc-05, "Bạn bè là gì?", "Phân biệt 2 trường hợp, có lý do", "What is a friend?", "Tell two cases apart, with reasons"]
-      - ten: "Buổi P4C chuyển từ app (đợt đầu)"
-        ten_en: "P4C sessions from the app (first batch)"
+          - ["doc-01", "Đọc to cùng nhau: từ mới hôm nay", "Con dùng đúng 3 từ mới trong câu của mình sau 1 tuần", "Reading aloud together: today's new words", "Use 3 new words correctly in sentences of their own after 1 week"]
+          - ["doc-02", "Nhân vật nghĩ gì lúc này?", "Con nêu cảm xúc của nhân vật và chỉ 1 dẫn chứng trong tranh, đúng ở 2 trong 3 lần dừng", "What is the character thinking now?", "Name a character's feeling and point to 1 piece of evidence in the picture, on 2 of 3 stops"]
+          - ["doc-03", "Kết truyện khác thì sao?", "Con kể một kết truyện khác, giữ đúng tính của nhân vật, và nói vì sao kết đó hợp", "What if the story ended differently?", "Tell a different ending that keeps the character true to themselves, and say why it fits"]
+      - ten: "Đọc cùng con · Cấp 2 · Đọc và đối thoại"
+        ten_en: "Reading together · Level 2 · Reading and dialogue"
         bai:
-          - [p1, "Chiếc nhẫn tàng hình", "Nêu ý kiến và một lý do", "The invisible ring", "Give an opinion and one reason"]
-          - [p3, "Công bằng là chia đều?", "Nêu ý kiến và một lý do", "Is fair the same as equal?", "Give an opinion and one reason"]
-          - [p5, "Việc nhà là việc của ai?", "Nêu ý kiến và một lý do", "Whose job is housework?", "Give an opinion and one reason"]
-          - [p6, "Làm sai có phải là người xấu?", "Nêu ý kiến và một lý do", "Does doing wrong make you a bad person?", "Give an opinion and one reason"]
+          - ["doc-04", "Nói dối để người khác vui có được không?", "Con nói \"con đồng ý / không đồng ý vì…\" và nêu được 1 cách nói thật mà vẫn tử tế", "Is it OK to lie to make someone happy?", "Say \"I agree / disagree because…\" and name 1 way to be honest and still kind"]
+          - ["doc-05", "Bạn bè là gì?", "Con phân biệt 2 trường hợp, nói trường hợp nào giống bạn bè hơn và vì sao", "What is a friend?", "Tell 2 cases apart, saying which is more like a friend and why"]
+      - ten: "P4C · Cấp 1 · Nói \"con nghĩ… vì…\" (p1–p8)"
+        ten_en: "P4C · Level 1 · Saying \"I think… because…\" (p1–p8)"
+        bai:
+          - ["p1", "Chiếc nhẫn tàng hình", "Con nêu ý kiến kèm \"vì…\" và nhắc lại được một ý của người khác", "The invisible ring", "Give an opinion with \"because…\" and repeat back one idea from someone else"]
+          - ["p2", "Con vật có buồn không?", "Con nêu 1 dấu hiệu cho thấy con vật đang sợ hoặc vui, nói rõ \"con thấy…\" hay \"con đoán…\"", "Can animals be sad?", "Name 1 sign that an animal is scared or happy, saying clearly \"I see…\" or \"I guess…\""]
+          - ["p3", "Công bằng là chia đều?", "Con phân biệt \"chia đều\" và \"chia công bằng\" bằng 1 ví dụ của mình", "Is fair the same as equal?", "Tell \"equal sharing\" from \"fair sharing\" with one example of their own"]
+          - ["p4", "Việc nào trong tay mình?", "Con xếp 6 việc vào 2 nhóm \"trong tay mình\" và \"ngoài tay mình\", nói 1 lý do", "What is in my hands?", "Sort 6 things into \"in my hands\" and \"not in my hands\" and give 1 reason"]
+          - ["p5", "Việc nhà là việc của ai?", "Con nêu 1 lý do vì sao mỗi người trong nhà nên có một việc, kèm \"vì…\"", "Whose job is housework?", "Give 1 reason, with \"because…\", why everyone at home should have a job"]
+          - ["p6", "Làm sai có phải là người xấu?", "Con phân biệt \"việc sai\" và \"người xấu\" bằng 1 ví dụ, và nói 1 cách sửa", "Does doing wrong make you a bad person?", "Tell \"a wrong act\" from \"a bad person\" with 1 example, and name 1 way to put it right"]
+          - ["p7", "Mình có biết bạn đang nghĩ gì không?", "Con nói được \"con đoán…\" khác \"con biết…\", và hỏi lại để kiểm tra", "Can we know what a friend is thinking?", "Say \"I guess…\" as different from \"I know…\", and ask to check"]
+          - ["p8", "Công việc nào quan trọng nhất?", "Con nêu 2 công việc khác nhau và nói mỗi việc giúp mọi người thế nào", "Which job matters most?", "Name 2 different jobs and say how each one helps people"]
+      - ten: "P4C · Cấp 2 · Đồng ý, không đồng ý (p9–p16)"
+        ten_en: "P4C · Level 2 · Agreeing and disagreeing (p9–p16)"
+        bai:
+          - ["p9", "Nhanh hơn có phải tốt hơn?", "Con nêu 1 việc nên làm nhanh và 1 việc nên làm chậm, mỗi việc kèm \"vì…\"", "Is faster better?", "Name 1 thing best done fast and 1 thing best done slowly, each with \"because…\""]
+          - ["p10", "Hứa rồi mà quên thì sao?", "Con nêu 1 lý do vì sao giữ lời hứa quan trọng, và 1 việc nên làm khi lỡ quên", "What if you promise and forget?", "Give 1 reason why keeping promises matters, and 1 thing to do if you forget"]
+          - ["p11", "Mình có phải giỏi nhất không?", "Con phân biệt \"giỏi hơn bạn\" và \"giỏi hơn chính mình hôm qua\" bằng 1 ví dụ", "Do I have to be the best?", "Tell \"better than a friend\" from \"better than myself yesterday\" with 1 example"]
+          - ["p12", "Câu hỏi hay nhất của con", "Con chọn 1 câu trong hộp \"Câu hỏi hay\", nói vì sao chọn, và dẫn cả nhà bàn câu đó", "Your child's best question", "Pick 1 question from the \"Good questions\" box, say why, and lead the family in discussing it"]
+          - ["p13", "Ai được chơi trước?", "Con nêu 2 cách chọn người đi trước và nói cách nào công bằng hơn, kèm \"vì…\"", "Who gets to play first?", "Name 2 ways to choose who goes first and say which is fairer, with \"because…\""]
+          - ["p14", "Giúp mà người kia không muốn thì sao?", "Con nói được vì sao nên hỏi trước khi giúp, bằng 1 ví dụ", "What if you help and they don't want it?", "Say why we should ask before helping, with 1 example"]
+          - ["p15", "Công viên là của ai?", "Con nêu 1 đồ dùng chung và 1 việc mình làm để giữ gìn nó, kèm \"vì…\"", "Who owns the park?", "Name 1 shared thing and 1 thing you do to look after it, with \"because…\""]
+          - ["p16", "Cảm ơn trong lòng có đủ không?", "Con nói 1 lý do nên nói (hoặc viết) lời cảm ơn ra, và 1 trường hợp con thấy cảm ơn trong lòng là đủ", "Is a silent thank-you enough?", "Give 1 reason to say (or write) thank you out loud, and 1 case where a silent thank-you is enough"]
+      - ten: "P4C · Cấp 3 (p17–p20)"
+        ten_en: "P4C · Level 3 (p17–p20)"
+        bai:
+          - ["p17", "Khác nhau có chơi với nhau được không?", "Con nêu 1 cách hai bạn rất khác nhau vẫn chơi được với nhau, kèm \"vì…\"", "Can very different friends play together?", "Name 1 way two very different friends can still play together, with \"because…\""]
+          - ["p18", "Sợ có phải là xấu không?", "Con nói được 1 điều con sợ và phân biệt \"sợ\" với \"nhát\", kèm \"vì…\"", "Is being scared bad?", "Name 1 thing you are scared of and tell \"scared\" from \"cowardly\", with \"because…\""]
+          - ["p19", "Bạn giỏi hơn mình thì sao?", "Con nêu 1 việc nên làm khi thấy bạn giỏi hơn mình, kèm \"vì…\"", "What if a friend is better than me?", "Name 1 thing to do when a friend is better than you, with \"because…\""]
+      - ten: "P4C · Cấp 4 (p21–p24)"
+        ten_en: "P4C · Level 4 (p21–p24)"
+        bai:
+          - ["p22", "Đồ này của ai?", "Con nói được 1 cách biết một đồ vật là của ai, và 1 lý do vì sao nên hỏi trước khi dùng", "Whose is this?", "Name 1 way to tell whose something is, and 1 reason to ask before using it"]
+          - ["p23", "Kết thúc có buồn không?", "Con nói được 1 điều mình mang theo được khi một việc kết thúc, kèm \"vì…\"", "Are endings sad?", "Name 1 thing we can take with us when something ends, with \"because…\""]
+          - ["p24", "Lớn lên là gì?", "Con nói 1 điều cho thấy con đã lớn hơn mấy tháng trước, không phải chiều cao, kèm \"vì…\"", "What is growing up?", "Name 1 way you have grown in the past few months, other than height, with \"because…\""]
 
   - slug: cong-dan
     slug_en: young-citizens

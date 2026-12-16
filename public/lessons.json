@@ -2,8 +2,413 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 48,
+ "so_bai": 75,
  "bai": [
+  {
+   "id": "doc-b/doc-01",
+   "khoa": "doc-b",
+   "cap": 1,
+   "tieu_de": "Đọc to cùng nhau: từ mới hôm nay",
+   "mo_ta": "Chọn 3 từ hay trong một cuốn sách tranh, giải nghĩa bằng lời dễ, rồi dùng lại cả tuần.",
+   "muc_tieu": [
+    "Con dùng đúng 3 từ mới trong câu của mình sau 1 tuần."
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-01/"
+  },
+  {
+   "id": "doc-b/doc-02",
+   "khoa": "doc-b",
+   "cap": 1,
+   "tieu_de": "Nhân vật nghĩ gì lúc này?",
+   "mo_ta": "Dừng ở một trang tranh, đoán nhân vật đang thấy gì và chỉ dẫn chứng: khuôn mặt, dáng người, chuyện vừa xảy ra.",
+   "muc_tieu": [
+    "Con nêu cảm xúc của nhân vật và chỉ 1 dẫn chứng trong tranh, đúng ở 2 trong 3 lần dừng."
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-02/"
+  },
+  {
+   "id": "doc-b/doc-03",
+   "khoa": "doc-b",
+   "cap": 1,
+   "tieu_de": "Kết truyện khác thì sao?",
+   "mo_ta": "Nghe một truyện ngắn tự viết, rồi kể một kết khác mà nhân vật vẫn đúng tính của mình.",
+   "muc_tieu": [
+    "Con kể một kết truyện khác, giữ đúng tính của nhân vật, và nói vì sao kết đó hợp."
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-03/"
+  },
+  {
+   "id": "doc-b/doc-04",
+   "khoa": "doc-b",
+   "cap": 2,
+   "tieu_de": "Nói dối để người khác vui có được không?",
+   "mo_ta": "Bà đan cho Gấu con chiếc khăn màu cam, Gấu không thích màu cam. Gấu nên nói gì? Một buổi đọc và đối thoại.",
+   "muc_tieu": [
+    "Con nói \"con đồng ý / không đồng ý vì…\" và nêu được 1 cách nói thật mà vẫn tử tế."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-04/"
+  },
+  {
+   "id": "doc-b/doc-05",
+   "khoa": "doc-b",
+   "cap": 2,
+   "tieu_de": "Bạn bè là gì?",
+   "mo_ta": "Hai tình huống giả định: một bạn chỉ đến khi con có đồ chơi mới, một bạn ít nói nhưng đợi con khi con ngã. Ai là bạn?",
+   "muc_tieu": [
+    "Con phân biệt 2 trường hợp, nói trường hợp nào giống bạn bè hơn và vì sao."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-05/"
+  },
+  {
+   "id": "p4c/p1",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Chiếc nhẫn tàng hình",
+   "mo_ta": "Khi không ai nhìn thấy, mình có cần làm việc tốt không? Buổi P4C đầu tiên.",
+   "muc_tieu": [
+    "Con nêu ý kiến kèm \"vì…\" và nhắc lại được một ý của người khác."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p1/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p1/"
+  },
+  {
+   "id": "p4c/p2",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Con vật có buồn không?",
+   "mo_ta": "Làm sao biết một con vật đang sợ hay vui? Tập phân biệt \"con thấy\" với \"con đoán\".",
+   "muc_tieu": [
+    "Con nêu 1 dấu hiệu cho thấy con vật đang sợ hoặc vui, nói rõ \"con thấy…\" hay \"con đoán…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p2/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p2/"
+  },
+  {
+   "id": "p4c/p3",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Công bằng là chia đều?",
+   "mo_ta": "Ba bạn nhặt rác, ai được mấy cái bánh? Tập phân biệt chia đều và chia công bằng.",
+   "muc_tieu": [
+    "Con phân biệt \"chia đều\" và \"chia công bằng\" bằng 1 ví dụ của mình."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p3/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p3/"
+  },
+  {
+   "id": "p4c/p4",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Việc nào trong tay mình?",
+   "mo_ta": "Có việc mình làm được, có việc mình không quyết được. Một ý cũ của triết học Khắc kỷ.",
+   "muc_tieu": [
+    "Con xếp 6 việc vào 2 nhóm \"trong tay mình\" và \"ngoài tay mình\", nói 1 lý do."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p4/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p4/"
+  },
+  {
+   "id": "p4c/p5",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Việc nhà là việc của ai?",
+   "mo_ta": "Nhà Thỏ ai cũng nghĩ việc nhà là của người khác. Chuyện gì xảy ra?",
+   "muc_tieu": [
+    "Con nêu 1 lý do vì sao mỗi người trong nhà nên có một việc, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p5/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p5/"
+  },
+  {
+   "id": "p4c/p6",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Làm sai có phải là người xấu?",
+   "mo_ta": "Sóc làm đổ tháp của Gấu. Tách \"việc sai\" khỏi \"người xấu\" để con dám nhận lỗi.",
+   "muc_tieu": [
+    "Con phân biệt \"việc sai\" và \"người xấu\" bằng 1 ví dụ, và nói 1 cách sửa."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p6/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p6/"
+  },
+  {
+   "id": "p4c/p7",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Mình có biết bạn đang nghĩ gì không?",
+   "mo_ta": "Trò hộp kín: ai biết, ai chỉ đoán? Tập nói \"con đoán…\" và hỏi lại để kiểm tra.",
+   "muc_tieu": [
+    "Con nói được \"con đoán…\" khác \"con biết…\", và hỏi lại để kiểm tra."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p7/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p7/"
+  },
+  {
+   "id": "p4c/p8",
+   "khoa": "p4c",
+   "cap": 1,
+   "tieu_de": "Công việc nào quan trọng nhất?",
+   "mo_ta": "Xếp 6 người lao động thành hàng, rồi thử xếp thành vòng tròn. Cách nào đúng hơn?",
+   "muc_tieu": [
+    "Con nêu 2 công việc khác nhau và nói mỗi việc giúp mọi người thế nào."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p8/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p8/"
+  },
+  {
+   "id": "p4c/p9",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Nhanh hơn có phải tốt hơn?",
+   "mo_ta": "Thỏ ăn bánh thật nhanh, Rùa ăn chậm. Ai được gì, mất gì? Có lúc nên nhanh, có lúc nên chậm.",
+   "muc_tieu": [
+    "Con nêu 1 việc nên làm nhanh và 1 việc nên làm chậm, mỗi việc kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p9/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p9/"
+  },
+  {
+   "id": "p4c/p10",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Hứa rồi mà quên thì sao?",
+   "mo_ta": "Gấu hứa tưới cây cho Sóc rồi quên. Quên có giống nói dối không? Làm sao lấy lại lòng tin?",
+   "muc_tieu": [
+    "Con nêu 1 lý do vì sao giữ lời hứa quan trọng, và 1 việc nên làm khi lỡ quên."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p10/"
+  },
+  {
+   "id": "p4c/p11",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Mình có phải giỏi nhất không?",
+   "mo_ta": "Mèo buồn vì không vẽ đẹp nhất lớp. Giỏi hơn bạn và giỏi hơn chính mình hôm qua khác nhau thế nào?",
+   "muc_tieu": [
+    "Con phân biệt \"giỏi hơn bạn\" và \"giỏi hơn chính mình hôm qua\" bằng 1 ví dụ."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p11/"
+  },
+  {
+   "id": "p4c/p12",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Câu hỏi hay nhất của con",
+   "mo_ta": "Buổi ôn: con tự chọn câu hỏi trong hộp \"Câu hỏi hay\" để cả nhà cùng bàn.",
+   "muc_tieu": [
+    "Con chọn 1 câu trong hộp \"Câu hỏi hay\", nói vì sao chọn, và dẫn cả nhà bàn câu đó."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p12/"
+  },
+  {
+   "id": "p4c/p13",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Ai được chơi trước?",
+   "mo_ta": "Chim Sẻ to hơn, Chim Sâu đến trước. Ai nên chơi xích đu trước? Công bằng khi thay phiên.",
+   "muc_tieu": [
+    "Con nêu 2 cách chọn người đi trước và nói cách nào công bằng hơn, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p13/"
+  },
+  {
+   "id": "p4c/p14",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Giúp mà người kia không muốn thì sao?",
+   "mo_ta": "Thỏ xếp tháp hộ Rùa, Rùa lại buồn. Vì sao nên hỏi trước khi giúp?",
+   "muc_tieu": [
+    "Con nói được vì sao nên hỏi trước khi giúp, bằng 1 ví dụ."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p14/"
+  },
+  {
+   "id": "p4c/p15",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Công viên là của ai?",
+   "mo_ta": "Khỉ vứt vỏ bánh: \"Đâu phải sân nhà tớ.\" Đồ dùng chung thì ai giữ?",
+   "muc_tieu": [
+    "Con nêu 1 đồ dùng chung và 1 việc mình làm để giữ gìn nó, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p15/"
+  },
+  {
+   "id": "p4c/p16",
+   "khoa": "p4c",
+   "cap": 2,
+   "tieu_de": "Cảm ơn trong lòng có đủ không?",
+   "mo_ta": "Gấu con biết ơn bác Voi nhưng ngại không nói. Bác Voi có biết không?",
+   "muc_tieu": [
+    "Con nói 1 lý do nên nói (hoặc viết) lời cảm ơn ra, và 1 trường hợp con thấy cảm ơn trong lòng là đủ."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p16/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p16/"
+  },
+  {
+   "id": "p4c/p17",
+   "khoa": "p4c",
+   "cap": 3,
+   "tieu_de": "Khác nhau có chơi với nhau được không?",
+   "mo_ta": "Cá sống dưới ao, Chim sống trên cây. Khác nhau quá thì có chơi được với nhau không?",
+   "muc_tieu": [
+    "Con nêu 1 cách hai bạn rất khác nhau vẫn chơi được với nhau, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p17/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p17/"
+  },
+  {
+   "id": "p4c/p18",
+   "khoa": "p4c",
+   "cap": 3,
+   "tieu_de": "Sợ có phải là xấu không?",
+   "mo_ta": "Ếch con sợ nhảy xuống ao, bị trêu \"đồ nhát\". Sợ khác nhát thế nào? Có khi nào sợ giúp mình an toàn?",
+   "muc_tieu": [
+    "Con nói được 1 điều con sợ và phân biệt \"sợ\" với \"nhát\", kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p18/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p18/"
+  },
+  {
+   "id": "p4c/p19",
+   "khoa": "p4c",
+   "cap": 3,
+   "tieu_de": "Bạn giỏi hơn mình thì sao?",
+   "mo_ta": "Sóc leo cây nhanh vù, Thỏ leo mãi không lên. Thỏ buồn, rồi Thỏ hỏi. Ghen tị và học từ bạn.",
+   "muc_tieu": [
+    "Con nêu 1 việc nên làm khi thấy bạn giỏi hơn mình, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p19/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p19/"
+  },
+  {
+   "id": "p4c/p22",
+   "khoa": "p4c",
+   "cap": 4,
+   "tieu_de": "Đồ này của ai?",
+   "mo_ta": "Quả thông rơi từ cây \"nhà Thỏ\" trong khu rừng chung. Của ai? Sở hữu, chia sẻ và đồ chung.",
+   "muc_tieu": [
+    "Con nói được 1 cách biết một đồ vật là của ai, và 1 lý do vì sao nên hỏi trước khi dùng."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p22/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p22/"
+  },
+  {
+   "id": "p4c/p23",
+   "khoa": "p4c",
+   "cap": 4,
+   "tieu_de": "Kết thúc có buồn không?",
+   "mo_ta": "Hạt bồ công anh chào cây mẹ, bay đi, rồi mọc thành cây mới. Thay đổi, chia tay và những điều mình giữ được.",
+   "muc_tieu": [
+    "Con nói được 1 điều mình mang theo được khi một việc kết thúc, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p23/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p23/"
+  },
+  {
+   "id": "p4c/p24",
+   "khoa": "p4c",
+   "cap": 4,
+   "tieu_de": "Lớn lên là gì?",
+   "mo_ta": "Rùa con đo mai, thấy không lớn hơn. Bà Rùa chỉ ra một điều khác. Buổi nhìn lại bằng câu hỏi, không bằng điểm.",
+   "muc_tieu": [
+    "Con nói 1 điều cho thấy con đã lớn hơn mấy tháng trước, không phải chiều cao, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p24/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p24/"
+  },
   {
    "id": "toan-b/toan-01",
    "khoa": "toan-b",

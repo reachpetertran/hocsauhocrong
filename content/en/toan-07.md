@@ -43,8 +43,6 @@ hinh: ["hinh/toan-07-hinh-1-en.svg", "hinh/toan-07-hinh-2-en.svg", "hinh/toan-07
 3. Two steps: "We buy 2 bunches of greens. How much is that? How much more is the pork than 2 bunches?" Draw the "2 bunches" bar (15 + 15 = 30), then compare with pork: 70 − 30 = 40.
 4. Your child makes up their own "how much more" question from the list for you to solve.
 
-![](hinh/toan-07-hinh-1-en.svg){width=32%} ![](hinh/toan-07-hinh-2-en.svg){width=32%} ![](hinh/toan-07-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "What does the shaded part of the bar tell you?"

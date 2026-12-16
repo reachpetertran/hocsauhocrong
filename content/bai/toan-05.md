@@ -45,8 +45,6 @@ hinh: ["hinh/toan-05-hinh-1-vi.svg", "hinh/toan-05-hinh-2-vi.svg", "hinh/toan-05
 3. Viết: "5 được lấy 3 lần: 5 × 3 = 15". Mẹ đọc to cùng con.
 4. Bỏ 3 viên, còn 12. Con tìm thêm cách xếp khác: 3 hàng 4 viên, 2 hàng 6 viên... Mỗi cách viết một phép nhân.
 
-![](hinh/toan-05-hinh-1-vi.svg){width=32%} ![](hinh/toan-05-hinh-2-vi.svg){width=32%} ![](hinh/toan-05-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "Vì sao đếm theo hàng nhanh hơn?"

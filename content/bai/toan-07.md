@@ -45,8 +45,6 @@ hinh: ["hinh/toan-07-hinh-1-vi.svg", "hinh/toan-07-hinh-2-vi.svg", "hinh/toan-07
 3. Bài hai bước: "Mua 2 bó rau thì hết bao nhiêu? Thịt vẫn đắt hơn 2 bó rau bao nhiêu?" Con vẽ đoạn "2 bó rau" (15 + 15 = 30), rồi so với đoạn thịt: 70 − 30 = 40.
 4. Con tự đặt một câu hỏi "nhiều hơn bao nhiêu" từ bảng cho mẹ giải.
 
-![](hinh/toan-07-hinh-1-vi.svg){width=32%} ![](hinh/toan-07-hinh-2-vi.svg){width=32%} ![](hinh/toan-07-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "Phần tô trên sơ đồ cho con biết gì?"

@@ -43,8 +43,6 @@ hinh: ["hinh/toan-10-hinh-1-en.svg", "hinh/toan-10-hinh-2-en.svg", "hinh/toan-10
 3. Count: how many parts? How many marks in the middle?
 4. Your child draws the string on paper as a line, labelled 0, 1/4, 1/2, 3/4, 1.
 
-![](hinh/toan-10-hinh-1-en.svg){width=32%} ![](hinh/toan-10-hinh-2-en.svg){width=32%} ![](hinh/toan-10-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "The string has 4 parts but only 3 marks in the middle. Why?"

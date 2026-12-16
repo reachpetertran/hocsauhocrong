@@ -43,8 +43,6 @@ hinh: ["hinh/toan-11-hinh-1-en.svg", "hinh/toan-11-hinh-2-en.svg", "hinh/toan-11
 3. Cut out the shaded part of each circle and stack them. Which is bigger?
 4. Fold one strip into 2, another into 3, another into 4. Stack the strips like a wall: 1/2, 1/3, 1/4.
 
-![](hinh/toan-11-hinh-1-en.svg){width=32%} ![](hinh/toan-11-hinh-2-en.svg){width=32%} ![](hinh/toan-11-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "4 is bigger than 3. So why is 1/4 smaller than 1/3?"

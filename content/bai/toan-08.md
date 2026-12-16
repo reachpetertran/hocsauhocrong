@@ -45,8 +45,6 @@ hinh: ["hinh/toan-08-hinh-1-vi.svg", "hinh/toan-08-hinh-2-vi.svg", "hinh/toan-08
 3. Mẹ cắt sẵn 6 hình: 3 hình chia đôi đều, 3 hình chia lệch. Con chia thành hai nhóm "một nửa thật" và "chưa phải", kiểm bằng cách gấp hoặc chồng.
 4. Với hình tròn: gấp đôi sao cho khít. Nếp gấp đi qua đâu?
 
-![](hinh/toan-08-hinh-1-vi.svg){width=32%} ![](hinh/toan-08-hinh-2-vi.svg){width=32%} ![](hinh/toan-08-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "Ở nhà hay nói 'anh lấy nửa to hơn'. Câu đó có đúng không?"

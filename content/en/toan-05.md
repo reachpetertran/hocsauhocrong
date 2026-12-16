@@ -43,8 +43,6 @@ hinh: ["hinh/toan-05-hinh-1-en.svg", "hinh/toan-05-hinh-2-en.svg", "hinh/toan-05
 3. Write: "5 taken 3 times: 5 × 3 = 15". Read it aloud together.
 4. Take 3 away, leaving 12. Find other arrangements: 3 rows of 4, 2 rows of 6... Write a multiplication for each.
 
-![](hinh/toan-05-hinh-1-en.svg){width=32%} ![](hinh/toan-05-hinh-2-en.svg){width=32%} ![](hinh/toan-05-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "Why is counting by rows faster?"

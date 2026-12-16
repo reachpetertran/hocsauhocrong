@@ -46,8 +46,6 @@ hinh: ["hinh/toan-06-hinh-1-vi.svg", "hinh/toan-06-hinh-2-vi.svg", "hinh/toan-06
 4. Nhìn 3 đĩa, mỗi đĩa 4 cái: con viết phép nhân của bài trước, 4 × 3 = 12.
 5. Làm nhanh 4 lần nữa: 10 cái cho 2 bạn, 15 cái cho 3 bạn, 8 cái cho 4 bạn, 6 cái cho 3 bạn.
 
-![](hinh/toan-06-hinh-1-vi.svg){width=32%} ![](hinh/toan-06-hinh-2-vi.svg){width=32%} ![](hinh/toan-06-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "Sao gọi là chia đều?"

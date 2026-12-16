@@ -45,8 +45,6 @@ hinh: ["hinh/toan-09-hinh-1-vi.svg", "hinh/toan-09-hinh-2-vi.svg", "hinh/toan-09
 3. Cách 3: gấp theo hai đường chéo. Mở ra: 4 hình tam giác.
 4. Mỗi tờ, con tô một phần, viết 1/4. Mẹ cắt một dải ở cách 1 và một ô vuông ở cách 2. Con thử: hai phần này có bằng nhau không? (Cắt ô vuông làm đôi rồi ghép thành một dải.)
 
-![](hinh/toan-09-hinh-1-vi.svg){width=32%} ![](hinh/toan-09-hinh-2-vi.svg){width=32%} ![](hinh/toan-09-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "Dải dài và ô vuông khác hình. Sao cả hai đều là một phần tư?"

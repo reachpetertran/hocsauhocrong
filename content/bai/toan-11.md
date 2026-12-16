@@ -45,8 +45,6 @@ hinh: ["hinh/toan-11-hinh-1-vi.svg", "hinh/toan-11-hinh-2-vi.svg", "hinh/toan-11
 3. Cắt phần tô của mỗi hình, chồng lên nhau. Phần nào to hơn?
 4. Gấp tờ giấy dài thành 2, rồi tờ khác thành 3, thành 4. Xếp các dải chồng nhau như bức tường: 1/2, 1/3, 1/4.
 
-![](hinh/toan-11-hinh-1-vi.svg){width=32%} ![](hinh/toan-11-hinh-2-vi.svg){width=32%} ![](hinh/toan-11-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "4 lớn hơn 3. Sao 1/4 lại nhỏ hơn 1/3?"

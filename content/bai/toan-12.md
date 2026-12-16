@@ -45,8 +45,6 @@ hinh: ["hinh/toan-12-hinh-1-vi.svg", "hinh/toan-12-hinh-2-vi.svg", "hinh/toan-12
 3. Mặt thứ hai tô từ 12 đến 6: 1/2 vòng = 30 phút. Mặt thứ ba tô từ 12 đến 9: 3/4 vòng = 45 phút.
 4. Lấy sợi dây toan-10 có 0, 1/4, 1/2, 3/4, 1. Viết thêm 0, 15, 30, 45, 60 phút. Cuộn dây thành vòng quanh mặt đồng hồ.
 
-![](hinh/toan-12-hinh-1-vi.svg){width=32%} ![](hinh/toan-12-hinh-2-vi.svg){width=32%} ![](hinh/toan-12-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "Vì sao 30 phút là một nửa giờ?"

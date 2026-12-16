@@ -45,8 +45,6 @@ hinh: ["hinh/toan-10-hinh-1-vi.svg", "hinh/toan-10-hinh-2-vi.svg", "hinh/toan-10
 3. Đếm: dây có mấy phần? Có mấy vạch ở giữa?
 4. Con vẽ dây lên giấy thành một đoạn thẳng, ghi 0, 1/4, 1/2, 3/4, 1.
 
-![](hinh/toan-10-hinh-1-vi.svg){width=32%} ![](hinh/toan-10-hinh-2-vi.svg){width=32%} ![](hinh/toan-10-hinh-3-vi.svg){width=32%}
-
 **Nói (4 phút)**
 
 - "Dây có 4 phần mà chỉ có 3 vạch ở giữa. Sao vậy?"

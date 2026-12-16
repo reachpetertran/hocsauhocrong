@@ -43,8 +43,6 @@ hinh: ["hinh/toan-09-hinh-1-en.svg", "hinh/toan-09-hinh-2-en.svg", "hinh/toan-09
 3. Way 3: fold along both diagonals. Open: 4 triangles.
 4. On each sheet, shade one part and write 1/4. Cut out one strip from way 1 and one small square from way 2. Are they the same size? (Cut the square in half and lay the halves end to end.)
 
-![](hinh/toan-09-hinh-1-en.svg){width=32%} ![](hinh/toan-09-hinh-2-en.svg){width=32%} ![](hinh/toan-09-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "The strip and the square are different shapes. Why are both one quarter?"

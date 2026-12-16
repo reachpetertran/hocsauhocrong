@@ -43,8 +43,6 @@ hinh: ["hinh/toan-12-hinh-1-en.svg", "hinh/toan-12-hinh-2-en.svg", "hinh/toan-12
 3. On the second, shade from 12 to 6: 1/2 turn = 30 minutes. On the third, from 12 to 9: 3/4 turn = 45 minutes.
 4. Take the toan-10 string marked 0, 1/4, 1/2, 3/4, 1. Add 0, 15, 30, 45, 60 minutes. Wrap it round the clock face.
 
-![](hinh/toan-12-hinh-1-en.svg){width=32%} ![](hinh/toan-12-hinh-2-en.svg){width=32%} ![](hinh/toan-12-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "Why is 30 minutes half an hour?"

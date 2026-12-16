@@ -43,8 +43,6 @@ hinh: ["hinh/toan-08-hinh-1-en.svg", "hinh/toan-08-hinh-2-en.svg", "hinh/toan-08
 3. You pre-cut 6 shapes: 3 split evenly, 3 split unevenly. Your child sorts them into "real half" and "not yet", checking by folding or stacking.
 4. With the circle: fold it so it matches exactly. Where does the fold go?
 
-![](hinh/toan-08-hinh-1-en.svg){width=32%} ![](hinh/toan-08-hinh-2-en.svg){width=32%} ![](hinh/toan-08-hinh-3-en.svg){width=32%}
-
 **Talk (4 min)**
 
 - "People say 'you take the bigger half'. Is that right?"
