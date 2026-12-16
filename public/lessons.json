@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 274,
+ "so_bai": 279,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -93,6 +93,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-01/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-01/"
+  },
+  {
+   "id": "tvm/ln-01",
+   "khoa": "tvm",
+   "cap": 6,
+   "tieu_de": "Vì sao bột bánh mì nở? Một câu hỏi, ba môn",
+   "mo_ta": "Sinh học nói nấm men sống và thở ra khí. Hóa học nói phản ứng nhanh hơn khi ấm. Vật lí nói khí nở ra khi nóng. Ghép ba câu trả lời mới hiểu đủ.",
+   "muc_tieu": [
+    "Giải thích việc bột nở bằng 3 ý từ 3 môn, và làm thí nghiệm 2 cốc bột ấm, lạnh để kiểm 1 ý"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ln-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-01/"
   },
   {
    "id": "tvm/tl-01",
@@ -230,6 +245,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-02/"
   },
   {
+   "id": "tvm/ln-02",
+   "khoa": "tvm",
+   "cap": 6,
+   "tieu_de": "Một lời kể đáng tin đến đâu? Tâm lý học, Triết học và Lịch sử cùng hỏi",
+   "mo_ta": "Tâm lý học cho thấy trí nhớ bị câu hỏi làm lệch. Triết học hỏi khi nào tin thành biết. Lịch sử dạy đối chiếu nguồn. Ba cách nhìn cho ra một bộ câu hỏi kiểm lời kể.",
+   "muc_tieu": [
+    "Dùng bộ 4 câu hỏi (ai kể, kể khi nào, được hỏi thế nào, có nguồn độc lập không) để chấm 1 lời kể trong đời sống"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ln-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-02/"
+  },
+  {
    "id": "tvm/tl-02",
    "khoa": "tvm",
    "cap": 2,
@@ -363,6 +393,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-03/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-03/"
+  },
+  {
+   "id": "tvm/ln-03",
+   "khoa": "tvm",
+   "cap": 6,
+   "tieu_de": "Vì sao tin giả lan nhanh hơn tin thật?",
+   "mo_ta": "Một nghiên cứu lớn trên Twitter thấy tin sai được chia sẻ nhiều hơn tin đúng. Tâm lý học giải thích vì sao ta bấm chia sẻ, Toán học cho thấy lan truyền tăng nhanh thế nào, Triết học cho cách kiểm lập luận trước khi chia sẻ.",
+   "muc_tieu": [
+    "Trước khi chia sẻ 1 tin, làm 3 bước: hỏi \"tin này mới lạ hay đúng?\", tính thử nó lan tới bao nhiêu người, và tách tiền đề, kết luận"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ln-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-03/"
   },
   {
    "id": "tvm/tl-03",
@@ -500,6 +545,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-04/"
   },
   {
+   "id": "tvm/ln-04",
+   "khoa": "tvm",
+   "cap": 6,
+   "tieu_de": "Lịch từ đâu ra? Thiên văn, Toán và văn hóa",
+   "mo_ta": "Ngày, tháng, năm là ba chu kỳ của bầu trời không chia hết cho nhau. Toán học sinh ra năm nhuận và tháng nhuận để chữa phần dư; mỗi nền văn hóa chọn cách chữa khác nhau.",
+   "muc_tieu": [
+    "Tính đúng năm nào là năm nhuận theo luật lịch Gregory cho 4 năm, và giải thích vì sao âm lịch cần tháng nhuận"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ln-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-04/"
+  },
+  {
    "id": "tvm/tl-04",
    "khoa": "tvm",
    "cap": 2,
@@ -573,6 +633,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-05/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-05/"
+  },
+  {
+   "id": "tvm/ln-05",
+   "khoa": "tvm",
+   "cap": 6,
+   "tieu_de": "Đo thứ không nhìn thấy: từ hạt nhỏ đến ngôi sao xa",
+   "mo_ta": "Không ai đếm được từng phân tử nước hay đi tới một ngôi sao. Hóa học đếm bằng cách cân, thiên văn đo bằng góc, vật lí ước lượng bậc độ lớn. Cùng một ý: đo gián tiếp qua thứ đo được.",
+   "muc_tieu": [
+    "Tính số phân tử trong một thìa nước và giải thích phép đo thị sai bằng thí nghiệm ngón tay, chỉ ra điểm chung của hai cách"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ln-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-05/"
   },
   {
    "id": "tvm/tl-05",
