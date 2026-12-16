@@ -202,12 +202,12 @@ mach:
     lop: m-su
     ten: Hỏi nguồn
     ten_en: Asking about sources
-    bac: "C (9–11 tuổi, lớp 4–5)"
-    bac_en: "C (ages 9–11, grades 4–5)"
+    bac: "C–E (lớp 4–12)"
+    bac_en: "C–E (grades 4–12)"
     mo_ta: "Lịch sử theo cách hỏi nguồn: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
     mo_ta_en: "History by asking about sources: Who says so? What is the evidence? Who tells it differently?"
     nhay_cam: true
-    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026: ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
+    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026 (su-01..10, và su-11..30 bậc D–E): ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
     cap:
       - ten: "Bậc C · Tư liệu gia đình"
         ten_en: "Level C · Family sources"
@@ -222,14 +222,53 @@ mach:
           - [su-08, "Làm sao biết ai nhớ đúng hơn?", "Dùng nguồn thứ ba để kiểm 1 chi tiết", "How can we tell who remembers better?", "Use a third source to check one detail"]
           - [su-09, "Tờ lịch cũ, giấy khen là loại nguồn gì?", "Phân biệt nguồn làm lúc đó và lời kể về sau", "What kind of source is an old calendar or a certificate?", "Tell sources made at the time from later accounts"]
           - [su-10, "Dòng thời gian nhà mình", "Xếp 6 sự kiện, mỗi sự kiện ghi nguồn", "Our family timeline", "Order 6 events, each with its source"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Sử liệu và thời gian"
+        ten_en: "Level D (grades 6–9) · Level 1 · Sources and time"
+        bai:
+          - [su-11, "Chuyện đã xảy ra và chuyện được kể lại khác nhau thế nào?", "Với 1 sự kiện trong nhà, viết 3 bản kể và chỉ ra 2 chỗ khác do người kể chọn", "How is what happened different from what is told?", "For 1 family event, write 3 accounts and point out 2 differences the tellers chose"]
+          - [su-12, "Tư liệu gốc hay tư liệu phái sinh?", "Phân loại đúng 7/8 tư liệu, nêu lý do", "Primary or secondary source?", "Sort 7 of 8 sources correctly and give reasons"]
+          - [su-13, "Trước Công nguyên đếm năm thế nào?", "Đổi 5 năm sang thế kỷ, tính khoảng cách giữa 2 năm có TCN", "How do we count years before the Common Era?", "Convert 5 years to centuries and work out the gap between 2 years when one is BCE"]
+          - [su-14, "Nhà khảo cổ biết gì từ đồ người ta bỏ đi?", "Từ 10 món đồ bỏ đi đã rửa sạch, suy ra 3 điều về một gia đình, mỗi điều có \"vì thấy…\"", "What can an archaeologist learn from what people throw away?", "From 10 cleaned discarded items, infer 3 things about a household, each with \"because I see…\""]
+      - ten: "Bậc D · Cấp 2 · Đọc kỹ một nguồn"
+        ten_en: "Level D · Level 2 · Reading one source closely"
+        bai:
+          - [su-15, "Ai viết, viết cho ai, để làm gì?", "Điền đủ 4 ô ai, khi nào, cho ai, để làm gì cho 3 nguồn", "Who wrote it, for whom, and why?", "Fill in who, when, for whom and why for 3 sources"]
+          - [su-16, "Một tấm bia kể gì, không kể gì?", "Liệt kê 3 điều bia nói và 2 điều bia không nói", "What does a stone inscription tell, and leave out?", "List 3 things the inscription says and 2 it does not"]
+          - [su-17, "Bản đồ cũ cho biết người vẽ biết gì?", "Chỉ ra 3 chỗ bản đồ thế giới thế kỷ XV–XVI khác bản đồ nay, giải thích bằng hiểu biết thời đó", "What does an old map show about its maker's knowledge?", "Point out 3 ways a 15th–16th century world map differs from today's and explain them by what people knew then"]
+          - [su-18, "Khu phố nhà mình đổi thế nào?", "Lập bảng xưa và nay 5 dòng, mỗi dòng ghi nguồn", "How has our neighbourhood changed?", "Make a then-and-now table of 5 rows, each with its source"]
+      - ten: "Bậc D · Cấp 3 · So sánh và đối chiếu nguồn"
+        ten_en: "Level D · Level 3 · Comparing and checking sources"
+        bai:
+          - [su-19, "Hai nguồn kể khác nhau, tin bên nào?", "Viết 3 câu so sánh, mỗi câu dẫn 1 chi tiết của nguồn", "Two sources disagree: which do we trust?", "Write 3 comparison sentences, each citing a detail from a source"]
+          - [su-20, "Phát minh nào đổi đời sống nhà mình?", "Dòng thời gian 6 đồ dùng qua 3 thế hệ, mỗi mốc có nguồn", "Which inventions changed life at home?", "A timeline of 6 household items across 3 generations, each with a source"]
+          - [su-21, "Con số trong sử: ai đếm, đếm thế nào?", "Với 1 bảng số liệu, nêu nguồn, cách đếm và 1 điều bảng không cho biết", "Numbers in history: who counted, and how?", "For 1 data table, name the source, how it was counted and 1 thing it does not tell"]
+          - [su-22, "Viết một đoạn sử có chú thích nguồn", "Đoạn 150 chữ, ít nhất 3 chú thích, có câu \"còn chưa biết…\"", "Write a short history with source notes", "150 words, at least 3 source notes, and a \"still unknown…\" sentence"]
+      - ten: "Bậc E (lớp 10–12) · Cấp 1 · Sử học là gì"
+        ten_en: "Level E (grades 10–12) · Level 1 · What history writing is"
+        bai:
+          - [su-23, "Ai xây kim tự tháp: sử cũ kể khác khảo cổ thế nào?", "Nêu 2 nguồn và 1 lý do vì sao mỗi nguồn kể như vậy", "Who built the pyramids: how do old accounts differ from archaeology?", "Name 2 sources and 1 reason each tells it that way"]
+          - [su-24, "Người kể có thật sự ở đó không?", "Dùng 4 tiêu chí chấm độ tin cậy của 1 nguồn du ký", "Was the writer really there?", "Use 4 criteria to rate how reliable 1 travel account is"]
+          - [su-25, "Vì sao người xưa khắc luật lên đá?", "Trả lời ai, cho ai, để làm gì và 1 điều văn bản cho biết về xã hội đó", "Why did ancient people carve laws in stone?", "Answer who, for whom and why, and 1 thing the text shows about that society"]
+          - [su-26, "Ảnh này có thật, chú thích có đúng?", "Kiểm 3 ảnh trên mạng bằng tìm ảnh ngược và đọc ngang, ghi kết quả", "Is this photo real, and is its caption right?", "Check 3 online photos with reverse image search and lateral reading, and record the results"]
+      - ten: "Bậc E · Cấp 2 · Diễn giải và tranh luận"
+        ten_en: "Level E · Level 2 · Interpretation and debate"
+        bai:
+          - [su-27, "Cùng một cuộc cải cách, sao có hai cách đánh giá?", "Tóm tắt 2 cách đánh giá, chỉ ra mỗi bên dựa vào bằng chứng nào", "One reform, two verdicts: why?", "Summarise 2 assessments and show what evidence each rests on"]
+          - [su-28, "Tên đường, tượng đài, ngày kỷ niệm kể gì?", "Với 1 tên đường gần nhà, tìm năm đặt tên, nơi quyết định và nguồn ghi lại, không đánh giá", "What do street names, monuments and anniversaries tell us?", "For 1 nearby street name, find when it was named, who decided and where it is recorded, without judging"]
+          - [su-29, "Phỏng vấn lịch sử truyền miệng cho đúng cách", "Làm 1 buổi phỏng vấn 20 phút: xin đồng ý, ghi lại, chép lại, đối chiếu 1 chi tiết", "Doing an oral history interview properly", "Hold a 20-minute interview: ask consent, record, transcribe and check 1 detail"]
+          - [su-30, "Dự án: viết lịch sử một nơi chốn", "Bài 600–800 chữ về chợ, trường hoặc con phố, có ít nhất 3 loại nguồn và mục \"còn chưa biết\"", "Project: write the history of a place", "600–800 words on a market, school or street, with at least 3 kinds of source and a \"still unknown\" section"]
     gioi_thieu: >-
       Con tập đọc đồ vật, ảnh cũ và lời kể của người trong nhà như một nhà sử học nhỏ.
       Bậc C chỉ dùng tư liệu gia đình và đồ vật hằng ngày. Ba câu hỏi lặp lại ở mọi bài:
-      Ai nói? Bằng chứng đâu? Còn ai kể khác?
+      Ai nói? Bằng chứng đâu? Còn ai kể khác? Bậc D–E chuyển sang tư liệu ngoài gia đình
+      và tập phân biệt chuyện đã xảy ra với chuyện được viết lại. Mạch này dạy cách đọc nguồn,
+      không dạy lại nội dung sử của trường.
     gioi_thieu_en: >-
       Children practise reading objects, old photos and family stories like a young historian.
       Level C uses only family materials and everyday objects. Three questions repeat in every
-      lesson: Who says so? What is the evidence? Who tells it differently?
+      lesson: Who says so? What is the evidence? Who tells it differently? Levels D–E move to
+      sources outside the family and practise telling what happened from how it was written
+      up. This strand teaches how to read sources; it does not re-teach school history.
 
   - slug: doc-p4c
     slug_en: reading-p4c
@@ -306,7 +345,7 @@ mach:
     mo_ta: Luật chơi, nội quy, quyền và bổn phận, nhờ ai khi gặp chuyện.
     mo_ta_en: Game rules, house rules, rights and duties, and who to ask for help.
     nhay_cam: true
-    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026: ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
+    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026 (su-01..10, và su-11..30 bậc D–E): ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
     cap:
       - ten: "Bậc C · Từ luật chơi đến quyền trẻ em"
         ten_en: "Level C · From game rules to children's rights"

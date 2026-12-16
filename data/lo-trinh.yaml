@@ -38,6 +38,7 @@ giai_doan:
     bai_en: "10 lessons (su-01 to su-10): 7 upgraded from the app's source sessions, 3 new. The 24 sessions n1–n24 stay in the app"
     moc: Đã đăng, Peter duyệt từng bài 16/12/2026. Chưa dạy thử
     moc_en: Published, each lesson reviewed by Peter on 16/12/2026. Not yet tried at home
+    dem_den: 10
   - so: 5
     mach: cong-dan
     ten: Công dân nhỏ bậc C
@@ -85,12 +86,15 @@ giai_doan:
     dem_tu: 13
     dem_den: 36
   - so: 10
-    ten: Lịch sử bậc D–E
-    ten_en: History, levels D–E
-    bai: "Chưa lên danh sách bài"
-    bai_en: "No lesson list yet"
-    moc: Chưa xếp lịch
-    moc_en: Not scheduled
+    mach: hoi-nguon
+    ten: Lịch sử hỏi nguồn bậc D–E (lớp 6–12)
+    ten_en: History by asking about sources, levels D–E (grades 6–12)
+    bai: "20 bài: bậc D su-11 đến su-22, bậc E su-23 đến su-30. Dạy kỹ năng đọc nguồn, không dạy lại nội dung sử"
+    bai_en: "20 lessons: level D su-11 to su-22, level E su-23 to su-30. Teaches how to read sources, not school history content"
+    moc: "Peter duyệt danh sách 16/12/2026. Chưa viết; từng bài duyệt riêng trước khi đăng"
+    moc_en: "List approved by Peter on 16/12/2026. Not yet written; each lesson reviewed on its own before publishing"
+    dem_tu: 11
+    dem_den: 30
 
 # Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
 khung:
@@ -153,10 +157,12 @@ khung:
     y:
       - "Phương pháp hỏi nguồn của chương trình Reading Like a Historian (Đại học Stanford): học sinh trung học đọc tư liệu gốc tiến bộ hơn ở tư duy sử học và đọc hiểu. Bằng chứng cho trẻ lớp 3–5 còn mỏng."
       - "Bậc C chỉ dùng đồ vật, ảnh và lời kể trong gia đình. Ba câu hỏi: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
+      - "Bậc D–E dùng tư liệu ngoài gia đình: hiện vật, bản đồ cũ, văn bản cổ, số liệu, ảnh trên mạng, lời kể địa phương. Ví dụ chọn xa đời sống chính trị; bài đánh giá nguồn, không đánh giá nhân vật hay chế độ."
       - "Trình tự: đồ vật là nguồn → ai làm ra, khi nào → ảnh và điều nằm ngoài khung hình → trí nhớ có thể sai → hai người kể khác nhau → tìm nguồn thứ ba → viết “kết luận tạm” có “vì…”."
     y_en:
       - "Source-based method of Reading Like a Historian (Stanford University): secondary students who read primary sources improved in historical thinking and reading. Evidence for grades 3–5 is thin."
       - "Level C uses only family objects, photos and stories. Three questions: Who says so? What is the evidence? Who tells it differently?"
+      - "Levels D–E use sources beyond the family: artefacts, old maps, ancient texts, statistics, online photos, local accounts. Examples are chosen away from politics; lessons judge sources, not people or governments."
       - "Sequence: objects as sources → who made it, when → photos and what lies outside the frame → memory can be wrong → two people tell it differently → find a third source → write a “for now” conclusion with “because…”."
     nguon:
       - ["Digital Inquiry Group (Reading Like a Historian)", "https://www.inquirygroup.org/"]
