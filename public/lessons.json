@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 250,
+ "so_bai": 266,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -1235,6 +1235,21 @@
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-01/"
   },
   {
+   "id": "cd-b/cd-09",
+   "khoa": "cd-b",
+   "cap": 1,
+   "tieu_de": "Đến lượt ai?",
+   "mo_ta": "Chơi một trò không có luật lượt, rồi cùng đặt luật \"đến lượt\" và xem trò chơi khác đi thế nào.",
+   "muc_tieu": [
+    "nói được 1 việc rắc rối khi không có lượt, và cùng đặt 1 luật lượt mà mọi người đồng ý"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-09/"
+  },
+  {
    "id": "cd-c/cd-02",
    "khoa": "cd-c",
    "cap": 1,
@@ -1248,6 +1263,21 @@
    "url": "https://hocsauhocrong.com/cong-dan/cd-02/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-02/"
+  },
+  {
+   "id": "cd-b/cd-10",
+   "khoa": "cd-b",
+   "cap": 1,
+   "tieu_de": "Hứa rồi thì sao?",
+   "mo_ta": "Viết 1 lời hứa nhỏ trong tuần, theo dõi 3 ngày, và nói nên làm gì khi không giữ được lời hứa.",
+   "muc_tieu": [
+    "viết 1 lời hứa làm được, đánh dấu 3 ngày, và nói 1 câu đúng khi lỡ không giữ được (\"con xin lỗi, con sẽ…\")"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-10/"
   },
   {
    "id": "cd-c/cd-03",
@@ -1265,6 +1295,21 @@
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-03/"
   },
   {
+   "id": "cd-b/cd-11",
+   "khoa": "cd-b",
+   "cap": 1,
+   "tieu_de": "Đồ của ai?",
+   "mo_ta": "Xếp 9 đồ trong nhà vào ba nhóm: của con, của chung, của người khác, rồi tập câu hỏi mượn.",
+   "muc_tieu": [
+    "xếp đúng 9 đồ vào 3 nhóm, và nói đúng câu hỏi mượn (\"Con mượn… được không? Con sẽ trả lúc…\")"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-11/"
+  },
+  {
    "id": "cd-c/cd-04",
    "khoa": "cd-c",
    "cap": 1,
@@ -1278,6 +1323,21 @@
    "url": "https://hocsauhocrong.com/cong-dan/cd-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-04/"
+  },
+  {
+   "id": "cd-b/cd-12",
+   "khoa": "cd-b",
+   "cap": 1,
+   "tieu_de": "Làm sai thì sao?",
+   "mo_ta": "Đọc 4 tình huống ngắn, chọn cách nhận lỗi và sửa lỗi, rồi tập nói câu xin lỗi có cách sửa.",
+   "muc_tieu": [
+    "với 3/4 tình huống chọn đúng cách nhận lỗi, và nói 1 câu xin lỗi đủ 2 phần: \"Con xin lỗi vì… Con sẽ…\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-12/"
   },
   {
    "id": "cd-c/cd-05",
@@ -1295,6 +1355,21 @@
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-05/"
   },
   {
+   "id": "cd-b/cd-13",
+   "khoa": "cd-b",
+   "cap": 2,
+   "tieu_de": "Hai bạn cãi nhau, ai phân xử?",
+   "mo_ta": "Diễn một vụ tranh đồ chơi bằng thú bông, thử 3 cách giải quyết và chọn cách cả hai bạn thấy công bằng.",
+   "muc_tieu": [
+    "nêu 3 cách giải quyết một vụ tranh nhau, và nói cách nào cả hai bên thấy công bằng, vì sao"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-13/"
+  },
+  {
    "id": "cd-c/cd-06",
    "khoa": "cd-c",
    "cap": 1,
@@ -1308,6 +1383,21 @@
    "url": "https://hocsauhocrong.com/cong-dan/cd-06/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-06/"
+  },
+  {
+   "id": "cd-b/cd-14",
+   "khoa": "cd-b",
+   "cap": 2,
+   "tieu_de": "Bảng nội quy công viên nói gì?",
+   "mo_ta": "Đọc (hoặc mẹ đọc) bảng nội quy ở công viên, sân chơi, thư viện; với mỗi điều, đoán vì sao có điều đó.",
+   "muc_tieu": [
+    "nêu 3 điều trong một bảng nội quy, và với mỗi điều nói 1 lý do (\"để… không…\")"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-14/"
   },
   {
    "id": "cd-c/cd-07",
@@ -1325,6 +1415,21 @@
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-07/"
   },
   {
+   "id": "cd-b/cd-15",
+   "khoa": "cd-b",
+   "cap": 2,
+   "tieu_de": "Bí mật nào phải kể cho người lớn?",
+   "mo_ta": "Phân biệt \"bất ngờ vui\" (sẽ được kể ra) với \"bí mật làm con lo\", và lập danh sách 3 người lớn con tin cậy.",
+   "muc_tieu": [
+    "xếp đúng 5/6 thẻ vào \"bất ngờ vui\" và \"phải kể\", và nêu tên 3 người lớn con tin cậy"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-15/"
+  },
+  {
    "id": "cd-c/cd-08",
    "khoa": "cd-c",
    "cap": 1,
@@ -1338,6 +1443,21 @@
    "url": "https://hocsauhocrong.com/cong-dan/cd-08/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-08/"
+  },
+  {
+   "id": "cd-b/cd-16",
+   "khoa": "cd-b",
+   "cap": 2,
+   "tieu_de": "Lạc ở chỗ đông người thì làm gì?",
+   "mo_ta": "Tập thuộc số điện thoại bố mẹ, chọn người nên nhờ khi lạc, và diễn tập ba bước: đứng yên, tìm người giúp, nói số điện thoại.",
+   "muc_tieu": [
+    "đọc thuộc 1 số điện thoại của bố hoặc mẹ, và chọn đúng 3/4 người nên nhờ khi lạc"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-16/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-16/"
   },
   {
    "id": "doc-b/doc-01",
@@ -1865,6 +1985,21 @@
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-27/"
   },
   {
+   "id": "su-b/su-31",
+   "khoa": "su-b",
+   "cap": 1,
+   "tieu_de": "Hôm qua, hôm nay, ngày mai",
+   "mo_ta": "Xếp 6 thẻ việc làm của con theo thứ tự thời gian, và nói vì sao biết việc nào xảy ra trước.",
+   "muc_tieu": [
+    "xếp đúng 6 thẻ vào 3 cột hôm qua, hôm nay, ngày mai, và với 2 thẻ nói được \"con biết vì…\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-31/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-31/"
+  },
+  {
    "id": "su-c/su-02",
    "khoa": "su-c",
    "cap": 1,
@@ -1953,6 +2088,21 @@
    "url": "https://hocsauhocrong.com/hoi-nguon/su-28/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-28/"
+  },
+  {
+   "id": "su-b/su-32",
+   "khoa": "su-b",
+   "cap": 1,
+   "tieu_de": "Hồi bé con khác bây giờ thế nào?",
+   "mo_ta": "So một đồ dùng hồi bé của con (áo, giày, bình nước) với đồ bây giờ, rồi nói đồ vật cho biết gì về con ngày trước.",
+   "muc_tieu": [
+    "so 1 đồ cũ với 1 đồ bây giờ, nói 2 điều khác nhau, và 1 điều suy ra có \"vì thấy…\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-32/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-32/"
   },
   {
    "id": "su-c/su-03",
@@ -2045,6 +2195,21 @@
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-29/"
   },
   {
+   "id": "su-b/su-33",
+   "khoa": "su-b",
+   "cap": 1,
+   "tieu_de": "Hồi 7 tuổi, ông bà và bố mẹ chơi gì?",
+   "mo_ta": "Hỏi hai người lớn trong nhà về trò chơi hồi họ 7 tuổi, ghi vào bảng ba thế hệ, rồi so với trò chơi của con.",
+   "muc_tieu": [
+    "hỏi 2 người lớn 2 câu, ghi câu trả lời vào bảng 3 thế hệ, và nói 1 điều giống, 1 điều khác"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-33/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-33/"
+  },
+  {
    "id": "su-c/su-04",
    "khoa": "su-c",
    "cap": 1,
@@ -2135,6 +2300,21 @@
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-30/"
   },
   {
+   "id": "su-b/su-34",
+   "khoa": "su-b",
+   "cap": 1,
+   "tieu_de": "Dấu vết trong nhà kể chuyện gì?",
+   "mo_ta": "Đi \"thám tử\" quanh nhà tìm 3 dấu vết (vết bút, chỗ sơn mòn, vạch đo chiều cao), đoán chuyện gì đã xảy ra rồi hỏi người lớn.",
+   "muc_tieu": [
+    "tìm 3 dấu vết, mỗi dấu vết nói 1 câu đoán có \"vì thấy…\", và hỏi 1 người lớn để kiểm"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-34/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-34/"
+  },
+  {
    "id": "su-c/su-05",
    "khoa": "su-c",
    "cap": 1,
@@ -2148,6 +2328,21 @@
    "url": "https://hocsauhocrong.com/hoi-nguon/su-05/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-05/"
+  },
+  {
+   "id": "su-b/su-35",
+   "khoa": "su-b",
+   "cap": 2,
+   "tieu_de": "Con thấy tận mắt hay nghe kể lại?",
+   "mo_ta": "Một người làm 3 việc trong phòng khi con nhìn, 3 việc khi con không nhìn rồi kể lại; con xếp từng việc vào \"con thấy\" hay \"con nghe kể\".",
+   "muc_tieu": [
+    "phân loại đúng 6 việc vào \"con thấy\" và \"con nghe kể\", và nói việc nào mình chắc hơn, vì sao"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-35/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-35/"
   },
   {
    "id": "su-c/su-06",
@@ -2165,6 +2360,21 @@
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-06/"
   },
   {
+   "id": "su-b/su-36",
+   "khoa": "su-b",
+   "cap": 2,
+   "tieu_de": "Lời kể đổi thế nào khi qua nhiều người?",
+   "mo_ta": "Chơi truyền tin qua 4 người, so câu cuối với câu đầu, và tìm cách giữ tin đúng.",
+   "muc_tieu": [
+    "chơi 2 lượt truyền tin, chỉ ra 2 chỗ bị đổi, và nói 1 cách giữ tin đúng (viết ra, hỏi người kể đầu tiên)"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-36/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-36/"
+  },
+  {
    "id": "su-c/su-07",
    "khoa": "su-c",
    "cap": 1,
@@ -2180,6 +2390,21 @@
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-07/"
   },
   {
+   "id": "su-b/su-37",
+   "khoa": "su-b",
+   "cap": 2,
+   "tieu_de": "Làm nhãn bảo tàng cho hộp kỷ niệm",
+   "mo_ta": "Chọn 3 đồ kỷ niệm trong nhà, viết cho mỗi đồ một nhãn nhỏ: Cái gì? Khi nào? Ai kể?",
+   "muc_tieu": [
+    "viết 3 nhãn đủ 3 dòng (Cái gì, Khi nào, Ai kể), và chỉ ra 1 ô mình chưa chắc, ghi \"?\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-37/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-37/"
+  },
+  {
    "id": "su-c/su-08",
    "khoa": "su-c",
    "cap": 1,
@@ -2193,6 +2418,21 @@
    "url": "https://hocsauhocrong.com/hoi-nguon/su-08/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-08/"
+  },
+  {
+   "id": "su-b/su-38",
+   "khoa": "su-b",
+   "cap": 2,
+   "tieu_de": "Những ngày kỉ niệm của nhà mình",
+   "mo_ta": "Đánh dấu 4 ngày kỉ niệm của nhà mình lên lịch năm, và với mỗi ngày ghi \"mình biết nhờ đâu\".",
+   "muc_tieu": [
+    "đánh dấu 4 ngày kỉ niệm trên lịch, xếp theo thứ tự trong năm, và ghi nguồn cho mỗi ngày (giấy tờ, ảnh, lời kể)"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-38/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-38/"
   },
   {
    "id": "su-c/su-09",

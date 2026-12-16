@@ -780,9 +780,6 @@ def build(out, preview):
                 s_ += f'<li><span class="ma">{e(b.id)}</span><span><a href="{bb.url}">{e(bb.title)}</a></span></li>'
                 dem_lop[bac_] = dem_lop.get(bac_, 0) + (0 if en else 1)
             s_ += '</ul>' if nhom_ht is not None else ''
-            if bac_ == 'b':
-                s_ += ('<p class="small muted">' + k('Bậc B đang được viết thêm: Hỏi nguồn, Công dân nhỏ.',
-                                                     'More level B lessons are being written: asking about sources, young citizens.') + '</p>')
             bodies.append(s_)
         hai((pv, pe), (tv_, te_), (f'Bài học cùng con cho {tv_.lower()}.', f'Lessons to do with your child, {te_.lower()}.'),
             tuple(bodies), cur=False)

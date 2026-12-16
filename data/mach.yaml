@@ -220,13 +220,27 @@ mach:
     lop: m-su
     ten: Hỏi nguồn
     ten_en: Asking about sources
-    bac: "C–E (lớp 4–12)"
-    bac_en: "C–E (grades 4–12)"
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
     mo_ta: "Lịch sử theo cách hỏi nguồn: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
     mo_ta_en: "History by asking about sources: Who says so? What is the evidence? Who tells it differently?"
     nhay_cam: true
     hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026 (su-01..10, và su-11..30 bậc D–E): ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
     cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Trước và sau, dấu vết"
+        ten_en: "Level B (grades 1–3) · Level 1 · Before and after, traces"
+        bai:
+          - [su-31, "Hôm qua, hôm nay, ngày mai", "Xếp đúng 6 thẻ vào 3 cột hôm qua, hôm nay, ngày mai, và với 2 thẻ nói được \"con biết vì…\"", "Yesterday, today, tomorrow", "Sort 6 cards into 3 columns (yesterday, today, tomorrow) and, for 2 of them, say \"I know because…\""]
+          - [su-32, "Hồi bé con khác bây giờ thế nào?", "So 1 đồ cũ với 1 đồ bây giờ, nói 2 điều khác nhau, và 1 điều suy ra có \"vì thấy…\"", "How were you different when you were little?", "Compare 1 old item with 1 current one, name 2 differences, and make 1 inference with \"because I see…\""]
+          - [su-33, "Hồi 7 tuổi, ông bà và bố mẹ chơi gì?", "Hỏi 2 người lớn 2 câu, ghi câu trả lời vào bảng 3 thế hệ, và nói 1 điều giống, 1 điều khác", "What did grandparents and parents play at age 7?", "Ask 2 adults 2 questions, record the answers in a 3-generation table, and name 1 thing the same and 1 different"]
+          - [su-34, "Dấu vết trong nhà kể chuyện gì?", "Tìm 3 dấu vết, mỗi dấu vết nói 1 câu đoán có \"vì thấy…\", và hỏi 1 người lớn để kiểm", "What stories do marks around the home tell?", "Find 3 marks, make 1 guess about each with \"because I see…\", and ask 1 adult to check"]
+      - ten: "Bậc B · Cấp 2 · Thấy, nghe kể, ghi nguồn"
+        ten_en: "Level B · Level 2 · Seen, told, noting sources"
+        bai:
+          - [su-35, "Con thấy tận mắt hay nghe kể lại?", "Phân loại đúng 6 việc vào \"con thấy\" và \"con nghe kể\", và nói việc nào mình chắc hơn, vì sao", "Did you see it or hear about it?", "Sort 6 events correctly into \"I saw\" and \"I was told\", and say which you are surer about and why"]
+          - [su-36, "Lời kể đổi thế nào khi qua nhiều người?", "Chơi 2 lượt truyền tin, chỉ ra 2 chỗ bị đổi, và nói 1 cách giữ tin đúng (viết ra, hỏi người kể đầu tiên)", "How does a story change as it passes along?", "Play 2 rounds of pass-the-message, point out 2 changes, and name 1 way to keep it right (write it down, ask the first teller)"]
+          - [su-37, "Làm nhãn bảo tàng cho hộp kỷ niệm", "Viết 3 nhãn đủ 3 dòng (Cái gì, Khi nào, Ai kể), và chỉ ra 1 ô mình chưa chắc, ghi \"?\"", "Museum labels for a memory box", "Write 3 labels with all 3 lines (What, When, Who told) and mark 1 uncertain box with \"?\""]
+          - [su-38, "Những ngày kỉ niệm của nhà mình", "Đánh dấu 4 ngày kỉ niệm trên lịch, xếp theo thứ tự trong năm, và ghi nguồn cho mỗi ngày (giấy tờ, ảnh, lời kể)", "Our family's special days", "Mark 4 special days on a calendar, order them through the year, and note a source for each (a document, a photo, an account)"]
       - ten: "Bậc C · Tư liệu gia đình"
         ten_en: "Level C · Family sources"
         bai:
@@ -358,13 +372,27 @@ mach:
     lop: m-cd
     ten: Công dân nhỏ
     ten_en: Young citizens
-    bac: "C (9–11 tuổi, lớp 4–5)"
-    bac_en: "C (ages 9–11, grades 4–5)"
+    bac: "B–C (6–11 tuổi, lớp 1–5)"
+    bac_en: "B–C (ages 6–11, grades 1–5)"
     mo_ta: Luật chơi, nội quy, quyền và bổn phận, nhờ ai khi gặp chuyện.
     mo_ta_en: Game rules, house rules, rights and duties, and who to ask for help.
     nhay_cam: true
     hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026 (su-01..10, và su-11..30 bậc D–E): ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
     cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Lượt, lời hứa, đồ dùng, nhận lỗi"
+        ten_en: "Level B (grades 1–3) · Level 1 · Turns, promises, belongings, owning up"
+        bai:
+          - [cd-09, "Đến lượt ai?", "Nói được 1 việc rắc rối khi không có lượt, và cùng đặt 1 luật lượt mà mọi người đồng ý", "Whose turn is it?", "Name 1 problem when there are no turns, and agree 1 turn rule that everyone accepts"]
+          - [cd-10, "Hứa rồi thì sao?", "Viết 1 lời hứa làm được, đánh dấu 3 ngày, và nói 1 câu đúng khi lỡ không giữ được (\"con xin lỗi, con sẽ…\")", "What does a promise mean?", "Write 1 doable promise, tick it for 3 days, and say 1 right sentence if it slips (\"I'm sorry, I will…\")"]
+          - [cd-11, "Đồ của ai?", "Xếp đúng 9 đồ vào 3 nhóm, và nói đúng câu hỏi mượn (\"Con mượn… được không? Con sẽ trả lúc…\")", "Whose is it?", "Sort 9 items into 3 groups and say a proper borrowing question (\"May I borrow…? I'll give it back at…\")"]
+          - [cd-12, "Làm sai thì sao?", "Với 3/4 tình huống chọn đúng cách nhận lỗi, và nói 1 câu xin lỗi đủ 2 phần: \"Con xin lỗi vì… Con sẽ…\"", "What if I get something wrong?", "Choose the right way to own up in 3 of 4 situations, and say a 2-part apology: \"I'm sorry I… I will…\""]
+      - ten: "Bậc B · Cấp 2 · Bất hòa, nội quy, nhờ giúp"
+        ten_en: "Level B · Level 2 · Disagreements, signs, getting help"
+        bai:
+          - [cd-13, "Hai bạn cãi nhau, ai phân xử?", "Nêu 3 cách giải quyết một vụ tranh nhau, và nói cách nào cả hai bên thấy công bằng, vì sao", "When two friends argue, who sorts it out?", "Name 3 ways to settle a squabble, and say which one both sides find fair, and why"]
+          - [cd-14, "Bảng nội quy công viên nói gì?", "Nêu 3 điều trong một bảng nội quy, và với mỗi điều nói 1 lý do (\"để… không…\")", "What does the park rules sign say?", "Name 3 rules from a rules sign and give 1 reason for each (\"so that… doesn't…\")"]
+          - [cd-15, "Bí mật nào phải kể cho người lớn?", "Xếp đúng 5/6 thẻ vào \"bất ngờ vui\" và \"phải kể\", và nêu tên 3 người lớn con tin cậy", "Which secrets must I tell a grown-up?", "Sort 5 of 6 cards into \"happy surprise\" or \"must tell\", and name 3 trusted adults"]
+          - [cd-16, "Lạc ở chỗ đông người thì làm gì?", "Đọc thuộc 1 số điện thoại của bố hoặc mẹ, và chọn đúng 3/4 người nên nhờ khi lạc", "What do I do if I get lost in a crowd?", "Say 1 parent's phone number from memory, and pick 3 of 4 right people to ask when lost"]
       - ten: "Bậc C · Từ luật chơi đến quyền trẻ em"
         ten_en: "Level C · From game rules to children's rights"
         bai:
@@ -377,10 +405,10 @@ mach:
           - [cd-07, "Trẻ em có những quyền gì theo luật Việt Nam?", "Nêu 3 quyền, 1 bổn phận", "What rights do children have under Vietnamese law?", "Name 3 rights and 1 duty"]
           - [cd-08, "Khi bị bắt nạt, con nhờ ai?", "Nêu 3 người hoặc kênh giúp", "Who can I ask for help if I am bullied?", "Name 3 people or places to get help"]
     gioi_thieu: >-
-      Bắt đầu từ luật chơi và luật trong nhà, rồi mới đến nội quy và quyền của trẻ em.
+      Bậc B (lớp 1–3) tập chờ lượt, giữ lời hứa, nhận lỗi và biết nhờ ai giúp. Bậc C bắt đầu từ luật chơi và luật trong nhà, rồi mới đến nội quy và quyền của trẻ em.
       Bài trích đúng văn bản pháp luật hiện hành, không bình luận.
     gioi_thieu_en: >-
-      We start from game rules and house rules, then move to school rules and children's rights.
+      Level B (grades 1–3) practises taking turns, keeping promises, owning up and knowing who to ask for help. Level C starts from game rules and house rules, then moves to school rules and children's rights.
       Lessons quote current Vietnamese law accurately, without commentary.
 
 # Phần "Cách học, cách nghĩ" (người lớn, học sinh từ lớp 10). Bài ch-NN ở content/bai và content/en. 16/12/2026: 16 bài, 4 nhóm.

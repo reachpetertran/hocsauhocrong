@@ -47,6 +47,7 @@ giai_doan:
     bai_en: "8 new lessons (cd-01 to cd-08); cd-05 upgrades app session n21"
     moc: Đã đăng, Peter duyệt từng bài 16/12/2026. Chưa dạy thử
     moc_en: Published, each lesson reviewed by Peter on 16/12/2026. Not yet tried at home
+    dem_den: 8
   - so: 6
     mach: cach-hoc-cach-nghi
     ten: "Cách học, cách nghĩ (4 nhóm + thư viện môn)"
@@ -105,6 +106,26 @@ giai_doan:
     moc_en: Published 17/12/2026. Not yet tried at home
     dem_tu: 37
     dem_den: 48
+  - so: 12
+    mach: hoi-nguon
+    ten: Hỏi nguồn bậc B (lớp 1–3)
+    ten_en: Asking about sources, level B (grades 1–3)
+    bai: "8 bài mới (su-31 đến su-38): trước và sau, dấu vết, thấy hay nghe kể, ghi nguồn. Chỉ dùng đồ vật và lời kể trong nhà"
+    bai_en: "8 new lessons (su-31 to su-38): before and after, traces, seen or told, noting sources. Home objects and family accounts only"
+    moc: Đã đăng, Peter duyệt 17/12/2026. Chưa dạy thử
+    moc_en: Published, reviewed by Peter on 17/12/2026. Not yet tried at home
+    dem_tu: 31
+    dem_den: 38
+  - so: 13
+    mach: cong-dan
+    ten: Công dân nhỏ bậc B (lớp 1–3)
+    ten_en: Young citizens, level B (grades 1–3)
+    bai: "8 bài mới (cd-09 đến cd-16): chờ lượt, lời hứa, đồ của ai, nhận lỗi, bất hòa, nội quy, bí mật phải kể, khi bị lạc"
+    bai_en: "8 new lessons (cd-09 to cd-16): turns, promises, whose things, owning up, disagreements, rules signs, secrets to tell, getting lost"
+    moc: Đã đăng, Peter duyệt 17/12/2026. Chưa dạy thử
+    moc_en: Published, reviewed by Peter on 17/12/2026. Not yet tried at home
+    dem_tu: 9
+    dem_den: 16
 
 # Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
 khung:
