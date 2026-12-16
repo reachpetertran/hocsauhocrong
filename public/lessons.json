@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 297,
+ "so_bai": 304,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -78,6 +78,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-01/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-01/"
+  },
+  {
+   "id": "tvm/hs-01",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Bảy nguyên tắc quản lý chất lượng, áp dụng ở nhà",
+   "mo_ta": "ISO tóm cách các tổ chức giữ chất lượng thành 7 nguyên tắc. Đây không chỉ là chuyện nhà máy: một gia đình cũng có \"khách hàng\", \"quá trình\" và \"cải tiến\".",
+   "muc_tieu": [
+    "Chọn 1 việc lặp lại trong nhà, áp 3 trong 7 nguyên tắc, và đo 1 con số trước và sau 2 tuần"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-01/"
   },
   {
    "id": "tvm/ks-01",
@@ -260,6 +275,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-02/"
   },
   {
+   "id": "tvm/hs-02",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "An toàn: quản lý rủi ro 4 bước và thứ bậc biện pháp",
+   "mo_ta": "Ở nhiều nước, nơi làm việc phải nhận diện, đánh giá, kiểm soát và rà soát rủi ro. Ý quan trọng nhất: bỏ hẳn mối nguy tốt hơn nhắc người ta cẩn thận.",
+   "muc_tieu": [
+    "Đi một vòng quanh nhà, ghi 3 mối nguy, và với mỗi mối nguy chọn biện pháp ở bậc cao nhất có thể"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-02/"
+  },
+  {
    "id": "tvm/ks-02",
    "khoa": "tvm",
    "cap": 4,
@@ -438,6 +468,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-03/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-03/"
+  },
+  {
+   "id": "tvm/hs-03",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Hiểu biết về bền vững: 12 năng lực châu Âu dạy người dân",
+   "mo_ta": "Bền vững không chỉ là phân loại rác. Khung GreenComp của Ủy ban châu Âu chia thành 4 nhóm, 12 năng lực, trong đó có tư duy hệ thống và tư duy về tương lai.",
+   "muc_tieu": [
+    "Gọi tên 4 nhóm năng lực của GreenComp và vẽ sơ đồ hệ thống cho 1 món đồ dùng hằng ngày (từ đâu đến, đi đâu)"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-03/"
   },
   {
    "id": "tvm/ks-03",
@@ -620,6 +665,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-04/"
   },
   {
+   "id": "tvm/hs-04",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "CBAM và EUDR: quy định châu Âu chạm tới hàng Việt Nam",
+   "mo_ta": "Từ 2026, hàng nhập vào châu Âu phải chứng minh nhiều hơn về khí thải và rừng. Hiểu hai quy định này giúp đọc tin kinh tế và hiểu vì sao doanh nghiệp Việt phải truy xuất nguồn gốc.",
+   "muc_tieu": [
+    "Nói đúng CBAM và EUDR áp dụng cho nhóm hàng nào, từ ngày nào, và yêu cầu chính của mỗi quy định"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-04/"
+  },
+  {
    "id": "tvm/ks-04",
    "khoa": "tvm",
    "cap": 4,
@@ -738,6 +798,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-05/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-05/"
+  },
+  {
+   "id": "tvm/hs-05",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Bảo vệ tài khoản: xác minh hai bước và nhận diện trang giả",
+   "mo_ta": "Mật khẩu có thể lộ. Xác minh hai bước chặn được kẻ gian ngay cả khi họ biết mật khẩu. Thêm 3 dấu hiệu trang giả để tránh bị lừa.",
+   "muc_tieu": [
+    "Bật xác minh hai bước cho tài khoản email chính, và chỉ ra 3 dấu hiệu của 1 trang hoặc tin nhắn giả"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-05/"
   },
   {
    "id": "tvm/ks-05",
@@ -860,6 +935,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-06/"
   },
   {
+   "id": "tvm/hs-06",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Lãi suất thực: tiền tiết kiệm có thật sự lớn lên?",
+   "mo_ta": "Ngân hàng trả 6% nhưng giá cả tăng 2% thì sức mua của bạn chỉ tăng khoảng 4%. Phân biệt lãi danh nghĩa và lãi thực là nền của mọi quyết định tiết kiệm, vay mượn.",
+   "muc_tieu": [
+    "Tính lãi suất thực cho 2 tình huống (tiết kiệm và vay), và giải thích vì sao lãi thực có thể âm"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-06/"
+  },
+  {
    "id": "tvm/ks-06",
    "khoa": "tvm",
    "cap": 4,
@@ -963,6 +1053,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-07/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-07/"
+  },
+  {
+   "id": "tvm/hs-07",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Ép tim ngoài lồng ngực: ba việc khi một người lớn ngừng thở bình thường",
+   "mo_ta": "Khi tim ngừng, người bệnh có thể tử vong trong vài phút. Ba việc người không chuyên làm được: gọi cấp cứu, ép tim đúng nhịp, tiếp tục đến khi có người thay.",
+   "muc_tieu": [
+    "Nói đúng 3 bước, độ sâu và nhịp ép tim cho người lớn, và tập nhịp 100–120 lần/phút trên gối trong 1 phút"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-07/"
   },
   {
    "id": "tvm/ks-07",

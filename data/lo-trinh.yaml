@@ -52,8 +52,8 @@ giai_doan:
     mach: cach-hoc-cach-nghi
     ten: "Cách học, cách nghĩ (4 nhóm + thư viện môn)"
     ten_en: "How to learn, how to think (4 groups + subject library)"
-    bai: "16 bài nền (ch-01 đến ch-16) + thư viện 5 môn: đủ 65 bài đã đăng 16/12/2026, mỗi môn 13 bài: Triết, Tâm lý, Hóa, Lý–Sinh, Thiên văn (tr-, tl-, hh-, ks-, tv-). Từ 17/12/2026 thêm Câu hỏi liên ngành (ln-), mỗi bài nhìn một câu hỏi qua ba môn; Toán học (tt-) và Lịch sử (ls-, Peter duyệt 17/12/2026) cho người lớn"
-    bai_en: "16 core articles (ch-01 to ch-16) + a 5-subject library: all 65 published 16/12/2026, 13 per subject: Philosophy, Psychology, Chemistry, Physics–Biology, Astronomy (tr-, tl-, hh-, ks-, tv-). From 17/12/2026 also Cross-subject questions (ln-), each seen through three subjects; Mathematics (tt-) and History (ls-) for adults"
+    bai: "16 bài nền (ch-01 đến ch-16) + thư viện 5 môn: đủ 65 bài đã đăng 16/12/2026, mỗi môn 13 bài: Triết, Tâm lý, Hóa, Lý–Sinh, Thiên văn (tr-, tl-, hh-, ks-, tv-). Từ 17/12/2026 thêm Câu hỏi liên ngành (ln-), mỗi bài nhìn một câu hỏi qua ba môn; Toán học (tt-) và Lịch sử (ls-, Peter duyệt 17/12/2026) cho người lớn. Từ 17/12/2026 có phần Học sâu (/hoc-sau/): 7 cụm, mỗi cụm 1 bài cổng hs-01 đến hs-07"
+    bai_en: "16 core articles (ch-01 to ch-16) + a 5-subject library: all 65 published 16/12/2026, 13 per subject: Philosophy, Psychology, Chemistry, Physics–Biology, Astronomy (tr-, tl-, hh-, ks-, tv-). From 17/12/2026 also Cross-subject questions (ln-), each seen through three subjects; Mathematics (tt-) and History (ls-) for adults. From 17/12/2026 a Deep dives section (/en/deep-dives/): 7 clusters, one gateway article each, hs-01 to hs-07"
     moc: Đã đăng 16/12/2026. Chưa thử áp dụng
     moc_en: Published 16/12/2026. Not yet field-tested
   - so: 7

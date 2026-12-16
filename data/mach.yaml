@@ -595,3 +595,61 @@ mon_nguoi_lon:
       - [ls-05, "Góc nhìn lịch sử: đừng xét người xưa bằng hiểu biết hôm nay", "Với 1 quyết định của người xưa, liệt kê 3 điều họ biết và 2 điều họ chưa thể biết, rồi viết lại nhận xét không dùng hiểu biết hôm nay", "Historical perspectives: don't judge the past by today's knowledge", "For 1 past decision, list 3 things people knew and 2 they could not know, then rewrite your judgement without today's knowledge"]
       - [ls-06, "Sử gia cũng tranh luận: chữ viết ra đời để làm gì?", "Tóm tắt 2 giả thuyết về nguồn gốc chữ viết, mỗi giả thuyết 1 câu, và nêu loại bằng chứng có thể giúp phân định", "Historians disagree too: why was writing invented?", "Summarise 2 hypotheses on the origin of writing in 1 sentence each, and name a kind of evidence that could help decide"]
       - [ls-07, "Mạng lưới trao đổi: Con đường tơ lụa không phải một con đường", "Kể 3 loại thứ đi qua mạng lưới tơ lụa (hàng hóa, kỹ thuật, ý tưởng) và tìm 1 ví dụ tương tự trong đời sống hôm nay", "Exchange networks: the Silk Roads were not one road", "Name 3 kinds of things that moved along the Silk Roads (goods, technology, ideas) and find 1 similar example today"]
+
+hoc_sau:  # Học sâu (17/12/2026, Peter duyệt thứ tự 17/12): mỗi cụm 1 bài cổng hs-NN, trang /hoc-sau/<slug>/
+  - slug: chat-luong
+    slug_en: quality
+    ten: "Chất lượng và hệ thống"
+    ten_en: "Quality and systems"
+    y: "Cách các tổ chức giữ kết quả tốt lặp lại được: nguyên tắc, quá trình, cải tiến."
+    y_en: "How organisations make good results repeatable: principles, processes, improvement."
+    bai:
+      - [hs-01, "Bảy nguyên tắc quản lý chất lượng, áp dụng ở nhà", "Chọn 1 việc lặp lại trong nhà, áp 3 trong 7 nguyên tắc, và đo 1 con số trước và sau 2 tuần", "Seven quality management principles, used at home", "Pick 1 recurring household task, apply 3 of the 7 principles, and measure 1 number before and after 2 weeks"]
+  - slug: an-toan
+    slug_en: safety
+    ten: "An toàn"
+    ten_en: "Safety"
+    y: "Nhận diện mối nguy, đánh giá và kiểm soát rủi ro ở nhà và nơi làm việc."
+    y_en: "Identifying hazards and assessing and controlling risks at home and at work."
+    bai:
+      - [hs-02, "An toàn: quản lý rủi ro 4 bước và thứ bậc biện pháp", "Đi một vòng quanh nhà, ghi 3 mối nguy, và với mỗi mối nguy chọn biện pháp ở bậc cao nhất có thể", "Safety: 4-step risk management and the hierarchy of controls", "Walk round your home, list 3 hazards, and choose the highest-level control possible for each"]
+  - slug: ben-vung
+    slug_en: sustainability
+    ten: "Hiểu biết về bền vững"
+    ten_en: "Sustainability literacy"
+    y: "Bền vững như một năng lực: tư duy hệ thống, công bằng, tương lai, hành động."
+    y_en: "Sustainability as a competence: systems thinking, fairness, futures, action."
+    bai:
+      - [hs-03, "Hiểu biết về bền vững: 12 năng lực châu Âu dạy người dân", "Gọi tên 4 nhóm năng lực của GreenComp và vẽ sơ đồ hệ thống cho 1 món đồ dùng hằng ngày (từ đâu đến, đi đâu)", "Sustainability literacy: the 12 competences Europe sets out", "Name GreenComp's 4 areas and draw a system map for 1 everyday item (where it comes from, where it goes)"]
+  - slug: ben-vung-viet-nam
+    slug_en: sustainability-vietnam
+    ten: "Bền vững chạm tới Việt Nam"
+    ten_en: "Sustainability reaching Vietnam"
+    y: "Quy định quốc tế về khí thải và rừng ảnh hưởng tới hàng hóa Việt Nam."
+    y_en: "International rules on emissions and forests that affect Vietnamese goods."
+    bai:
+      - [hs-04, "CBAM và EUDR: quy định châu Âu chạm tới hàng Việt Nam", "Nói đúng CBAM và EUDR áp dụng cho nhóm hàng nào, từ ngày nào, và yêu cầu chính của mỗi quy định", "CBAM and EUDR: EU rules that reach Vietnamese goods", "State which goods CBAM and EUDR cover, from when, and the main requirement of each"]
+  - slug: nang-luc-so
+    slug_en: digital
+    ten: "Năng lực số"
+    ten_en: "Digital skills"
+    y: "Bảo vệ tài khoản, nhận diện lừa đảo, quyền với dữ liệu, dùng công cụ số có kiểm chứng."
+    y_en: "Protecting accounts, spotting scams, data rights, checking what digital tools tell you."
+    bai:
+      - [hs-05, "Bảo vệ tài khoản: xác minh hai bước và nhận diện trang giả", "Bật xác minh hai bước cho tài khoản email chính, và chỉ ra 3 dấu hiệu của 1 trang hoặc tin nhắn giả", "Protecting accounts: two-step verification and spotting fake sites", "Turn on two-step verification for your main email, and point out 3 signs of a fake site or message"]
+  - slug: tai-chinh
+    slug_en: personal-finance
+    ten: "Tài chính cá nhân"
+    ten_en: "Personal finance"
+    y: "Lãi suất, lạm phát, lãi kép, phí và rủi ro, ở mức người dân cần biết."
+    y_en: "Interest, inflation, compounding, fees and risk, at the level every citizen needs."
+    bai:
+      - [hs-06, "Lãi suất thực: tiền tiết kiệm có thật sự lớn lên?", "Tính lãi suất thực cho 2 tình huống (tiết kiệm và vay), và giải thích vì sao lãi thực có thể âm", "Real interest rates: is your saving really growing?", "Work out the real interest rate for 2 cases (saving and borrowing), and explain how it can be negative"]
+  - slug: so-cuu
+    slug_en: first-aid
+    ten: "Sơ cứu"
+    ten_en: "First aid"
+    y: "Việc người không chuyên làm được khi có người gặp nạn, trong lúc chờ cấp cứu."
+    y_en: "What non-specialists can do in an emergency while waiting for an ambulance."
+    bai:
+      - [hs-07, "Ép tim ngoài lồng ngực: ba việc khi một người lớn ngừng thở bình thường", "Nói đúng 3 bước, độ sâu và nhịp ép tim cho người lớn, và tập nhịp 100–120 lần/phút trên gối trong 1 phút", "Chest compressions: three things to do when an adult stops breathing normally", "State the 3 steps, depth and rate for adult compressions, and practise 100–120 per minute on a cushion for 1 minute"]

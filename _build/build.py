@@ -33,7 +33,7 @@ NHAN = {'Đã xác nhận': 'xac-nhan', 'Verified': 'xac-nhan', 'Suy luận': 's
 TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', 'hoi-nguon'),
            ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan'), ('ch-', 'cach-hoc-cach-nghi'),
            ('tr-', 'cach-hoc-cach-nghi'), ('tl-', 'cach-hoc-cach-nghi'), ('hh-', 'cach-hoc-cach-nghi'), ('ks-', 'cach-hoc-cach-nghi'), ('tv-', 'cach-hoc-cach-nghi'),
-           ('ln-', 'cach-hoc-cach-nghi'), ('tt-', 'cach-hoc-cach-nghi'), ('ls-', 'cach-hoc-cach-nghi')]
+           ('ln-', 'cach-hoc-cach-nghi'), ('tt-', 'cach-hoc-cach-nghi'), ('ls-', 'cach-hoc-cach-nghi'), ('hs-', 'cach-hoc-cach-nghi')]
 CHCN = 'cach-hoc-cach-nghi'  # phần "Cách học, cách nghĩ" cho người lớn: bài ch-NN, URL /cach-hoc-cach-nghi/<id>/ và /en/how-to-learn/<id>/
 
 # Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
@@ -41,7 +41,7 @@ P = {'home': ('/', '/en/'), 'hcc': ('/hoc-cung-con/', '/en/learn-with-your-child
      'chcn': ('/cach-hoc-cach-nghi/', '/en/how-to-learn/'), 'gt': ('/gioi-thieu/', '/en/about/'),
      'ngp': ('/nguon-va-giay-phep/', '/en/sources-and-license/'), 'rt': ('/rieng-tu/', '/en/privacy/'),
      'lt': ('/lo-trinh/', '/en/roadmap/'), 'mon': ('/cac-mon/', '/en/subjects/'),
-     'nl': ('/nguoi-lon/', '/en/adults/'), 'tk': ('/tim-kiem/', '/en/search/')}
+     'nl': ('/nguoi-lon/', '/en/adults/'), 'tk': ('/tim-kiem/', '/en/search/'), 'hs': ('/hoc-sau/', '/en/deep-dives/')}
 # Trang "theo lớp": bậc -> (đường dẫn Việt, Anh, tên Việt, tên Anh)
 THEO_LOP = {'b': ('/theo-lop/lop-1-3/', '/en/by-grade/grades-1-3/', 'Lớp 1–3 (bậc B, 6–8 tuổi)', 'Grades 1–3 (level B, ages 6–8)'),
             'c': ('/theo-lop/lop-4-5/', '/en/by-grade/grades-4-5/', 'Lớp 4–5 (bậc C, 9–11 tuổi)', 'Grades 4–5 (level C, ages 9–11)'),
@@ -340,6 +340,9 @@ def build(out, preview):
     for n, (sv, se) in zip(mon, SLUG_MON):
         n['duong_dan'] = (P['mon'][0] + sv + '/', P['mon'][1] + se + '/')
         MON_NAV.append((n['duong_dan'][0], n['duong_dan'][1], n['ten'], n['ten_en']))
+    hs = data.get('hoc_sau', [])  # Học sâu: các cụm kiến thức nền (bài hs-NN), trang /hoc-sau/<cụm>/
+    for n in hs:
+        n['duong_dan'] = (P['hs'][0] + n['slug'] + '/', P['hs'][1] + n['slug_en'] + '/')
     NHANH.clear()
     NHANH['hcc'] = [(P['hcc'][0], P['hcc'][1], 'Tất cả 5 mạch', 'All 5 strands', 0)] + \
         [(murl(mc, False), murl(mc, True), mc['ten'], mc['ten_en'], 0) for mc in mach] + \
@@ -350,6 +353,9 @@ def build(out, preview):
                    ('', '', 'Thư viện môn', 'Subject library', 'nhan'),
                    (P['mon'][0], P['mon'][1], 'Tất cả các môn', 'All subjects', 1)] + \
         [(a, b_, c, d, 1) for a, b_, c, d in MON_NAV]
+    if hs:
+        NHANH['nl'] += [('', '', 'Học sâu', 'Deep dives', 'nhan'), (P['hs'][0], P['hs'][1], 'Tất cả các cụm', 'All clusters', 1)] + \
+            [(n['duong_dan'][0], n['duong_dan'][1], n['ten'], n['ten_en'], 1) for n in hs]
     slug_en = {m['slug']: m['slug_en'] for m in mach}
     slug_en[CHCN] = 'how-to-learn'
     ds = doc_bai(slug_en)
@@ -375,7 +381,8 @@ def build(out, preview):
     theo_id = {(b.lang, b.id): b for b in dang}
     # Thứ tự bài trong từng mạch / nhóm / môn, dùng cho "Bài trước · Bài sau"
     chuoi = [[x[0] for c in mc.get('cap', []) for x in c['bai']] for mc in mach] + \
-        [[x[0] for x in n.get('bai', [])] for n in nhom] + [[x[0] for x in n.get('bai', [])] for n in mon]
+        [[x[0] for x in n.get('bai', [])] for n in nhom] + [[x[0] for x in n.get('bai', [])] for n in mon] + \
+        [[x[0] for x in n.get('bai', [])] for n in hs]
     vi_tri = {ma: ch for ch in chuoi for ma in ch}
 
     def lien_ket_cuoi(b, en):
@@ -435,6 +442,10 @@ def build(out, preview):
                       f'<ul>{muc_tieu}</ul></div>' if muc_tieu else ''))
             body = f'<article class="lesson"><h1>{e(b.title)}</h1>{dau}{md_html(b.md)}</article>'
         mon_cua_bai = next((n for n in mon if any(x[0] == b.id for x in n.get('bai', []))), None)
+        cum_cua_bai = next((n for n in hs if any(x[0] == b.id for x in n.get('bai', []))), None)
+        if cum_cua_bai:
+            body = (f'<p class="small no-print"><a href="{P["hs"][en]}">{"Deep dives" if en else "Học sâu"}</a> › '
+                    f'<a href="{cum_cua_bai["duong_dan"][en]}">{e(cum_cua_bai["ten_en" if en else "ten"])}</a></p>' + body)
         if mon_cua_bai:  # đường dẫn ngược: Các môn › Tên môn (ẩn khi in)
             body = (f'<p class="small no-print"><a href="{P["mon"][en]}">{"Subject library" if en else "Thư viện môn"}</a> › '
                     f'<a href="{mon_cua_bai["duong_dan"][en]}">{e(mon_cua_bai["ten_en" if en else "ten"])}</a></p>' + body)
@@ -711,6 +722,44 @@ def build(out, preview):
             hai(tuple(n['duong_dan']), (n['ten'], n['ten_en']), (n['y'], n['y_en']),
                 (trang_mot_mon(n, False), trang_mot_mon(n, True)))
 
+    # Học sâu: trang tổng + mỗi cụm một trang
+    def trang_hs_tong(en):
+        def k(a, b_):
+            return b_ if en else a
+        s = (f'<h1>{k("Học sâu", "Deep dives")}</h1><p class="lead">'
+             + k('Kiến thức nền mà nhiều nước phát triển coi là hiểu biết của người dân: chất lượng, an toàn, bền vững, năng lực số, '
+                 'tài chính cá nhân, sơ cứu. Viết ở mức người dân cần biết, không phải tài liệu nghề. Mỗi cụm mở bằng một bài cổng.',
+                 'Foundations many developed countries treat as everyday literacy: quality, safety, sustainability, digital skills, '
+                 'personal finance, first aid. Written for citizens, not as professional training. Each cluster opens with a gateway article.')
+             + '</p><ul class="ds-mon">')
+        for n in hs:
+            s += (f'<li><a href="{n["duong_dan"][en]}"><strong>{e(n["ten_en" if en else "ten"])}</strong></a>'
+                  f'<span class="small muted"> · {dem_mon(n, en)}/{len(n["bai"])} {k("bài đã đăng", "published")}</span>'
+                  f'<br><span class="small">{e(n["y_en" if en else "y"])}</span></li>')
+        s += '</ul><p class="small muted">' + k('Phần nghề chuyên sâu (đánh giá, chứng nhận) không viết ở đây.',
+                                                'Professional detail (audits, certification) is not covered here.') + '</p>'
+        return s
+
+    def trang_mot_cum(n, en):
+        def k(a, b_):
+            return b_ if en else a
+        return (f'<p class="small"><a href="{P["hs"][en]}">{k("Học sâu", "Deep dives")}</a> ›</p>'
+                f'<h1>{e(n["ten_en" if en else "ten"])}</h1><p class="lead">{e(n["y_en" if en else "y"])}</p>'
+                f'<p class="small muted">{dem_mon(n, en)}/{len(n["bai"])} '
+                + k('bài đã đăng. Bài đầu là bài cổng; tên chưa có link là bài dự kiến.',
+                    'articles published. The first is the gateway article; titles without a link are planned.')
+                + '</p>' + ds_nhom(n, en))
+
+    if hs:
+        hai('hs', ('Học sâu', 'Deep dives'),
+            ('Kiến thức nền cho người lớn: chất lượng, an toàn, bền vững, năng lực số, tài chính cá nhân, sơ cứu.',
+             'Foundations for adults: quality, safety, sustainability, digital skills, personal finance, first aid.'),
+            (trang_hs_tong(False), trang_hs_tong(True)))
+        for n in hs:
+            hai(tuple(n['duong_dan']), (n['ten'], n['ten_en']), (n['y'], n['y_en']),
+                (trang_mot_cum(n, False), trang_mot_cum(n, True)))
+    so_hs = sum(dem_mon(n, False) for n in hs)
+
     # ---- Người lớn tự học (trang tổng), Theo lớp, Tìm bài ----
     so_mon = sum(1 for b in dang if b.lang == 'vi' and b.dang and any(b.id in vi_tri and b.id in [x[0] for x in n.get('bai', [])] for n in mon))
 
@@ -730,10 +779,10 @@ def build(out, preview):
                   'one A4 page, with sources and confidence labels.') + '</p><div class="mach">')
         for u, t, d in the:
             s_ += f'<a class="card" href="{u}"><h3>{t}</h3><p class="small">{d}</p></a>'
-        s_ += ('<div class="card"><h3>' + k('Học sâu', 'Deep dives') + '</h3><p class="small">'
-               + k('Kiến thức nền của thế giới hiện đại: chất lượng, an toàn, bền vững, năng lực số, tài chính cá nhân, sơ cứu.',
-                   'Foundations of the modern world: quality, safety, sustainability, digital skills, personal finance, first aid.')
-               + '</p><span class="tag soon">' + k('Đang soạn', 'In preparation') + '</span></div></div>')
+        s_ += (f'<a class="card" href="{P["hs"][en]}"><h3>' + k('Học sâu', 'Deep dives') + '</h3><p class="small">'
+               + k(f'{so_hs} bài: kiến thức nền của thế giới hiện đại: chất lượng, an toàn, bền vững, năng lực số, tài chính cá nhân, sơ cứu.',
+                   f'{so_hs} articles: foundations of the modern world: quality, safety, sustainability, digital skills, personal finance, first aid.')
+               + '</p></a></div>')
         return s_
     hai('nl', ('Người lớn tự học', 'For adults'),
         ('Cách học, cách nghĩ và thư viện môn cho người lớn. Miễn phí.', 'Ways of learning and a subject library for adults. Free.'),
@@ -747,7 +796,7 @@ def build(out, preview):
     for n in nhom:
         for x in n.get('bai', []):
             ten_nhom[x[0]] = ('Cách học, cách nghĩ', 'How to learn')
-    for n in mon:
+    for n in mon + hs:
         for x in n.get('bai', []):
             ten_nhom[x[0]] = (n['ten'], n['ten_en'])
 
