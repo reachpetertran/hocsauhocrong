@@ -661,9 +661,9 @@ def build(out, preview):
               + '</details>')
         s += (f'<h2 class="lt-mach"><span class="so">9–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
               + k('<li>Khoa học bậc D–E: đủ 24 bài (kh-13 đến kh-36) đã đăng, ghi ở mục 3, chưa dạy thử.</li>'
-                  '<li>Lịch sử bậc D–E: đã có danh sách 20 bài, ghi ở mục 4. Chưa viết.</li>',
+                  '<li>Lịch sử bậc D–E: đã đăng 20 bài (su-11 đến su-30), ghi ở mục 4. Chưa dạy thử.</li>',
                   '<li>Science levels D–E: all 24 lessons (kh-13 to kh-36) are published, listed in section 3, not yet tried at home.</li>'
-                  '<li>History levels D–E: the 20-lesson list is in section 4. Not yet written.</li>') + '</ul>')
+                  '<li>History levels D–E: 20 lessons published (su-11 to su-30), see section 4. Not yet tried at home.</li>') + '</ul>')
         s += ('<p class="small muted">' + k('Cập nhật: 16/12/2026. Nguồn: báo cáo nghiên cứu và khung nội dung của dự án.',
                                             'Updated: 16 December 2026. Based on the project\'s research report and '
                                             'content framework.') + '</p>')

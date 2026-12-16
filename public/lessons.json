@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 153,
+ "so_bai": 173,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -815,6 +815,81 @@
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-01/"
   },
   {
+   "id": "su-d/su-11",
+   "khoa": "su-d",
+   "cap": 1,
+   "tieu_de": "Chuyện đã xảy ra và chuyện được kể lại khác nhau thế nào?",
+   "mo_ta": "Viết ba bản kể về cùng một bữa cơm trong nhà, rồi tìm chỗ mỗi người kể đã chọn thêm, bỏ hay nhấn.",
+   "muc_tieu": [
+    "Với 1 sự kiện trong nhà, viết 3 bản kể và chỉ ra 2 chỗ khác do người kể chọn (thêm, bỏ, nhấn), nói lý do có thể"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-11/"
+  },
+  {
+   "id": "su-d/su-15",
+   "khoa": "su-d",
+   "cap": 2,
+   "tieu_de": "Ai viết, viết cho ai, để làm gì?",
+   "mo_ta": "Đọc ba tờ giấy trong nhà như nhà sử học: ai làm ra, khi nào, cho ai đọc, để làm gì, và mục đích làm nguồn nghiêng ra sao.",
+   "muc_tieu": [
+    "Điền đủ 4 ô ai làm ra, khi nào, cho ai, để làm gì cho 3 nguồn, và chỉ ra 1 chỗ mục đích làm nguồn chỉ nói một phía"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-15/"
+  },
+  {
+   "id": "su-d/su-19",
+   "khoa": "su-d",
+   "cap": 3,
+   "tieu_de": "Hai nguồn kể khác nhau, tin bên nào?",
+   "mo_ta": "So hai lời kể giả định về một xưởng dệt thời cách mạng công nghiệp: một của chủ xưởng, một của công nhân. Tìm nguồn thứ ba để kiểm.",
+   "muc_tieu": [
+    "Viết 3 câu so sánh hai nguồn, mỗi câu dẫn 1 chi tiết, nêu mục đích của mỗi người viết và 1 nguồn thứ ba để kiểm"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-19/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-19/"
+  },
+  {
+   "id": "su-e/su-23",
+   "khoa": "su-e",
+   "cap": 1,
+   "tieu_de": "Ai xây kim tự tháp: sử cũ kể khác khảo cổ thế nào?",
+   "mo_ta": "So lời kể của Herodotus với những gì khảo cổ học tìm thấy ở Giza, để thấy lịch sử được viết lại khi có bằng chứng mới.",
+   "muc_tieu": [
+    "Nêu 2 nguồn về người xây kim tự tháp, mỗi nguồn 1 điểm mạnh, 1 điểm yếu và 1 lý do vì sao nguồn kể như vậy; viết 1 kết luận tạm có mức chắc chắn"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-23/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-23/"
+  },
+  {
+   "id": "su-e/su-27",
+   "khoa": "su-e",
+   "cap": 2,
+   "tieu_de": "Cùng một cuộc cải cách, sao có hai cách đánh giá?",
+   "mo_ta": "Đọc hai đoạn đánh giá giả định về cải cách Minh Trị ở Nhật Bản, tách bằng chứng khỏi nhận định, và thấy tiêu chí đánh giá làm kết luận khác nhau.",
+   "muc_tieu": [
+    "Tóm tắt 2 cách đánh giá cải cách Minh Trị, chỉ ra mỗi bên dựa vào bằng chứng nào và theo tiêu chí nào, rồi viết 3 câu đánh giá có nêu tiêu chí"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-27/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-27/"
+  },
+  {
    "id": "su-c/su-02",
    "khoa": "su-c",
    "cap": 1,
@@ -828,6 +903,81 @@
    "url": "https://hocsauhocrong.com/hoi-nguon/su-02/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-02/"
+  },
+  {
+   "id": "su-d/su-12",
+   "khoa": "su-d",
+   "cap": 1,
+   "tieu_de": "Tư liệu gốc hay tư liệu kể lại?",
+   "mo_ta": "Phân loại 8 thẻ tư liệu thành tư liệu gốc và tư liệu kể lại, theo đúng cách gọi của sách Lịch sử lớp 6.",
+   "muc_tieu": [
+    "Phân loại đúng ít nhất 7/8 thẻ tư liệu thành tư liệu gốc hoặc tư liệu kể lại, mỗi thẻ nói 1 lý do; gọi đúng loại hiện vật, chữ viết, truyền miệng"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-12/"
+  },
+  {
+   "id": "su-d/su-16",
+   "khoa": "su-d",
+   "cap": 2,
+   "tieu_de": "Một tấm bia kể gì, không kể gì?",
+   "mo_ta": "Đọc một tấm bia giả định về việc làng làm cầu: bia nói gì, ai được khắc tên, và ai không có mặt trên bia.",
+   "muc_tieu": [
+    "Liệt kê 3 điều tấm bia nói và 2 điều bia không nói, và đoán vì sao người dựng bia chọn khắc như vậy"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-16/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-16/"
+  },
+  {
+   "id": "su-d/su-20",
+   "khoa": "su-d",
+   "cap": 3,
+   "tieu_de": "Phát minh nào đổi đời sống nhà mình?",
+   "mo_ta": "Làm dòng thời gian 6 đồ dùng qua 3 thế hệ trong nhà, mỗi mốc có nguồn, và nói đồ nào đổi đời sống nhiều nhất.",
+   "muc_tieu": [
+    "Làm dòng thời gian 6 đồ dùng qua 3 thế hệ, mỗi mốc ghi nguồn và mức chắc chắn, chọn 1 đồ đổi đời sống nhiều nhất và nêu 2 lý do"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-20/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-20/"
+  },
+  {
+   "id": "su-e/su-24",
+   "khoa": "su-e",
+   "cap": 1,
+   "tieu_de": "Người kể có thật sự ở đó không?",
+   "mo_ta": "Dùng 4 tiêu chí để chấm độ tin cậy của du kí Marco Polo, một nguồn mà các nhà nghiên cứu đã tranh luận hàng trăm năm.",
+   "muc_tieu": [
+    "Dùng 4 tiêu chí (ai và khi nào ghi lại, có mặt không, mục đích, đối chiếu) để chấm 1 nguồn du kí, mỗi tiêu chí 1 bằng chứng, và nêu lập luận của cả hai phía"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-24/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-24/"
+  },
+  {
+   "id": "su-e/su-28",
+   "khoa": "su-e",
+   "cap": 2,
+   "tieu_de": "Tên đường, tượng đài, ngày kỷ niệm kể gì?",
+   "mo_ta": "Tìm hiểu một tên đường gần nhà như một nguồn: đặt năm nào, ai quyết định, nguồn nào ghi lại. Chỉ tìm dữ kiện, không đánh giá.",
+   "muc_tieu": [
+    "Với 1 tên đường gần nhà, tìm năm đặt tên, nơi quyết định và nguồn chính thức ghi lại, ghi mức chắc chắn, không đánh giá nhân vật hay sự kiện"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-28/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-28/"
   },
   {
    "id": "su-c/su-03",
@@ -845,6 +995,81 @@
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-03/"
   },
   {
+   "id": "su-d/su-13",
+   "khoa": "su-d",
+   "cap": 1,
+   "tieu_de": "Trước Công nguyên đếm năm thế nào?",
+   "mo_ta": "Làm dây thời gian trên sàn nhà để đếm năm trước và sau Công nguyên, đổi năm ra thế kỉ.",
+   "muc_tieu": [
+    "Đổi đúng 5 năm ra thế kỉ (có ít nhất 1 năm TCN) và tính đúng khoảng cách giữa 2 năm khi có 1 năm TCN, giải thích bằng dây thời gian"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-13/"
+  },
+  {
+   "id": "su-d/su-17",
+   "khoa": "su-d",
+   "cap": 2,
+   "tieu_de": "Bản đồ cũ cho biết người vẽ biết gì?",
+   "mo_ta": "So bản đồ thế giới năm 1507 với quả địa cầu hôm nay, tìm chỗ khác và giải thích bằng hiểu biết của người thời đó.",
+   "muc_tieu": [
+    "Chỉ ra 3 chỗ bản đồ thế giới năm 1507 khác bản đồ nay và giải thích mỗi chỗ bằng hiểu biết của người châu Âu thời đó"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-17/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-17/"
+  },
+  {
+   "id": "su-d/su-21",
+   "khoa": "su-d",
+   "cap": 3,
+   "tieu_de": "Con số trong sử: ai đếm, đếm thế nào?",
+   "mo_ta": "Đọc một bảng số liệu giả định về sĩ số một trường qua các năm: ai đếm, đếm lúc nào, đếm cái gì, và bảng không cho biết điều gì.",
+   "muc_tieu": [
+    "Với 1 bảng số liệu, nêu nguồn, thời điểm đếm, cách đếm và 1 điều bảng không cho biết; tìm 1 chỗ hai cách đếm cho số khác nhau"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-21/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-21/"
+  },
+  {
+   "id": "su-e/su-25",
+   "khoa": "su-e",
+   "cap": 1,
+   "tieu_de": "Vì sao người xưa khắc luật lên đá?",
+   "mo_ta": "Đọc vài điều trong Bộ luật Hammurabi (Lưỡng Hà, khoảng 1750 TCN): ai cho khắc, khắc cho ai, để làm gì, và văn bản cho biết gì về xã hội lúc đó.",
+   "muc_tieu": [
+    "Trả lời ai, cho ai, để làm gì về Bộ luật Hammurabi bằng dẫn chứng trong văn bản, và nêu 1 điều văn bản cho biết về xã hội đó"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-25/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-25/"
+  },
+  {
+   "id": "su-e/su-29",
+   "khoa": "su-e",
+   "cap": 2,
+   "tieu_de": "Phỏng vấn lịch sử truyền miệng cho đúng cách",
+   "mo_ta": "Chuẩn bị và làm một buổi phỏng vấn ngắn với người lớn trong nhà về nghề, nhà, trường, món ăn: xin đồng ý, hỏi câu mở, ghi lại, chép lại, đối chiếu.",
+   "muc_tieu": [
+    "Làm 1 buổi phỏng vấn có xin đồng ý, dùng ít nhất 5 câu hỏi mở, chép lại nguyên văn 1 đoạn, và đối chiếu 1 chi tiết với nguồn khác"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-29/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-29/"
+  },
+  {
    "id": "su-c/su-04",
    "khoa": "su-c",
    "cap": 1,
@@ -858,6 +1083,81 @@
    "url": "https://hocsauhocrong.com/hoi-nguon/su-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-04/"
+  },
+  {
+   "id": "su-d/su-14",
+   "khoa": "su-d",
+   "cap": 1,
+   "tieu_de": "Nhà khảo cổ biết gì từ đồ người ta bỏ đi?",
+   "mo_ta": "Đóng vai nhà khảo cổ với một túi đồ bỏ đi đã rửa sạch: suy ra cuộc sống của một gia đình, và nghĩ xem điều gì đồ vật không kể.",
+   "muc_tieu": [
+    "Từ 10 món đồ bỏ đi đã rửa sạch, suy ra 3 điều về một gia đình, mỗi điều có \"vì thấy…\", và nêu 2 điều đồ vật không cho biết"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-14/"
+  },
+  {
+   "id": "su-d/su-18",
+   "khoa": "su-d",
+   "cap": 2,
+   "tieu_de": "Khu phố nhà mình đổi thế nào?",
+   "mo_ta": "Lập bảng xưa và nay của khu phố từ lời kể, ảnh cũ và quan sát, mỗi dòng ghi rõ nguồn.",
+   "muc_tieu": [
+    "Lập bảng xưa và nay 5 dòng về khu phố, mỗi dòng ghi nguồn, và đánh dấu dòng nào có 2 nguồn cùng nói"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-18/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-18/"
+  },
+  {
+   "id": "su-d/su-22",
+   "khoa": "su-d",
+   "cap": 3,
+   "tieu_de": "Viết một đoạn sử có chú thích nguồn",
+   "mo_ta": "Viết đoạn 150 chữ về khu phố hoặc đồ dùng trong nhà, có ít nhất 3 chú thích nguồn và một câu về điều còn chưa biết.",
+   "muc_tieu": [
+    "Viết đoạn khoảng 150 chữ, có ít nhất 3 chú thích nguồn đúng cách, dùng đúng các từ chắc, có lẽ, chưa biết, và có 1 câu \"còn chưa biết…\""
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-22/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-22/"
+  },
+  {
+   "id": "su-e/su-26",
+   "khoa": "su-e",
+   "cap": 1,
+   "tieu_de": "Ảnh này có thật, chú thích có đúng?",
+   "mo_ta": "Kiểm 3 ảnh trên mạng bằng tìm ảnh ngược và đọc ngang (mở tab mới để tra người đăng), ghi kết luận có mức chắc chắn.",
+   "muc_tieu": [
+    "Kiểm 3 ảnh trên mạng bằng tìm ảnh ngược và đọc ngang, ghi ảnh xuất hiện sớm nhất ở đâu, khi nào, và kết luận bằng 1 trong 3 câu: đúng, sai chú thích, chưa đủ bằng chứng"
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-26/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-26/"
+  },
+  {
+   "id": "su-e/su-30",
+   "khoa": "su-e",
+   "cap": 2,
+   "tieu_de": "Dự án: viết lịch sử một nơi chốn",
+   "mo_ta": "Lên kế hoạch và viết bài 600–800 chữ về lịch sử một cái chợ, ngôi trường hay con phố, dùng ít nhất 3 loại nguồn và có mục \"còn chưa biết\".",
+   "muc_tieu": [
+    "Viết bài 600–800 chữ về một nơi chốn đời thường, dùng ít nhất 3 loại nguồn (hiện vật hoặc ảnh, chữ viết, truyền miệng), có chú thích và mục \"còn chưa biết\""
+   ],
+   "tuoi": "16-18",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-30/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-30/"
   },
   {
    "id": "su-c/su-05",
