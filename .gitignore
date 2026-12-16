@@ -1,0 +1,5 @@
+# Nháp nhạy cảm (Lịch sử, Công dân, P4C chủ đề nhạy cảm): KHÔNG đưa lên repo công khai
+content/nhap/
+_preview/
+__pycache__/
+.DS_Store

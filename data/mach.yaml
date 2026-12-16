@@ -1,0 +1,114 @@
+# Các mạch của phần "Học cùng con". Nguồn: file 03-khung-noi-dung (16/12/2026), khung đang chờ Peter duyệt.
+# Danh sách bài là DỰ KIẾN. Bài chỉ có link khi đã có file content/bai/<ma>.md với trang_thai: da_dang.
+# nhay_cam: true  -> trang mạch KHÔNG liệt kê tên bài dự kiến; bài chỉ đăng sau khi Peter duyệt từng bài.
+
+mach:
+  - slug: toan
+    lop: m-toan
+    ten: Toán
+    bac: "B (6–8 tuổi, lớp 1–3)"
+    mo_ta: Đo, nhóm bằng nhau, phần bằng nhau. Đồ thật trước, vẽ sau, rồi mới viết số.
+    gioi_thieu: >-
+      Mười hai bài chia ba cấp. Mỗi bài bắt đầu bằng một câu hỏi về đồ vật trong nhà.
+      Con đoán trước, làm bằng tay, rồi nói lý do. Bài bổ trợ, không dạy lại bài trên lớp,
+      không giải bài tập trong sách giáo khoa.
+    cap:
+      - ten: "Cấp 1 · Đo và ước lượng"
+        bai:
+          - {ma: toan-01, ten: "Cái bàn dài bao nhiêu gang tay?", lam: "Đo 3 vật, nói vì sao số của mẹ và con khác nhau"}
+          - {ma: toan-02, ten: "Vì sao người ta cần cái thước?", lam: "Đo bằng cm, lệch dưới 1 cm ở 4/5 vật"}
+          - {ma: toan-03, ten: "1 lít to cỡ nào?", lam: "Đoán trước, đong sau, lệch không quá 1 cốc"}
+          - {ma: toan-04, ten: "Nặng hơn hay nhẹ hơn 1 kg?", lam: "Đoán rồi cân, xếp đúng 5 vật"}
+      - ten: "Cấp 2 · Nhóm bằng nhau"
+        bai:
+          - {ma: toan-05, ten: "Đếm khay kẹo thế nào cho nhanh?", lam: "Xếp hàng và cột, viết phép nhân"}
+          - {ma: toan-06, ten: "Chia đều 12 cái bánh cho 3 người?", lam: "Chia đều, viết phép chia, đúng 4/5 lần"}
+          - {ma: toan-07, ten: "Chợ nhà mình: nhiều hơn bao nhiêu?", lam: "Giải bài so sánh 2 bước từ bảng"}
+      - ten: "Cấp 3 · Phần bằng nhau"
+        bai:
+          - {ma: toan-08, ten: "Thế nào là \"một nửa\" thật?", lam: "Nói được: hai phần không bằng nhau thì không phải 1/2"}
+          - {ma: toan-09, ten: "Gấp giấy thành 4 phần bằng nhau có mấy cách?", lam: "Làm 2 cách, gọi tên 1/4"}
+          - {ma: toan-10, ten: "1/2 nằm ở đâu từ cửa đến bàn?", lam: "Đánh dấu 1/2, 1/4, 3/4 trên dây"}
+          - {ma: toan-11, ten: "1/3 hay 1/4 của cùng một cái bánh lớn hơn?", lam: "Giải thích bằng hình"}
+          - {ma: toan-12, ten: "15 phút là mấy phần của 1 giờ?", lam: "Nối 15, 30, 45 phút với 1/4, 1/2, 3/4"}
+
+  - slug: khoa-hoc
+    lop: m-kh
+    ten: Khoa học
+    bac: "C (9–11 tuổi, lớp 4–5)"
+    mo_ta: Đoán, thử, ghi lại, tự sửa điều mình đoán sai. Thí nghiệm an toàn tại nhà.
+    gioi_thieu: >-
+      Mười hai bài về chất, lực, điện, cơ thể và sự sống. Mỗi bài chỉ đổi một yếu tố,
+      có bảng ghi kết quả và mục An toàn. Không điện lưới, pin lithium, nước sôi, lửa
+      hay hoá chất tẩy rửa.
+    cap:
+      - ten: "Chất và lực"
+        bai:
+          - {ma: kh-01, ten: "Đường biến đi đâu khi hoà vào nước?", lam: "Cân trước và sau, nói \"không mất, mà tan\""}
+          - {ma: kh-02, ten: "Cái gì tan, cái gì không, vì sao khó đoán?", lam: "Dự đoán, thử, phân loại 6 chất"}
+          - {ma: kh-03, ten: "Nước đá tan nhanh hơn ở đâu?", lam: "So sánh, chỉ đổi 1 yếu tố"}
+          - {ma: kh-04, ten: "Vật nặng có rơi nhanh hơn không?", lam: "Thử và tự sửa điều mình đoán sai"}
+          - {ma: kh-05, ten: "Đẩy, kéo: ai thắng?", lam: "Vẽ mũi tên lực, nói về ma sát"}
+          - {ma: kh-06, ten: "Mặt nào trơn nhất?", lam: "Đo quãng trượt, lập bảng"}
+      - ten: "Điện, cơ thể, sự sống"
+        bai:
+          - {ma: kh-07, ten: "Làm đèn sáng cần mấy dây?", lam: "Lắp mạch kín, giải thích vòng khép kín"}
+          - {ma: kh-08, ten: "Cái gì cho điện đi qua?", lam: "Phân loại 8 vật"}
+          - {ma: kh-09, ten: "Tim đập bao nhiêu lần một phút?", lam: "Đo lúc nghỉ và sau khi nhảy"}
+          - {ma: kh-10, ten: "Phổi thổi ra được bao nhiêu hơi?", lam: "Đo 2 lần, so sánh"}
+          - {ma: kh-11, ten: "Hạt đậu cần gì để nảy mầm?", lam: "Thử 3 điều kiện, ghi nhật ký 7 ngày"}
+          - {ma: kh-12, ten: "Bánh mì để lâu có gì lạ?", lam: "Quan sát qua túi kín, ghi 5 ngày"}
+
+  - slug: hoi-nguon
+    lop: m-su
+    ten: Hỏi nguồn
+    bac: "C (9–11 tuổi, lớp 4–5)"
+    mo_ta: "Lịch sử theo cách hỏi nguồn: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
+    nhay_cam: true
+    gioi_thieu: >-
+      Con tập đọc đồ vật, ảnh cũ và lời kể của người trong nhà như một nhà sử học nhỏ.
+      Bậc C chỉ dùng tư liệu gia đình và đồ vật hằng ngày. Ba câu hỏi lặp lại ở mọi bài:
+      Ai nói? Bằng chứng đâu? Còn ai kể khác?
+
+  - slug: doc-p4c
+    lop: m-doc
+    ten: Đọc và P4C
+    bac: "B–C (6–11 tuổi)"
+    mo_ta: Đọc to cùng nhau và hỏi những câu không có đáp án sẵn (Philosophy for Children).
+    gioi_thieu: >-
+      Đọc to, nói về nhân vật, rồi cùng nhau nghĩ về một câu hỏi lớn. P4C không có đáp án đúng:
+      giá trị nằm ở việc nghe nhau, nêu lý do và đổi ý khi có lý do tốt hơn.
+    cap:
+      - ten: "Đọc cùng con (viết mới)"
+        bai:
+          - {ma: doc-01, ten: "Đọc to cùng nhau: từ mới hôm nay", lam: "Dùng đúng 3 từ mới sau 1 tuần"}
+          - {ma: doc-02, ten: "Nhân vật nghĩ gì lúc này?", lam: "Nêu cảm xúc, chỉ dẫn chứng trong tranh"}
+          - {ma: doc-03, ten: "Kết truyện khác thì sao?", lam: "Kể kết khác, giữ đúng tính nhân vật"}
+          - {ma: doc-04, ten: "Nói dối để người khác vui có được không?", lam: "Nói \"con đồng ý / không đồng ý vì…\""}
+          - {ma: doc-05, ten: "Bạn bè là gì?", lam: "Phân biệt 2 trường hợp, có lý do"}
+      - ten: "Buổi P4C chuyển từ app (đợt đầu)"
+        bai:
+          - {ma: p1, ten: "Chiếc nhẫn tàng hình", lam: "Nêu ý kiến và một lý do"}
+          - {ma: p3, ten: "Công bằng là chia đều?", lam: "Nêu ý kiến và một lý do"}
+          - {ma: p5, ten: "Việc nhà là việc của ai?", lam: "Nêu ý kiến và một lý do"}
+          - {ma: p6, ten: "Làm sai có phải là người xấu?", lam: "Nêu ý kiến và một lý do"}
+
+  - slug: cong-dan
+    lop: m-cd
+    ten: Công dân nhỏ
+    bac: "C (9–11 tuổi, lớp 4–5)"
+    mo_ta: Luật chơi, nội quy, quyền và bổn phận, nhờ ai khi gặp chuyện.
+    nhay_cam: true
+    gioi_thieu: >-
+      Bắt đầu từ luật chơi và luật trong nhà, rồi mới đến nội quy và quyền của trẻ em.
+      Bài trích đúng văn bản pháp luật hiện hành, không bình luận.
+
+nhom_nguoi_lon:
+  - ten: Tư duy nền tảng, học sâu
+    y: "Hiểu khác thuộc ở đâu? Tự kiểm tra thay vì đọc lại. Tách điều biết, điều đoán, điều chưa biết."
+  - ten: Liên ngành, học rộng
+    y: "Một câu hỏi, ba môn trả lời. Mượn ý từ ngành khác mà không hiểu sai. Rộng đến đâu thì đủ?"
+  - ten: Ghi chú, tự học suốt đời
+    y: "Ghi chú bằng lời của mình. Ôn giãn cách bằng sổ giấy. Lịch tự học cho người bận."
+  - ten: Áp dụng vào đời sống
+    y: "Ra quyết định khi thiếu thông tin. Viết ra lý do trước, xem lại sau. Học cùng con 20 phút mỗi tối."
