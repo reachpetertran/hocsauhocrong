@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 95,
+ "so_bai": 105,
  "bai": [
   {
    "id": "doc-b/doc-01",
@@ -438,6 +438,156 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p24/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p24/"
+  },
+  {
+   "id": "su-c/su-01",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Đồ vật này kể gì về người dùng nó?",
+   "mo_ta": "Nhìn một đồ vật cũ trong nhà như nhà sử học: tách điều con thấy với điều con đoán, mỗi câu đoán có \"vì thấy…\".",
+   "muc_tieu": [
+    "Nói 3 điều suy ra về người dùng một đồ vật, mỗi điều kèm \"vì thấy…\" chỉ vào dấu vết trên đồ vật"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-01/"
+  },
+  {
+   "id": "su-c/su-02",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Cái này bao nhiêu tuổi, đoán bằng gì?",
+   "mo_ta": "Xếp 3 đồ vật từ cũ đến mới, tách dấu hiệu chắc (năm ghi trên đồ) với dấu hiệu chỉ gợi ý (mòn, ố, kiểu dáng).",
+   "muc_tieu": [
+    "Xếp 3 đồ vật theo thời gian, mỗi chỗ xếp nêu 1 dấu hiệu, và chỉ ra dấu hiệu nào chắc, dấu hiệu nào chỉ gợi ý"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-02/"
+  },
+  {
+   "id": "su-c/su-03",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Ảnh này ai chụp, để làm gì?",
+   "mo_ta": "Đọc một ảnh gia đình bằng 4 ô Ai, Khi nào, Ở đâu, Để làm gì; bút chì cho điều đoán, bút mực cho điều đã có người xác nhận.",
+   "muc_tieu": [
+    "Với 1 ảnh gia đình, nói ai chụp, khi nào, ở đâu, để làm gì; mỗi ô ghi rõ \"đoán\" hay \"biết nhờ…\""
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-03/"
+  },
+  {
+   "id": "su-c/su-04",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Ngoài khung ảnh có gì?",
+   "mo_ta": "Dùng khung giấy để thấy người chụp chọn cảnh, rồi vẽ tiếp phần ngoài một bức ảnh và kể ra những điều ảnh không ghi lại.",
+   "muc_tieu": [
+    "Với 1 ảnh, nêu 2 điều ảnh không cho biết và 1 cách tìm hiểu thêm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-04/"
+  },
+  {
+   "id": "su-c/su-05",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Ngày xưa ông bà đi học thế nào?",
+   "mo_ta": "Con tự đặt câu hỏi mở, phỏng vấn ông hoặc bà về những ngày đi học, ghi lại đúng ý và đánh dấu chỗ nhớ chắc, chỗ không nhớ rõ.",
+   "muc_tieu": [
+    "Đặt 3 câu hỏi mở, hỏi ông hoặc bà, ghi lại 3 câu trả lời đúng ý (ông bà nghe đọc lại và đồng ý), đánh dấu chỗ nhớ chắc và chỗ không nhớ rõ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-05/"
+  },
+  {
+   "id": "su-c/su-06",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Trí nhớ có sai không?",
+   "mo_ta": "Trò khay đồ vật và một chuyến đi gần đây giúp con thấy chính mình cũng nhớ khác đi, dù rất chắc chắn.",
+   "muc_tieu": [
+    "Tìm 2 chi tiết khác nhau giữa 2 lần kể của chính mình (hoặc giữa lời kể và ảnh có ngày), nói 1 lý do trí nhớ đổi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-06/"
+  },
+  {
+   "id": "su-c/su-07",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Hai người kể một ngày khác nhau ở đâu?",
+   "mo_ta": "Hai người lớn kể riêng về cùng một ngày vui. Con lập bảng giống và khác, rồi đoán vì sao hai lời kể khác nhau.",
+   "muc_tieu": [
+    "Lập bảng giống và khác từ 2 lời kể về cùng một ngày: ít nhất 3 điểm giống, 2 điểm khác, mỗi điểm khác có 1 lý do đoán"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-07/"
+  },
+  {
+   "id": "su-c/su-08",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Làm sao biết ai nhớ đúng hơn?",
+   "mo_ta": "Chọn một chỗ hai lời kể khác nhau, tìm nguồn thứ ba để kiểm, và nói nguồn đó mạnh hay yếu vì sao.",
+   "muc_tieu": [
+    "Dùng 1 nguồn thứ ba để kiểm 1 chi tiết hai người kể khác nhau, nói nguồn đó mạnh hay yếu và vì sao, kết luận bằng một trong ba câu: ủng hộ ai, vẫn khác, chưa đủ bằng chứng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-08/"
+  },
+  {
+   "id": "su-c/su-09",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Tờ lịch cũ, giấy khen là loại nguồn gì?",
+   "mo_ta": "Chia các thứ trong nhà thành hai bãi: làm ra lúc chuyện xảy ra, và kể lại về sau. Mỗi loại có điểm mạnh, điểm yếu.",
+   "muc_tieu": [
+    "Xếp 6 thứ trong nhà vào 2 nhóm \"làm lúc đó\" và \"kể về sau\" (đúng ít nhất 5/6), nói 1 điểm mạnh và 1 điểm yếu của mỗi nhóm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-09/"
+  },
+  {
+   "id": "su-c/su-10",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Dòng thời gian nhà mình",
+   "mo_ta": "Xếp 6 sự kiện vui của gia đình lên một băng giấy chia năm đều nhau, mỗi sự kiện ghi nguồn và loại nguồn.",
+   "muc_tieu": [
+    "Xếp 6 sự kiện gia đình lên trục thời gian chia đều theo năm, mỗi sự kiện ghi 1 nguồn và đánh dấu L (làm lúc đó) hoặc S (kể về sau)"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-10/"
   },
   {
    "id": "kh-c/kh-01",

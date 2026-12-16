@@ -364,13 +364,16 @@ def build(out, preview):
         trang(out, b.url, b.title, str(m.get('mo_ta', b.title)), body, b.lang, alt, preview=preview, nhap=not b.dang)
         da_co.add(b.url)
 
-    def ds_bai(mc, en):
-        """Danh sách bài dự kiến của một mạch, bài đã đăng có link."""
+    def ds_bai(mc, en, chi_da_dang=False):
+        """Danh sách bài dự kiến của một mạch, bài đã đăng có link.
+        chi_da_dang: chỉ liệt kê bài đã đăng (mạch nhạy cảm: tên bài chưa duyệt không lên trang mạch)."""
         s = ''
         for c in mc.get('cap', []):
             items = ''
             for ma, t_vi, l_vi, t_en, l_en in c['bai']:
                 bb = theo_id.get(('en' if en else 'vi', ma))
+                if chi_da_dang and not (bb and bb.dang):
+                    continue
                 t = e(t_en if en else t_vi)
                 ten = f'<a href="{bb.url}">{t}</a>' if bb else t
                 if bb and not bb.dang:
@@ -392,9 +395,17 @@ def build(out, preview):
                  f'{k("Bậc", "Level")} {e(mc[k("bac", "bac_en")])}</p>'
                  f'<h1>{e(mc[k("ten", "ten_en")])}</h1><p class="lead">{e(mc[k("gioi_thieu", "gioi_thieu_en")])}</p>')
             if mc.get('nhay_cam'):
-                s += ('<div class="box"><p>' + k('Mạch này đang soạn. Mỗi bài được đọc duyệt riêng trước khi đăng.',
-                                                  'This strand is in preparation. Each lesson is reviewed on its own '
-                                                  'before it is published.') + '</p></div>')
+                co_bai = any(b.mach == mc['slug'] and b.dang for b in dang)
+                if co_bai:
+                    s += ('<div class="box"><p>' + k('Mỗi bài trong mạch này được đọc duyệt riêng trước khi đăng. '
+                                                      'Dưới đây là các bài đã đăng.',
+                                                      'Each lesson in this strand is reviewed on its own before it is '
+                                                      'published. Below are the published lessons.') + '</p></div>')
+                    s += ds_bai(mc, en, chi_da_dang=True).replace('<h3 class="cap-h">', '<h2 class="cap-h">').replace('</h3><ul', '</h2><ul')
+                else:
+                    s += ('<div class="box"><p>' + k('Mạch này đang soạn. Mỗi bài được đọc duyệt riêng trước khi đăng.',
+                                                      'This strand is in preparation. Each lesson is reviewed on its own '
+                                                      'before it is published.') + '</p></div>')
             else:
                 s += ('<p class="small muted">' + k('Danh sách dưới đây là <strong>dự kiến</strong> và có thể đổi. '
                                                    'Bài có link là bài đã đăng.',

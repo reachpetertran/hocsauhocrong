@@ -33,10 +33,10 @@ giai_doan:
     mach: hoi-nguon
     ten: Lịch sử hỏi nguồn bậc C
     ten_en: History by asking about sources, level C
-    bai: "10 bài mới hoặc nâng cấp + 24 buổi chuyển từ app"
-    bai_en: "10 new or upgraded lessons + 24 sessions moved from the app"
-    moc: Sau mạch Toán. Duyệt từng bài
-    moc_en: After Maths. Each lesson reviewed
+    bai: "10 bài (su-01 đến su-10): 7 bài nâng cấp từ buổi Hỏi nguồn trong app, 3 bài mới. 24 buổi n1–n24 vẫn dùng trong app"
+    bai_en: "10 lessons (su-01 to su-10): 7 upgraded from the app's source sessions, 3 new. The 24 sessions n1–n24 stay in the app"
+    moc: Đã đăng, Peter duyệt từng bài 16/12/2026. Chưa dạy thử
+    moc_en: Published, each lesson reviewed by Peter on 16/12/2026. Not yet tried at home
   - so: 5
     mach: cong-dan
     ten: Công dân nhỏ bậc C
