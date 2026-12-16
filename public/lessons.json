@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 81,
+ "so_bai": 83,
  "bai": [
   {
    "id": "doc-b/doc-01",
@@ -363,6 +363,36 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p19/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p19/"
+  },
+  {
+   "id": "p4c/p20",
+   "khoa": "p4c",
+   "cap": 3,
+   "tieu_de": "Thầy giáo có phải biết hết không?",
+   "mo_ta": "Thầy Cú nói \"Thầy chưa chắc\" rồi cùng cả lớp đi tìm câu trả lời. Nói \"mình chưa biết\" có sao không?",
+   "muc_tieu": [
+    "Con nói 1 lý do vì sao nói \"mình chưa biết\" là được, và 1 cách tìm câu trả lời."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p20/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p20/"
+  },
+  {
+   "id": "p4c/p21",
+   "khoa": "p4c",
+   "cap": 4,
+   "tieu_de": "Luật có làm mình mất vui không?",
+   "mo_ta": "Vịt con muốn bơi ra giữa đầm một mình, mẹ Vịt đặt luật. Luật để làm gì? Luật nhà mình có đổi được không?",
+   "muc_tieu": [
+    "Con nêu 1 luật giúp mình được chơi lâu và an toàn hơn, kèm \"vì…\"."
+   ],
+   "tuoi": "6-8",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/p21/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/p21/"
   },
   {
    "id": "p4c/p22",

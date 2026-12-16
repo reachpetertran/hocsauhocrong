@@ -243,9 +243,11 @@ mach:
           - ["p17", "Khác nhau có chơi với nhau được không?", "Con nêu 1 cách hai bạn rất khác nhau vẫn chơi được với nhau, kèm \"vì…\"", "Can very different friends play together?", "Name 1 way two very different friends can still play together, with \"because…\""]
           - ["p18", "Sợ có phải là xấu không?", "Con nói được 1 điều con sợ và phân biệt \"sợ\" với \"nhát\", kèm \"vì…\"", "Is being scared bad?", "Name 1 thing you are scared of and tell \"scared\" from \"cowardly\", with \"because…\""]
           - ["p19", "Bạn giỏi hơn mình thì sao?", "Con nêu 1 việc nên làm khi thấy bạn giỏi hơn mình, kèm \"vì…\"", "What if a friend is better than me?", "Name 1 thing to do when a friend is better than you, with \"because…\""]
+          - ["p20", "Thầy giáo có phải biết hết không?", "Con nói 1 lý do vì sao nói \"mình chưa biết\" là được, và 1 cách tìm câu trả lời", "Does the teacher know everything?", "Give 1 reason why saying \"I don't know yet\" is OK, and 1 way to find the answer"]
       - ten: "P4C · Cấp 4 (p21–p24)"
         ten_en: "P4C · Level 4 (p21–p24)"
         bai:
+          - ["p21", "Luật có làm mình mất vui không?", "Con nêu 1 luật giúp mình được chơi lâu và an toàn hơn, kèm \"vì…\"", "Do rules spoil the fun?", "Name 1 rule that lets us play longer and more safely, with \"because…\""]
           - ["p22", "Đồ này của ai?", "Con nói được 1 cách biết một đồ vật là của ai, và 1 lý do vì sao nên hỏi trước khi dùng", "Whose is this?", "Name 1 way to tell whose something is, and 1 reason to ask before using it"]
           - ["p23", "Kết thúc có buồn không?", "Con nói được 1 điều mình mang theo được khi một việc kết thúc, kèm \"vì…\"", "Are endings sad?", "Name 1 thing we can take with us when something ends, with \"because…\""]
           - ["p24", "Lớn lên là gì?", "Con nói 1 điều cho thấy con đã lớn hơn mấy tháng trước, không phải chiều cao, kèm \"vì…\"", "What is growing up?", "Name 1 way you have grown in the past few months, other than height, with \"because…\""]
