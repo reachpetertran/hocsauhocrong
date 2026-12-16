@@ -221,7 +221,7 @@ def trang(out, path, title, desc, body, lang='vi', alt=None, current=None, previ
 
 
 def khoi_hinh(ma, lang):
-    """Dải hình minh họa của bài: assets/hinh/<mã>-<n>-<lang>.svg (vẽ bằng _build/art/hinh_bai.py)."""
+    """Dải hình minh họa của bài: assets/hinh/<mã>-<n>-<lang>.svg (SVG do thread viết bài vẽ, nguồn ở /mnt/project-files/dot1/hinh/)."""
     thu_muc = os.path.join(GOC, 'assets', 'hinh')
     if not os.path.isdir(thu_muc):
         return ''
@@ -229,10 +229,12 @@ def khoi_hinh(ma, lang):
     out = ''
     for f in tep:
         noi = open(os.path.join(thu_muc, f), encoding='utf-8').read()
-        m = re.search(r'aria-label="([^"]*)"', noi)
-        alt = html.unescape(m.group(1)) if m else ''
-        out += (f'<figure><img src="/assets/hinh/{f}" alt="{e(alt)}" width="320" height="220" loading="lazy">'
-                f'<figcaption>{e(alt)}</figcaption></figure>')
+        t = re.search(r'<title[^>]*>(.*?)</title>', noi, re.S)
+        d = re.search(r'<desc[^>]*>(.*?)</desc>', noi, re.S)
+        tieu = html.unescape(t.group(1)).strip() if t else ''
+        alt = html.unescape(d.group(1)).strip() if d else tieu
+        out += (f'<figure><img src="/assets/hinh/{f}" alt="{e(alt)}" width="360" height="220" loading="lazy">'
+                f'<figcaption>{e(tieu)}</figcaption></figure>')
     return f'<div class="figs">{out}</div>' if out else ''
 
 
@@ -347,7 +349,7 @@ def build(out, preview):
             body = md_html(b.md).replace("</h1>", "</h1>" + nut, 1)
             hinh = khoi_hinh(b.id, b.lang)
             if hinh:
-                moc = '<p><strong>Do (' if en else '<p><strong>Làm ('
+                moc = '<p><strong>Talk (' if en else '<p><strong>Nói ('
                 body = body.replace(moc, hinh + moc, 1) if moc in body else body + hinh
             body = f'<article class="lesson">{body}</article>'
         else:
