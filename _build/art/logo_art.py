@@ -41,23 +41,45 @@ def sach(cx, y, w, mau=CREAM, gay=NAVY):
 
 
 def pa_A():
-    """A – Rễ sâu, tán rộng: cây có tán trải rộng và rễ đâm sâu dưới mặt đất."""
-    troi = f'<circle cx="200" cy="130" r="112" fill="{NAVY2}"/>'
-    dat = f'<rect x="0" y="214" width="400" height="230" fill="{SEA3}"/>'
-    vach = f'<path d="M48 214 H352" stroke="{CREAM}" stroke-width="5" stroke-linecap="round"/>'
-    tan = (f'<path d="M78 170 C64 140 92 116 118 124 C124 92 162 78 186 94 C204 66 250 72 260 100 '
-           f'C290 92 322 116 314 142 C338 152 332 184 306 184 H96 C76 186 66 176 78 170Z" fill="{ROSE}"/>'
-           f'<path d="M110 184 C116 166 140 160 156 168 C170 150 200 150 212 166 C228 152 262 156 268 176 '
-           f'C284 172 300 178 300 184Z" fill="{ROSE_D}"/>')
-    than = (f'<path d="M190 214 L193 150 H207 L210 214 Z" fill="{CREAM}"/>'
-            f'<path d="M200 168 L172 140 M200 160 L226 134" stroke="{CREAM}" stroke-width="7" stroke-linecap="round"/>')
-    re = (f'<g stroke="{CREAM}" stroke-width="6" fill="none" stroke-linecap="round">'
-          f'<path d="M200 214 V308"/><path d="M196 222 C176 238 160 262 156 290"/>'
-          f'<path d="M204 222 C224 238 240 262 244 290"/><path d="M200 252 C186 264 180 280 178 300"/>'
-          f'<path d="M200 248 C214 260 220 276 222 298"/></g>'
-          f'<g fill="{ROSE}"><circle cx="200" cy="308" r="5"/><circle cx="156" cy="290" r="5"/>'
-          f'<circle cx="244" cy="290" r="5"/></g>')
-    return nen() + troi + dat + tan + than + vach + re
+    """A – Rễ sâu, tán rộng (bản 2, 16/12): cây đa – tán trải rộng, rễ phụ thả từ cành,
+    rễ dưới đất lan toả rộng ra hai bên và đâm sâu."""
+    G = 200  # mặt đất
+    troi = f'<circle cx="200" cy="124" r="112" fill="{NAVY2}"/>'
+    dat = f'<rect x="0" y="{G}" width="400" height="240" fill="{SEA3}"/>'
+    vach = f'<path d="M44 {G} H356" stroke="{CREAM}" stroke-width="5" stroke-linecap="round"/>'
+    tan = (f'<path d="M66 150 C50 124 78 100 106 108 C112 78 152 64 178 80 C198 52 248 58 258 86 '
+           f'C290 76 330 100 322 128 C350 138 344 170 316 170 H86 C62 172 52 160 66 150Z" fill="{ROSE}"/>'
+           f'<path d="M96 170 C102 152 128 146 146 154 C162 136 196 136 210 152 C228 138 264 142 272 162 '
+           f'C290 158 308 164 308 170Z" fill="{ROSE_D}"/>')
+    # thân có bạnh gốc
+    than = (f'<path d="M180 {G} C188 {G - 10} 190 {G - 30} 191 150 H209 C210 {G - 30} 212 {G - 10} 220 {G} Z" fill="{CREAM}"/>'
+            f'<path d="M200 160 L166 132 M200 154 L236 126" stroke="{CREAM}" stroke-width="7" stroke-linecap="round"/>')
+    # rễ phụ thả từ cành xuống đất (đặc trưng cây đa, cây si)
+    phu = (f'<g stroke="{CREAM}" stroke-width="3.5" fill="none" stroke-linecap="round">'
+           + ''.join(f'<path d="M{x} 170 C{x + d} 180 {x - d} 190 {x} {G}"/>'
+                     for x, d in ((100, 3), (122, -3), (146, 3), (254, -3), (278, 3), (300, -3)))
+           + '</g>')
+    # rễ dưới đất: lan rộng sang hai bên, rồi toả xuống
+    re_ = (f'<g stroke="{CREAM}" fill="none" stroke-linecap="round">'
+           f'<path d="M188 {G + 4} C150 214 96 218 52 226" stroke-width="6"/>'
+           f'<path d="M212 {G + 4} C250 214 304 218 348 226" stroke-width="6"/>'
+           f'<path d="M190 {G + 8} C160 236 118 256 84 284" stroke-width="5.5"/>'
+           f'<path d="M210 {G + 8} C240 236 282 256 316 284" stroke-width="5.5"/>'
+           f'<path d="M196 {G + 10} C184 246 160 276 146 306" stroke-width="5"/>'
+           f'<path d="M204 {G + 10} C216 246 240 276 254 306" stroke-width="5"/>'
+           f'<path d="M200 {G + 10} V312" stroke-width="5"/>'
+           f'<path d="M120 218 C108 232 100 246 98 260" stroke-width="3.5"/>'
+           f'<path d="M280 218 C292 232 300 246 302 260" stroke-width="3.5"/>'
+           f'<path d="M84 222 C70 236 62 250 60 262" stroke-width="3"/>'
+           f'<path d="M316 222 C330 236 338 250 340 262" stroke-width="3"/>'
+           f'<path d="M130 266 C118 276 112 290 112 302" stroke-width="3"/>'
+           f'<path d="M270 266 C282 276 288 290 288 302" stroke-width="3"/>'
+           f'<path d="M172 262 C176 280 178 294 176 308" stroke-width="3"/>'
+           f'<path d="M228 262 C224 280 222 294 224 308" stroke-width="3"/></g>'
+           f'<g fill="{ROSE}">' + ''.join(f'<circle cx="{x}" cy="{y}" r="4.5"/>' for x, y in (
+               (52, 226), (348, 226), (84, 284), (316, 284), (146, 306), (254, 306), (200, 312),
+               (60, 262), (340, 262), (98, 260), (302, 260))) + '</g>')
+    return nen() + troi + dat + tan + phu + than + vach + re_
 
 def pa_B():
     """B – Kính lúp trên sách mở: soi sâu một trang, chân trời trải rộng phía sau."""

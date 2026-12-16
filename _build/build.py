@@ -1,11 +1,12 @@
-"""Sinh trang tĩnh hocsauhocrong.com (tiếng Việt).
+"""Sinh trang tĩnh hocsauhocrong.com, song ngữ: tiếng Việt ở /, tiếng Anh ở /en/.
 
     python3 _build/build.py            # bản công khai -> public/ (chỉ bài trang_thai: da_dang)
     python3 _build/build.py --preview  # bản xem thử -> _preview/ (có cả nháp, gắn noindex)
 
+Bài: content/bai/<id>.md (Việt) và content/en/<id>.md (Anh, cùng id hoặc pair: <id>).
 Build DỪNG (thoát mã 1) khi một bài định đăng vi phạm quy tắc dự án:
-thiếu trường front matter, còn nhãn [Cần kiểm chứng], thiếu ghi "chưa dạy thử",
-bài nhạy cảm chưa có ngày Peter duyệt (duyet_ngay).
+thiếu trường front matter, còn nhãn [Cần kiểm chứng], thiếu cờ chua_day_thu,
+bài nhạy cảm chưa có ngày Peter duyệt (duyet_ngay), bài Việt chưa có bản Anh đã đăng.
 """
 import argparse
 import datetime as dt
@@ -22,17 +23,22 @@ import yaml
 GOC = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = 'https://hocsauhocrong.com'
 TEN = 'hocsauhocrong.com'
-GIAY_PHEP = ('CC BY-NC-SA 4.0', 'https://creativecommons.org/licenses/by-nc-sa/4.0/')
+GIAY_PHEP = ('CC BY-NC-SA 4.0', 'https://creativecommons.org/licenses/by-nc-sa/4.0/')  # Peter duyệt 16/12/2026
 
-TRUONG_BAI = ['id', 'khoa', 'cap', 'tieu_de', 'mo_ta', 'tuoi', 'phut', 'muc_tieu', 'trang_thai', 'nguon', 'kiem_ngay']
-NHAN_CAM = ['[Cần kiểm chứng]']
-NHAN = {'Đã xác nhận': 'xac-nhan', 'Suy luận': 'suy-luan', 'Cần kiểm chứng': 'can-kiem-chung',
-        'Ví dụ giả định': 'suy-luan', 'chưa dạy thử': 'can-kiem-chung'}
+TRUONG_BAI = ['id', 'khoa', 'cap', 'tieu_de', 'mo_ta', 'tuoi', 'phut', 'muc_tieu', 'trang_thai', 'kiem_ngay']
+NHAN_CAM = ['[Cần kiểm chứng]', '[To verify]']
+NHAN = {'Đã xác nhận': 'xac-nhan', 'Verified': 'xac-nhan', 'Suy luận': 'suy-luan', 'Inference': 'suy-luan',
+        'Cần kiểm chứng': 'can-kiem-chung', 'To verify': 'can-kiem-chung',
+        'Ví dụ giả định': 'suy-luan', 'Hypothetical example': 'suy-luan'}
 TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', 'hoi-nguon'),
            ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan')]
 
-NAV = [('/', 'Trang chủ'), ('/hoc-cung-con/', 'Học cùng con'), ('/cach-hoc-cach-nghi/', 'Cách học, cách nghĩ'),
-       ('/gioi-thieu/', 'Giới thiệu')]
+# Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
+P = {'home': ('/', '/en/'), 'hcc': ('/hoc-cung-con/', '/en/learn-with-your-child/'),
+     'chcn': ('/cach-hoc-cach-nghi/', '/en/how-to-learn/'), 'gt': ('/gioi-thieu/', '/en/about/'),
+     'ngp': ('/nguon-va-giay-phep/', '/en/sources-and-license/'), 'rt': ('/rieng-tu/', '/en/privacy/')}
+NAV = {'vi': [('home', 'Trang chủ'), ('hcc', 'Học cùng con'), ('chcn', 'Cách học, cách nghĩ'), ('gt', 'Giới thiệu')],
+       'en': [('home', 'Home'), ('hcc', 'Learn with your child'), ('chcn', 'How to learn'), ('gt', 'About')]}
 ANH_EM = [('daynentang.com', 'https://daynentang.com'), ('anuongvandong.com', 'https://anuongvandong.com'),
           ('tamhonkhoe.com', 'https://tamhonkhoe.com'), ('tienganhcanban.com', 'https://tienganhcanban.com'),
           ('kynanglamviec.com', 'https://kynanglamviec.com'), ('trachnhiemxahoi.com', 'https://trachnhiemxahoi.com')]
@@ -60,42 +66,59 @@ def mach_cua(ma):
 
 
 class Bai:
-    def __init__(self, path):
+    def __init__(self, path, lang, slug_en):
         raw = open(path, encoding='utf-8').read()
         m = re.match(r'^---\n(.*?)\n---\n(.*)$', raw, re.S)
         if not m:
             raise LoiNoiDung(f'{path}: thiếu front matter')
         self.meta = yaml.safe_load(m.group(1)) or {}
-        self.md = m.group(2)
+        self.md = m.group(2).lstrip('\n')
         self.path = os.path.relpath(path, GOC)
-        self.id = str(self.meta.get('id', ''))
+        self.lang = lang
+        self.id = str(self.meta.get('pair') or self.meta.get('id') or '')
         self.mach = mach_cua(self.id)
-        self.url = f'/{self.mach}/{self.id}/'
+        self.url = (f'/{self.mach}/{self.id}/' if lang == 'vi'
+                    else f'/en/{slug_en.get(self.mach, "x")}/{self.id}/')
         self.title = str(self.meta.get('tieu_de', ''))
+        self.cap = None
 
     @property
     def dang(self):
         return self.meta.get('trang_thai') == 'da_dang'
 
 
-def doc_bai():
-    thu_muc = os.path.join(GOC, 'content', 'bai')
-    return [Bai(os.path.join(thu_muc, f)) for f in sorted(os.listdir(thu_muc)) if f.endswith('.md')]
+def doc_bai(slug_en):
+    ds = []
+    for lang, thu in (('vi', 'bai'), ('en', 'en')):
+        d = os.path.join(GOC, 'content', thu)
+        if os.path.isdir(d):
+            ds += [Bai(os.path.join(d, f), lang, slug_en) for f in sorted(os.listdir(d)) if f.endswith('.md')]
+    vi = {b.id: b for b in ds if b.lang == 'vi'}
+    for b in ds:
+        if b.lang == 'en' and b.id in vi:
+            b.cap, vi[b.id].cap = vi[b.id], b
+    return ds
 
 
 def kiem_tra(b):
-    loi = [f'thiếu trường {k}' for k in TRUONG_BAI if b.meta.get(k) in (None, '', [])]
+    loi = []
+    if b.lang == 'vi':
+        loi += [f'thiếu trường {k}' for k in TRUONG_BAI if b.meta.get(k) in (None, '', [])]
+        if 'chua_day_thu' not in b.meta:
+            loi.append('thiếu cờ chua_day_thu')
+        if b.meta.get('nhay_cam') and not b.meta.get('duyet_ngay'):
+            loi.append('bài nhạy cảm chưa có duyet_ngay (Peter duyệt từng bài)')
+        if b.mach in ('hoi-nguon', 'cong-dan') and not b.meta.get('duyet_ngay'):
+            loi.append('bài Hỏi nguồn / Công dân phải có duyet_ngay')
+        if not b.cap or not b.cap.dang:
+            loi.append('chưa có bản tiếng Anh đã đăng (content/en/<id>.md)')
+    elif not b.cap:
+        loi.append('bản Anh không khớp bài Việt nào')
     if not b.mach:
         loi.append('mã bài không thuộc mạch nào')
     for n in NHAN_CAM:
         if n in b.md:
             loi.append(f'còn nhãn {n}')
-    if b.meta.get('nhay_cam') and not b.meta.get('duyet_ngay'):
-        loi.append('bài nhạy cảm chưa có duyet_ngay (Peter duyệt từng bài)')
-    if b.mach in ('hoi-nguon', 'cong-dan') and not b.meta.get('duyet_ngay'):
-        loi.append('bài Hỏi nguồn / Công dân phải có duyet_ngay')
-    if 'chua_day_thu' not in b.meta:
-        loi.append('thiếu cờ chua_day_thu')
     return loi
 
 
@@ -109,24 +132,50 @@ def md_html(text):
     return re.sub(r'\[([^\[\]]{3,40})\](?!\()', nhan, out)
 
 
-def trang(out, path, title, desc, body, current=None, preview=False, nhap=False, toan=False):
+def trang(out, path, title, desc, body, lang='vi', alt=None, current=None, preview=False, nhap=False, toan=False):
+    en = lang == 'en'
     cur = ' aria-current="page"'
-    nav = ''.join(f'<a href="{h}"{cur if h == current else ""}>{t}</a>' for h, t in NAV)
+    nav = ''.join(f'<a href="{P[k][en]}"{cur if P[k][en] == current else ""}>{t}</a>' for k, t in NAV[lang])
+    if en:
+        nav += f'<a class="lang" href="{alt or "/"}" hreflang="vi" lang="vi">Tiếng Việt</a>'
+    else:
+        nav += f'<a class="lang" href="{alt or "/en/"}" hreflang="en" lang="en">English</a>'
     full = title if TEN in title else f'{title} – {TEN}'
     robots = '<meta name="robots" content="noindex, nofollow">\n' if preview else ''
-    banner = ('<div class="nhap-banner"><div class="wrap"><p><strong>BẢN NHÁP</strong> – chưa đăng công khai.'
-              '</p></div></div>') if nhap else ''
+    hreflang = ''
+    if alt:
+        vi_p, en_p = (alt, path) if en else (path, alt)
+        hreflang = (f'<link rel="alternate" hreflang="vi" href="{SITE}{vi_p}">\n'
+                    f'<link rel="alternate" hreflang="en" href="{SITE}{en_p}">\n'
+                    f'<link rel="alternate" hreflang="x-default" href="{SITE}{vi_p}">\n')
+    banner = ''
+    if nhap:
+        banner = ('<div class="nhap-banner"><div class="wrap"><p><strong>DRAFT</strong> – not published.</p></div></div>'
+                  if en else '<div class="nhap-banner"><div class="wrap"><p><strong>BẢN NHÁP</strong> – chưa đăng '
+                  'công khai.</p></div></div>')
     anh_em = ' · '.join(f'<a href="{u}">{t}</a>' for t, u in ANH_EM)
-    foot = (f'<div><p><strong>{TEN}</strong> – Học sâu, học rộng. Bài học cùng con 20 phút, không màn hình, '
-            f'và cách học, cách nghĩ cho người lớn. Miễn phí.</p>'
-            f'<p>Không quảng cáo, không cookie, không theo dõi, không tài khoản.</p></div>'
-            f'<div><p><a href="/gioi-thieu/">Giới thiệu</a> · <a href="/nguon-va-giay-phep/">Nguồn và giấy phép</a>'
-            f' · <a href="/rieng-tu/">Quyền riêng tư</a></p>'
-            f'<p>Nội dung: <a href="{GIAY_PHEP[1]}" rel="license noopener">{GIAY_PHEP[0]}</a> · Peter Tran. '
-            f'Logo và tên giữ mọi quyền.</p></div>'
-            f'<div><p>Trang anh em: {anh_em}</p></div>')
+    if en:
+        skip, nav_lab, brand = 'Skip to content', 'Main navigation', TEN
+        foot = (f'<div><p><strong>{TEN}</strong> – Learn Deep, Learn Wide. 20-minute, screen-free lessons to do '
+                f'with your child, and ways of learning and thinking for adults. Free.</p>'
+                f'<p>No ads, no cookies, no tracking, no accounts.</p></div>'
+                f'<div><p><a href="{P["gt"][1]}">About</a> · <a href="{P["ngp"][1]}">Sources and license</a> · '
+                f'<a href="{P["rt"][1]}">Privacy</a></p>'
+                f'<p>Content: <a href="{GIAY_PHEP[1]}" rel="license noopener">{GIAY_PHEP[0]}</a> · Peter Tran. '
+                f'Logo and name: all rights reserved.</p></div>'
+                f'<div><p>Sister sites: {anh_em}</p><p>The Vietnamese version is the original.</p></div>')
+    else:
+        skip, nav_lab, brand = 'Bỏ qua, đến nội dung', 'Điều hướng chính', TEN
+        foot = (f'<div><p><strong>{TEN}</strong> – Học sâu, học rộng. Bài học cùng con 20 phút, không màn hình, '
+                f'và cách học, cách nghĩ cho người lớn. Miễn phí.</p>'
+                f'<p>Không quảng cáo, không cookie, không theo dõi, không tài khoản.</p></div>'
+                f'<div><p><a href="{P["gt"][0]}">Giới thiệu</a> · <a href="{P["ngp"][0]}">Nguồn và giấy phép</a>'
+                f' · <a href="{P["rt"][0]}">Quyền riêng tư</a></p>'
+                f'<p>Nội dung: <a href="{GIAY_PHEP[1]}" rel="license noopener">{GIAY_PHEP[0]}</a> · Peter Tran. '
+                f'Logo và tên giữ mọi quyền.</p></div>'
+                f'<div><p>Trang anh em: {anh_em}</p></div>')
     doc = f'''<!doctype html>
-<html lang="vi" data-site="hocsauhocrong" data-muc="giadinh">
+<html lang="{lang}" data-site="hocsauhocrong" data-muc="giadinh">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -134,7 +183,7 @@ def trang(out, path, title, desc, body, current=None, preview=False, nhap=False,
 <meta name="description" content="{e(desc)}">
 <meta name="author" content="Peter Tran">
 {robots}<link rel="canonical" href="{SITE}{path}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{hreflang}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#1b2a41">
@@ -145,11 +194,11 @@ def trang(out, path, title, desc, body, current=None, preview=False, nhap=False,
 <script src="/assets/in.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#noi-dung">Bỏ qua, đến nội dung</a>
+<a class="skip" href="#noi-dung">{skip}</a>
 {banner}<header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/logo/hocsauhocrong-icon.svg" alt="" width="40" height="40">Học sâu, học rộng</a>
-    <nav class="nav" aria-label="Điều hướng chính">{nav}</nav>
+    <a class="brand" href="{P["home"][en]}"><img src="/assets/logo/hocsauhocrong-icon.svg" alt="" width="40" height="40">{brand}</a>
+    <nav class="nav" aria-label="{nav_lab}">{nav}</nav>
   </div>
 </header>
 <main id="noi-dung"{' class="toan"' if toan else ''}><div class="wrap">
@@ -167,46 +216,75 @@ def trang(out, path, title, desc, body, current=None, preview=False, nhap=False,
         f.write(doc)
 
 
-# ---------- Hình cây ở trang chủ: tán = 5 mạch, rễ = cách học, cách nghĩ ----------
-def hinh_cay(mach):
-    vi_tri = [(92, 236), (186, 128), (300, 80), (414, 128), (508, 236)]
+def murl(m, en):
+    return f'/en/{m["slug_en"]}/' if en else f'/{m["slug"]}/'
+
+
+# ---------- Hình cây ở trang chủ: tán = 5 mạch, rễ (kiểu cây đa) = cách học, cách nghĩ ----------
+def hinh_cay(mach, en):
+    vi_tri = [(92, 222), (186, 118), (300, 74), (414, 118), (508, 222)]
     mau = {'m-toan': '#fff1c2', 'm-kh': '#dcedf5', 'm-su': '#efe3d6', 'm-doc': '#fde3e9', 'm-cd': '#e3e7f3'}
-    ink = '#1f2a48'
-    s = (f'<path d="M286 300 L292 180 H308 L314 300Z" fill="#8a6a4f" stroke="{ink}" stroke-width="3"/>'
-         f'<path d="M300 210 L196 140 M300 204 L404 140 M300 250 L110 240 M300 250 L490 240 M300 186 V110" '
-         f'stroke="#8a6a4f" stroke-width="9" stroke-linecap="round"/>'
-         f'<rect x="0" y="300" width="600" height="170" fill="#efe3d6"/>'
-         f'<path d="M20 300 H580" stroke="{ink}" stroke-width="3"/>')
-    re_ = ('<g stroke="#8a6a4f" stroke-width="7" fill="none" stroke-linecap="round">'
-           '<path d="M300 300 V440"/><path d="M296 312 C250 340 210 372 190 420"/>'
-           '<path d="M304 312 C350 340 390 372 410 420"/><path d="M300 360 C270 380 255 400 250 440"/>'
-           '<path d="M300 356 C330 376 345 396 350 440"/><path d="M292 306 C220 320 150 340 100 380"/>'
-           '<path d="M308 306 C380 320 450 340 500 380"/></g>')
-    re_ += (f'<a href="/cach-hoc-cach-nghi/" aria-label="Cách học, cách nghĩ"><g class="k">'
-          f'<rect x="150" y="388" width="300" height="56" rx="16" fill="#fff" stroke="{ink}" stroke-width="3"/>'
-          f'<text x="300" y="423" text-anchor="middle" font-size="22">Rễ: Cách học, cách nghĩ</text></g></a>')
+    ink, nau, G = '#1f2a48', '#8a6a4f', 290
+    s = (f'<rect x="0" y="{G}" width="600" height="180" fill="#efe3d6"/>'
+         f'<path d="M300 206 L196 140 M300 200 L404 140 M300 240 L110 228 M300 240 L490 228 M300 186 V110" '
+         f'stroke="{nau}" stroke-width="9" stroke-linecap="round"/>'
+         f'<g stroke="{nau}" stroke-width="4" stroke-linecap="round">'
+         + ''.join(f'<path d="M{x} {y} V{G}"/>' for x, y in ((150, 232), (200, 234), (250, 238), (350, 238), (400, 234), (450, 232)))
+         + f'</g><path d="M274 {G} C286 {G - 20} 290 {G - 60} 292 176 H308 C310 {G - 60} 314 {G - 20} 326 {G}Z" '
+         f'fill="{nau}" stroke="{ink}" stroke-width="3"/>'
+         f'<path d="M20 {G} H580" stroke="{ink}" stroke-width="3"/>')
+    re_ = (f'<g stroke="{nau}" fill="none" stroke-linecap="round">'
+           f'<path d="M286 {G + 4} C220 300 120 306 30 318" stroke-width="7"/>'
+           f'<path d="M314 {G + 4} C380 300 480 306 570 318" stroke-width="7"/>'
+           f'<path d="M290 {G + 8} C240 330 170 360 110 400" stroke-width="6"/>'
+           f'<path d="M310 {G + 8} C360 330 430 360 490 400" stroke-width="6"/>'
+           f'<path d="M296 {G + 10} C280 340 250 380 230 440" stroke-width="5"/>'
+           f'<path d="M304 {G + 10} C320 340 350 380 370 440" stroke-width="5"/>'
+           f'<path d="M160 303 C140 330 130 350 126 370" stroke-width="3.5"/>'
+           f'<path d="M440 303 C460 330 470 350 474 370" stroke-width="3.5"/>'
+           f'<path d="M80 313 C64 330 56 346 54 360" stroke-width="3"/>'
+           f'<path d="M520 313 C536 330 544 346 546 360" stroke-width="3"/></g>')
+    nhan = 'Roots: how to learn, how to think' if en else 'Rễ: Cách học, cách nghĩ'
+    re_ += (f'<a href="{P["chcn"][en]}" aria-label="{e(nhan)}"><g class="k">'
+            f'<rect x="120" y="392" width="360" height="56" rx="16" fill="#fff" stroke="{ink}" stroke-width="3"/>'
+            f'<text x="300" y="427" text-anchor="middle" font-size="{20 if en else 22}">{e(nhan)}</text></g></a>')
     tan = ''
     for (x, y), m in zip(vi_tri, mach):
-        dong = m['ten'].rsplit(' ', 1) if len(m['ten']) > 9 else [m['ten']]
+        ten = m['ten_en'] if en else m['ten']
+        dong = ten.rsplit(' ', 1) if len(ten) > 9 else [ten]
+        if en and ten.startswith('Asking'):
+            dong = ['Asking about', 'sources']
         chu = ''.join(f'<text x="{x}" y="{y + 7 - 12 * (len(dong) - 1) + 24 * i}" text-anchor="middle" '
-                      f'font-size="21">{e(d)}</text>' for i, d in enumerate(dong))
-        tan += (f'<a href="/{m["slug"]}/" aria-label="{e(m["ten"])}"><g class="k">'
+                      f'font-size="{18 if len(d) > 10 else 21}">{e(d)}</text>' for i, d in enumerate(dong))
+        tan += (f'<a href="{murl(m, en)}" aria-label="{e(ten)}"><g class="k">'
                 f'<circle cx="{x}" cy="{y}" r="62" fill="{mau[m["lop"]]}" stroke="{ink}" stroke-width="3"/>'
                 f'{chu}</g></a>')
-    return (f'<figure class="cay"><svg viewBox="0 0 600 460" role="group" aria-label="Cây học: tán là năm mạch '
-            f'học cùng con, rễ là cách học, cách nghĩ">{s}{re_}{tan}</svg>'
-            f'<figcaption>Tán rộng: năm mạch học cùng con. Rễ sâu: cách học, cách nghĩ. Bấm vào từng phần.</figcaption></figure>')
+    lab = ('Learning tree: the crown is five strands to learn with your child; the roots are how to learn and think'
+           if en else 'Cây học: tán là năm mạch học cùng con, rễ là cách học, cách nghĩ')
+    cap = ('Wide crown: five strands to learn with your child. Deep roots that spread like a banyan tree: how to '
+           'learn, how to think. Tap any part.' if en else
+           'Tán rộng: năm mạch học cùng con. Rễ sâu, lan toả như cây đa: cách học, cách nghĩ. Bấm vào từng phần.')
+    return (f'<figure class="cay"><svg viewBox="0 0 600 460" role="group" aria-label="{lab}">{s}{re_}{tan}</svg>'
+            f'<figcaption>{cap}</figcaption></figure>')
 
 
-def the_mach(m, so_dang):
-    trang_thai = f'{so_dang} bài đã đăng' if so_dang else 'Đang soạn'
-    return (f'<a class="card {m["lop"]}" href="/{m["slug"]}/"><h3>{e(m["ten"])}</h3>'
+def the_mach(m, so_dang, en):
+    if en:
+        tt = f'{so_dang} published' if so_dang else 'In preparation'
+        return (f'<a class="card {m["lop"]}" href="{murl(m, en)}"><h3>{e(m["ten_en"])}</h3>'
+                f'<p class="small">{e(m["mo_ta_en"])}</p><p class="small muted">Level {e(m["bac_en"])}</p>'
+                f'<span class="tag soon">{tt}</span></a>')
+    tt = f'{so_dang} bài đã đăng' if so_dang else 'Đang soạn'
+    return (f'<a class="card {m["lop"]}" href="{murl(m, en)}"><h3>{e(m["ten"])}</h3>'
             f'<p class="small">{e(m["mo_ta"])}</p><p class="small muted">Bậc {e(m["bac"])}</p>'
-            f'<span class="tag soon">{trang_thai}</span></a>')
+            f'<span class="tag soon">{tt}</span></a>')
 
 
 def build(out, preview):
-    ds = doc_bai()
+    data = yaml.safe_load(open(os.path.join(GOC, 'data', 'mach.yaml'), encoding='utf-8'))
+    mach, nhom = data['mach'], data['nhom_nguoi_lon']
+    slug_en = {m['slug']: m['slug_en'] for m in mach}
+    ds = doc_bai(slug_en)
     loi_tong, dang = [], []
     for b in ds:
         if b.dang:
@@ -226,63 +304,92 @@ def build(out, preview):
     for fn in ('favicon.svg', 'favicon.ico', 'apple-touch-icon.png'):
         shutil.copy(os.path.join(GOC, 'assets', 'logo', fn), os.path.join(out, fn))
 
-    data = yaml.safe_load(open(os.path.join(GOC, 'data', 'mach.yaml'), encoding='utf-8'))
-    mach, nhom = data['mach'], data['nhom_nguoi_lon']
-    theo_id = {b.id: b for b in dang}
+    theo_id = {(b.lang, b.id): b for b in dang}
     da_co = set()
 
-    # Trang bài
+    def hai(key, t, d, b, cur=True, **kw):
+        """Ghi một trang ở cả hai ngôn ngữ. t, d, b là cặp (Việt, Anh)."""
+        vi_p, en_p = P[key] if isinstance(key, str) else key
+        trang(out, vi_p, t[0], d[0], b[0], 'vi', en_p, vi_p if cur else None, preview, **kw)
+        trang(out, en_p, t[1], d[1], b[1], 'en', vi_p, en_p if cur else None, preview, **kw)
+        da_co.update([vi_p, en_p])
+
+    # Trang bài. Nếu thân bài đã có tiêu đề "# ..." thì dùng luôn, không chèn tiêu đề và hộp mục tiêu lần nữa.
     for b in dang:
-        m = b.meta
-        muc_tieu = ''.join(f'<li>{e(str(x))}</li>' for x in (m.get('muc_tieu') or []))
-        nhan_thu = ('<span class="nhan can-kiem-chung">chưa dạy thử</span>' if m.get('chua_day_thu', True)
-                    else '<span class="nhan xac-nhan">đã dạy thử</span>')
-        dau = (f'<div class="lesson-meta"><span>{e(str(m.get("phut", 20)))} phút</span>'
-               f'<span>{e(str(m.get("tuoi", "")))} tuổi</span><span>Kiểm tra: {e(str(m.get("kiem_ngay", "")))}</span>'
-               f'<span>Tác giả: Peter Tran</span></div>'
-               f'<div class="print-row"><button class="btn btn-in" type="button" data-in>In 1 trang A4</button> {nhan_thu}</div>'
-               + (f'<div class="box"><p><strong>Con làm được:</strong></p><ul>{muc_tieu}</ul></div>' if muc_tieu else ''))
-        body = f'<article class="lesson"><h1>{e(b.title)}</h1>{dau}{md_html(b.md)}</article>'
-        trang(out, b.url, b.title, str(m.get('mo_ta', b.title)), body, preview=preview, nhap=not b.dang)
+        m, en = b.meta, b.lang == 'en'
+        gm = (b.cap.meta if en and b.cap else m)
+        chua = gm.get('chua_day_thu', True)
+        nhan_thu = (f'<span class="nhan can-kiem-chung">{"not yet tried at home" if en else "chưa dạy thử"}</span>' if chua
+                    else f'<span class="nhan xac-nhan">{"tried at home" if en else "đã dạy thử"}</span>')
+        nut = (f'<div class="print-row"><button class="btn btn-in" type="button" data-in>'
+               f'{"Print on 1 A4 page" if en else "In 1 trang A4"}</button> {nhan_thu}</div>')
+        if b.md.startswith('# '):
+            body = f'<article class="lesson">{nut}{md_html(b.md)}</article>'
+        else:
+            muc_tieu = ''.join(f'<li>{e(str(x))}</li>' for x in (m.get('muc_tieu') or []))
+            dau = (f'<div class="lesson-meta"><span>{e(str(gm.get("phut", 20)))} {"minutes" if en else "phút"}</span>'
+                   f'<span>{"Ages" if en else "Tuổi"} {e(str(gm.get("tuoi", "")))}</span>'
+                   f'<span>{"Author" if en else "Tác giả"}: Peter Tran</span></div>' + nut
+                   + (f'<div class="box"><p><strong>{"Your child can:" if en else "Con làm được:"}</strong></p>'
+                      f'<ul>{muc_tieu}</ul></div>' if muc_tieu else ''))
+            body = f'<article class="lesson"><h1>{e(b.title)}</h1>{dau}{md_html(b.md)}</article>'
+        alt = b.cap.url if b.cap and b.cap in dang else None
+        trang(out, b.url, b.title, str(m.get('mo_ta', b.title)), body, b.lang, alt, preview=preview, nhap=not b.dang)
         da_co.add(b.url)
 
     # Trang mạch
     for mc in mach:
-        s = (f'<p class="eyebrow"><a href="/hoc-cung-con/">Học cùng con</a> · Bậc {e(mc["bac"])}</p>'
-             f'<h1>{e(mc["ten"])}</h1><p class="lead">{e(mc["gioi_thieu"])}</p>')
-        if mc.get('nhay_cam'):
-            s += ('<div class="box"><p>Mạch này đang soạn. Mỗi bài được đọc duyệt riêng trước khi đăng.</p></div>')
-        else:
-            s += ('<p class="small muted">Danh sách dưới đây là <strong>dự kiến</strong> và có thể đổi. '
-                  'Bài có link là bài đã đăng.</p>')
-            for c in mc.get('cap', []):
-                items = ''
-                for x in c['bai']:
-                    b = theo_id.get(x['ma'])
-                    ten = f'<a href="{b.url}">{e(x["ten"])}</a>' if b else e(x['ten'])
-                    if b and not b.dang:
-                        ten += ' <span class="tag soon">nháp</span>'
-                    items += (f'<li><span class="ma">{e(x["ma"])}</span><span>{ten}'
-                              f'<span class="lam">Con làm được: {e(x["lam"])}</span></span></li>')
-                s += f'<h2 class="cap-h">{e(c["ten"])}</h2><ul class="ds-bai">{items}</ul>'
-        if mc['slug'] == 'toan':
-            s += ('<p class="small">Bài về tiền và đi chợ của trẻ: xem <a href="https://daynentang.com">daynentang.com</a>.</p>')
-        trang(out, f'/{mc["slug"]}/', mc['ten'], mc['mo_ta'], s, preview=preview)
-        da_co.add(f'/{mc["slug"]}/')
+        bodies = []
+        for en in (False, True):
+            def k(a, b_):
+                return b_ if en else a
+            s = (f'<p class="eyebrow"><a href="{P["hcc"][en]}">{k("Học cùng con", "Learn with your child")}</a> · '
+                 f'{k("Bậc", "Level")} {e(mc[k("bac", "bac_en")])}</p>'
+                 f'<h1>{e(mc[k("ten", "ten_en")])}</h1><p class="lead">{e(mc[k("gioi_thieu", "gioi_thieu_en")])}</p>')
+            if mc.get('nhay_cam'):
+                s += ('<div class="box"><p>' + k('Mạch này đang soạn. Mỗi bài được đọc duyệt riêng trước khi đăng.',
+                                                  'This strand is in preparation. Each lesson is reviewed on its own '
+                                                  'before it is published.') + '</p></div>')
+            else:
+                s += ('<p class="small muted">' + k('Danh sách dưới đây là <strong>dự kiến</strong> và có thể đổi. '
+                                                   'Bài có link là bài đã đăng.',
+                                                   'The list below is <strong>planned</strong> and may change. '
+                                                   'Linked titles are published.') + '</p>')
+                for c in mc.get('cap', []):
+                    items = ''
+                    for ma, t_vi, l_vi, t_en, l_en in c['bai']:
+                        bb = theo_id.get(('en' if en else 'vi', ma))
+                        t = e(t_en if en else t_vi)
+                        ten = f'<a href="{bb.url}">{t}</a>' if bb else t
+                        if bb and not bb.dang:
+                            ten += f' <span class="tag soon">{k("nháp", "draft")}</span>'
+                        items += (f'<li><span class="ma">{e(ma)}</span><span>{ten}<span class="lam">'
+                                  f'{k("Con làm được", "Your child can")}: {e(l_en if en else l_vi)}</span></span></li>')
+                    s += f'<h2 class="cap-h">{e(c[k("ten", "ten_en")])}</h2><ul class="ds-bai">{items}</ul>'
+            if mc['slug'] == 'toan':
+                s += ('<p class="small">' + k('Bài về tiền và đi chợ của trẻ: xem', 'For lessons on money and shopping, see')
+                      + ' <a href="https://daynentang.com">daynentang.com</a>.</p>')
+            bodies.append(s)
+        hai((murl(mc, False), murl(mc, True)), (mc['ten'], mc['ten_en']), (mc['mo_ta'], mc['mo_ta_en']),
+            bodies, cur=False)
 
-    dem = {mc['slug']: sum(1 for b in dang if b.mach == mc['slug'] and b.dang) for mc in mach}
-    luoi = '<div class="mach">' + ''.join(the_mach(mc, dem[mc['slug']]) for mc in mach) + '</div>'
+    dem = {mc['slug']: sum(1 for b in dang if b.mach == mc['slug'] and b.dang and b.lang == 'vi') for mc in mach}
+
+    def luoi(en):
+        return '<div class="mach">' + ''.join(the_mach(mc, dem[mc['slug']], en) for mc in mach) + '</div>'
 
     # Trang chủ
-    chu = (
+    chu_vi = (
         '<section class="band hero-cay"><div class="rong"><div>'
-        '<p class="eyebrow">Miễn phí · không màn hình · 20 phút</p><h1>Học sâu, học rộng</h1>'
+        '<p class="eyebrow">Tự học miễn phí · song ngữ</p><h1>Học sâu, học rộng</h1>'
         '<p class="lead">Mỗi tuần vài buổi 20 phút. Bố mẹ cầm một trang giấy là dạy được. '
         'Con hiểu sâu một ý, rồi nối được nó với thế giới rộng hơn.</p>'
-        '<div class="cta"><a class="btn primary" href="/hoc-cung-con/">Học cùng con</a>'
-        '<a class="btn" href="/cach-hoc-cach-nghi/">Cách học, cách nghĩ</a></div></div>'
-        + hinh_cay(mach) + '</div></section>'
-        '<section class="band"><div class="rong"><h2>Năm mạch học cùng con</h2>' + luoi +
+        f'<div class="cta"><a class="btn primary" href="{P["hcc"][0]}">Học cùng con</a>'
+        f'<a class="btn" href="{P["chcn"][0]}">Cách học, cách nghĩ</a></div></div>'
+        '<img class="hero-logo" src="/assets/logo/hocsauhocrong-logo.svg" alt="Logo Học sâu, học rộng" width="280" height="300">'
+        '</div></section>'
+        '<section class="band dai-cay"><div class="rong">' + hinh_cay(mach, False) + '</div></section>'
+        '<section class="band"><div class="rong"><h2>Năm mạch học cùng con</h2>' + luoi(False) +
         '<div class="two"><div class="card"><h3>Một bài trông thế nào?</h3><ul class="small">'
         '<li>Vừa một trang A4, 20–25 phút, có bản rút gọn 10 phút.</li>'
         '<li>Một mục tiêu đo được: con làm được gì sau buổi học.</li>'
@@ -294,69 +401,133 @@ def build(out, preview):
         '</ul></div></div>'
         '<p class="small muted">Bài đang được viết theo từng đợt và dạy thử trong gia đình trước khi đăng.</p>'
         '</div></section>')
-    trang(out, '/', 'Học sâu, học rộng – hocsauhocrong.com',
-          'Bài học cùng con 20 phút, không màn hình: Toán, Khoa học, Hỏi nguồn, Đọc và P4C, Công dân nhỏ. '
-          'Và cách học, cách nghĩ cho người lớn. Miễn phí.', chu, '/', preview, toan=True)
-    da_co.add('/')
+    chu_en = (
+        '<section class="band hero-cay"><div class="rong"><div>'
+        '<p class="eyebrow">Free self-study · bilingual</p><h1>Learn Deep, Learn Wide</h1>'
+        '<p class="lead">A few 20-minute sessions a week. One printed page is all a parent needs. '
+        'Your child understands one idea deeply, then links it to the wider world.</p>'
+        f'<div class="cta"><a class="btn primary" href="{P["hcc"][1]}">Learn with your child</a>'
+        f'<a class="btn" href="{P["chcn"][1]}">How to learn</a></div></div>'
+        '<img class="hero-logo" src="/assets/logo/hocsauhocrong-logo.svg" alt="Học sâu, học rộng logo" width="280" height="300">'
+        '</div></section>'
+        '<section class="band dai-cay"><div class="rong">' + hinh_cay(mach, True) + '</div></section>'
+        '<section class="band"><div class="rong"><h2>Five strands to learn with your child</h2>' + luoi(True) +
+        '<div class="two"><div class="card"><h3>What does a lesson look like?</h3><ul class="small">'
+        '<li>Fits on one A4 page, 20–25 minutes, with a 10-minute short version.</li>'
+        '<li>One measurable goal: what your child can do after the session.</li>'
+        '<li>Questions for your child, with sample answers for parents.</li>'
+        '<li>Materials you already have at home, with a Safety box.</li></ul></div>'
+        '<div class="card"><h3>What this site does not do</h3><ul class="small">'
+        '<li>It does not re-teach class lessons or solve textbook exercises.</li>'
+        '<li>It does not promise higher marks.</li><li>No accounts, ads, cookies, tracking or reward points.</li>'
+        '</ul></div></div>'
+        '<p class="small muted">Lessons are written in small batches and tried at home before publishing. '
+        'The site is written for Vietnamese families; the Vietnamese version is the original.</p>'
+        '</div></section>')
+    hai('home', ('Học sâu, học rộng – hocsauhocrong.com', 'Learn Deep, Learn Wide – hocsauhocrong.com'),
+        ('Bài học cùng con 20 phút, không màn hình: Toán, Khoa học, Hỏi nguồn, Đọc và P4C, Công dân nhỏ. '
+         'Và cách học, cách nghĩ cho người lớn. Miễn phí.',
+         'Free 20-minute, screen-free lessons to do with your child: maths, science, asking about sources, '
+         'reading and P4C, young citizens. Plus ways of learning and thinking for adults.'),
+        (chu_vi, chu_en), toan=True)
 
-    trang(out, '/hoc-cung-con/', 'Học cùng con', 'Năm mạch học cùng con, mỗi bài 20 phút, không màn hình.',
-          '<h1>Học cùng con</h1><p class="lead">Dành cho bố mẹ dạy con 6–18 tuổi tại nhà. Mỗi bài 20 phút, '
-          'in vừa một trang A4. Bài bổ trợ cho trường, không thay bài trên lớp.</p>' + luoi +
-          '<h2>Bậc tuổi</h2><div class="table-wrap"><table><thead><tr><th>Bậc</th><th>Tuổi</th><th>Lớp</th></tr>'
-          '</thead><tbody><tr><td>A</td><td>2–5</td><td>Mầm non</td></tr><tr><td>B</td><td>6–8</td><td>1–3</td></tr>'
-          '<tr><td>C</td><td>9–11</td><td>4–5</td></tr><tr><td>D</td><td>12–15</td><td>6–9</td></tr>'
-          '<tr><td>E</td><td>16–18</td><td>10–12</td></tr></tbody></table></div>'
-          '<h2>Chủ đề ở trang anh em</h2><ul><li>Tiền, thói quen, giá trị: <a href="https://daynentang.com">daynentang.com</a></li>'
-          '<li>Ăn uống, vận động, giấc ngủ: <a href="https://anuongvandong.com">anuongvandong.com</a></li>'
-          '<li>Tiếng Anh: <a href="https://tienganhcanban.com">tienganhcanban.com</a></li></ul>',
-          '/hoc-cung-con/', preview)
-    da_co.add('/hoc-cung-con/')
+    def bac(en):
+        rows = (('A', '2–5', 'Preschool' if en else 'Mầm non'), ('B', '6–8', '1–3'), ('C', '9–11', '4–5'),
+                ('D', '12–15', '6–9'), ('E', '16–18', '10–12'))
+        hd = '<th>Level</th><th>Ages</th><th>Grades</th>' if en else '<th>Bậc</th><th>Tuổi</th><th>Lớp</th>'
+        return ('<div class="table-wrap"><table><thead><tr>' + hd + '</tr></thead><tbody>'
+                + ''.join(f'<tr><td>{a}</td><td>{b_}</td><td>{c}</td></tr>' for a, b_, c in rows)
+                + '</tbody></table></div>')
+    hai('hcc', ('Học cùng con', 'Learn with your child'),
+        ('Năm mạch học cùng con, mỗi bài 20 phút, không màn hình.',
+         'Five strands to learn with your child, 20 minutes each, screen-free.'),
+        ('<h1>Học cùng con</h1><p class="lead">Dành cho bố mẹ dạy con 6–18 tuổi tại nhà. Mỗi bài 20 phút, '
+         'in vừa một trang A4. Bài bổ trợ cho trường, không thay bài trên lớp.</p>' + luoi(False) +
+         '<h2>Bậc tuổi</h2>' + bac(False) +
+         '<h2>Chủ đề ở trang anh em</h2><ul><li>Tiền, thói quen, giá trị: <a href="https://daynentang.com">daynentang.com</a></li>'
+         '<li>Ăn uống, vận động, giấc ngủ: <a href="https://anuongvandong.com">anuongvandong.com</a></li>'
+         '<li>Tiếng Anh: <a href="https://tienganhcanban.com">tienganhcanban.com</a></li></ul>',
+         '<h1>Learn with your child</h1><p class="lead">For parents teaching children aged 6–18 at home. Each lesson '
+         'takes 20 minutes and fits on one A4 page. It supports school; it does not replace class lessons.</p>'
+         + luoi(True) + '<h2>Age levels</h2>' + bac(True) +
+         '<p class="small muted">Grades follow the Vietnamese school system.</p>'
+         '<h2>Topics on sister sites</h2><ul><li>Money, habits, values: <a href="https://daynentang.com">daynentang.com</a></li>'
+         '<li>Eating, movement, sleep: <a href="https://anuongvandong.com">anuongvandong.com</a></li>'
+         '<li>English: <a href="https://tienganhcanban.com">tienganhcanban.com</a></li></ul>'))
 
-    the_nhom = ''.join(f'<div class="card"><h3>{e(n["ten"])}</h3><p class="small">{e(n["y"])}</p>'
-                       f'<span class="tag soon">Đang nghiên cứu</span></div>' for n in nhom)
-    trang(out, '/cach-hoc-cach-nghi/', 'Cách học, cách nghĩ',
-          'Cách học sâu, học rộng, ghi chú và tự học suốt đời cho người lớn và học sinh lớn.',
-          '<h1>Cách học, cách nghĩ</h1><p class="lead">Cho người lớn và học sinh từ lớp 10. Bố mẹ học cách hỏi, '
-          'cách nhớ, rồi dùng chính cách đó khi học cùng con.</p><div class="grid">' + the_nhom + '</div>'
-          '<p class="small muted">Các ý trên là hướng dự kiến. Phần này sẽ có bài sau khi nghiên cứu xong.</p>',
-          '/cach-hoc-cach-nghi/', preview)
-    da_co.add('/cach-hoc-cach-nghi/')
+    def the_nhom(en):
+        return ''.join(f'<div class="card"><h3>{e(n["ten_en" if en else "ten"])}</h3>'
+                       f'<p class="small">{e(n["y_en" if en else "y"])}</p>'
+                       f'<span class="tag soon">{"Being researched" if en else "Đang nghiên cứu"}</span></div>'
+                       for n in nhom)
+    hai('chcn', ('Cách học, cách nghĩ', 'How to learn, how to think'),
+        ('Cách học sâu, học rộng, ghi chú và tự học suốt đời cho người lớn và học sinh lớn.',
+         'Learning deep and wide, note-taking and lifelong self-study for adults and older students.'),
+        ('<h1>Cách học, cách nghĩ</h1><p class="lead">Cho người lớn và học sinh từ lớp 10. Bố mẹ học cách hỏi, '
+         'cách nhớ, rồi dùng chính cách đó khi học cùng con.</p><div class="grid">' + the_nhom(False) + '</div>'
+         '<p class="small muted">Các ý trên là hướng dự kiến. Phần này sẽ có bài sau khi nghiên cứu xong.</p>',
+         '<h1>How to learn, how to think</h1><p class="lead">For adults and students from grade 10. Parents learn how '
+         'to ask and how to remember, then use the same methods when learning with their children.</p>'
+         '<div class="grid">' + the_nhom(True) + '</div>'
+         '<p class="small muted">These are planned directions. Articles will follow once the research is done.</p>'))
 
-    trang(out, '/gioi-thieu/', 'Giới thiệu', 'Học sâu, học rộng là gì, ai viết, viết thế nào.',
-          '<h1>Giới thiệu</h1><p class="lead">Học sâu, học rộng là trang tự học miễn phí của Peter Tran, '
-          'cùng nhóm với daynentang.com.</p><h2>Hai phần</h2><ul>'
-          '<li><strong>Học cùng con</strong>: bài 20 phút để bố mẹ dạy con ở nhà. Làm trước.</li>'
-          '<li><strong>Cách học, cách nghĩ</strong>: cho người lớn và học sinh lớn. Làm sau.</li></ul>'
-          '<h2>Cách viết</h2><ul><li>Viết từng đợt 4 bài, dạy thử trong gia đình, sửa rồi mới viết tiếp. '
-          'Bài chưa dạy thử ghi rõ "chưa dạy thử".</li>'
-          '<li>Không bịa số liệu, nghiên cứu hay đường link. Thông tin trong bài có nhãn: Đã xác nhận (kèm nguồn), '
-          'Suy luận.</li><li>Dùng đúng thuật ngữ sách giáo khoa; chỗ chưa đối chiếu không được đăng.</li>'
-          '<li>An toàn trước: không điện lưới, pin lithium, nước sôi, lửa, hoá chất tẩy rửa.</li></ul>'
-          '<h2>Có dùng AI</h2><p>Bài được soạn với sự hỗ trợ của công cụ AI. Peter Tran đọc duyệt và chịu trách nhiệm '
-          'nội dung.</p>', '/gioi-thieu/', preview)
-    da_co.add('/gioi-thieu/')
+    hai('gt', ('Giới thiệu', 'About'), ('Học sâu, học rộng là gì, ai viết, viết thế nào.',
+                                        'What Learn Deep, Learn Wide is, who writes it and how.'),
+        ('<h1>Giới thiệu</h1><p class="lead">Học sâu, học rộng là trang tự học miễn phí của Peter Tran, '
+         'cùng nhóm với daynentang.com.</p><h2>Hai phần</h2><ul>'
+         '<li><strong>Học cùng con</strong>: bài 20 phút để bố mẹ dạy con ở nhà. Làm trước.</li>'
+         '<li><strong>Cách học, cách nghĩ</strong>: cho người lớn và học sinh lớn. Làm sau.</li></ul>'
+         '<h2>Cách viết</h2><ul><li>Viết từng đợt 4 bài, dạy thử trong gia đình, sửa rồi mới viết tiếp. '
+         'Bài chưa dạy thử ghi rõ "chưa dạy thử".</li>'
+         '<li>Không bịa số liệu, nghiên cứu hay đường link. Thông tin trong bài có nhãn: Đã xác nhận (kèm nguồn), '
+         'Suy luận.</li><li>Dùng đúng thuật ngữ sách giáo khoa; chỗ chưa đối chiếu không được đăng.</li>'
+         '<li>An toàn trước: không điện lưới, pin lithium, nước sôi, lửa, hoá chất tẩy rửa.</li>'
+         '<li>Mỗi bài có bản tiếng Việt và tiếng Anh; bản tiếng Việt là bản gốc.</li></ul>'
+         '<h2>Có dùng AI</h2><p>Bài được soạn với sự hỗ trợ của công cụ AI. Peter Tran đọc duyệt và chịu trách nhiệm '
+         'nội dung.</p>',
+         '<h1>About</h1><p class="lead">Learn Deep, Learn Wide (Học sâu, học rộng) is a free self-study site by '
+         'Peter Tran, a sister site of daynentang.com.</p><h2>Two parts</h2><ul>'
+         '<li><strong>Learn with your child</strong>: 20-minute lessons for parents to do at home. Built first.</li>'
+         '<li><strong>How to learn, how to think</strong>: for adults and older students. Built later.</li></ul>'
+         '<h2>How lessons are written</h2><ul><li>Written in batches of 4, tried at home, revised, then the next '
+         'batch. Lessons not yet tried say so.</li>'
+         '<li>No made-up figures, studies or links. Claims carry labels: Verified (with source) or Inference.</li>'
+         '<li>Terms follow Vietnamese textbooks; anything not yet checked is not published.</li>'
+         '<li>Safety first: no mains electricity, lithium batteries, boiling water, flames or cleaning chemicals.</li>'
+         '<li>Every lesson has a Vietnamese and an English version; the Vietnamese version is the original.</li></ul>'
+         '<h2>Use of AI</h2><p>Lessons are drafted with the help of AI tools. Peter Tran reviews them and is '
+         'responsible for the content.</p>'))
 
-    trang(out, '/nguon-va-giay-phep/', 'Nguồn và giấy phép', 'Giấy phép nội dung và cách dùng lại bài.',
-          f'<h1>Nguồn và giấy phép</h1><p>Nội dung bài viết dùng giấy phép <a href="{GIAY_PHEP[1]}" '
-          f'rel="license noopener">{GIAY_PHEP[0]}</a>: được chia sẻ và chuyển thể, ghi tên Peter Tran và '
-          f'hocsauhocrong.com, không dùng vào mục đích thương mại, giữ cùng giấy phép.</p>'
-          f'<p>Logo và tên "Học sâu, học rộng" giữ mọi quyền. Phông chữ Baloo 2 và Be Vietnam Pro dùng giấy phép SIL OFL, '
-          f'tự host trên site.</p><p>Tài liệu của người khác chỉ được dịch hoặc chuyển thể khi giấy phép cho phép. '
-          f'Còn lại, bài chỉ dẫn link. Nguồn của từng bài ghi ở cuối bài.</p>'
-          f'<h2>Cho ứng dụng</h2><p>Danh sách bài đã đăng ở dạng máy đọc: <a href="/lessons.json">/lessons.json</a>.</p>',
-          None, preview)
-    da_co.add('/nguon-va-giay-phep/')
+    hai('ngp', ('Nguồn và giấy phép', 'Sources and license'),
+        ('Giấy phép nội dung và cách dùng lại bài.', 'Content license and how to reuse lessons.'),
+        (f'<h1>Nguồn và giấy phép</h1><p>Nội dung bài viết dùng giấy phép <a href="{GIAY_PHEP[1]}" '
+         f'rel="license noopener">{GIAY_PHEP[0]}</a>: được chia sẻ và chuyển thể, ghi tên Peter Tran và '
+         f'hocsauhocrong.com, không dùng vào mục đích thương mại, giữ cùng giấy phép.</p>'
+         f'<p>Logo và tên "Học sâu, học rộng" giữ mọi quyền. Phông chữ Baloo 2 và Be Vietnam Pro dùng giấy phép SIL OFL, '
+         f'tự host trên site.</p><p>Tài liệu của người khác chỉ được dịch hoặc chuyển thể khi giấy phép cho phép. '
+         f'Còn lại, bài chỉ dẫn link. Nguồn của từng bài ghi ở cuối bài.</p>'
+         f'<h2>Cho ứng dụng</h2><p>Danh sách bài đã đăng ở dạng máy đọc: <a href="/lessons.json">/lessons.json</a>.</p>',
+         f'<h1>Sources and license</h1><p>Lesson content is licensed under <a href="{GIAY_PHEP[1]}" '
+         f'rel="license noopener">{GIAY_PHEP[0]}</a>: you may share and adapt it, credit Peter Tran and '
+         f'hocsauhocrong.com, not use it commercially, and keep the same license.</p>'
+         f'<p>The logo and the name "Học sâu, học rộng" are all rights reserved. The Baloo 2 and Be Vietnam Pro fonts '
+         f'are under the SIL OFL and self-hosted.</p><p>Other people\'s material is translated or adapted only when '
+         f'its license allows. Otherwise lessons only link to it. Each lesson lists its sources at the end.</p>'
+         f'<h2>For apps</h2><p>Machine-readable list of published lessons: <a href="/lessons.json">/lessons.json</a>.</p>'),
+        cur=False)
 
-    trang(out, '/rieng-tu/', 'Quyền riêng tư', 'Site không thu thập dữ liệu.',
-          '<h1>Quyền riêng tư</h1><p>Site không có tài khoản, không cookie, không quảng cáo, không công cụ theo dõi, '
-          'không bình luận. Site không thu dữ liệu nào của bạn.</p><p>Site chạy trên Cloudflare Pages. Như mọi máy chủ '
-          'web, Cloudflare có thể ghi nhật ký kỹ thuật (địa chỉ IP, thời điểm) để vận hành và chống tấn công.</p>',
-          None, preview)
-    da_co.add('/rieng-tu/')
+    hai('rt', ('Quyền riêng tư', 'Privacy'), ('Site không thu thập dữ liệu.', 'This site collects no data.'),
+        ('<h1>Quyền riêng tư</h1><p>Site không có tài khoản, không cookie, không quảng cáo, không công cụ theo dõi, '
+         'không bình luận. Site không thu dữ liệu nào của bạn.</p><p>Site chạy trên Cloudflare Pages. Như mọi máy chủ '
+         'web, Cloudflare có thể ghi nhật ký kỹ thuật (địa chỉ IP, thời điểm) để vận hành và chống tấn công.</p>',
+         '<h1>Privacy</h1><p>No accounts, cookies, ads, tracking tools or comments. The site collects none of your '
+         'data.</p><p>The site runs on Cloudflare Pages. Like any web server, Cloudflare may keep technical logs '
+         '(IP address, time) to operate the service and block attacks.</p>'), cur=False)
 
-    trang(out, '/404.html', 'Không tìm thấy trang', 'Trang không tồn tại.',
+    trang(out, '/404.html', 'Không tìm thấy trang / Page not found', 'Trang không tồn tại.',
           '<h1>Không tìm thấy trang</h1><p>Trang này không có hoặc đã đổi địa chỉ.</p>'
-          '<p><a class="btn primary" href="/">Về trang chủ</a></p>', None, preview)
+          '<p><a class="btn primary" href="/">Về trang chủ</a></p><h2 lang="en">Page not found</h2>'
+          '<p lang="en"><a class="btn" href="/en/">English home page</a></p>', 'vi', None, None, preview)
 
     with open(os.path.join(out, '_headers'), 'w', encoding='utf-8') as f:
         f.write(HEADERS + ('  X-Robots-Tag: noindex, nofollow\n' if preview else ''))
@@ -372,16 +543,19 @@ def build(out, preview):
 
 
 def ghi_lessons_json(out, dang):
-    """Định dạng chung v1 (file 06 mục D). Chỉ bài đã đăng; không xuất bài nhạy cảm chưa duyệt."""
+    """Định dạng chung v1 (file 06 mục D). Chỉ bài tiếng Việt đã đăng; không xuất bài nhạy cảm chưa duyệt."""
     bai = []
     for b in sorted(dang, key=lambda x: (x.mach or '', x.meta.get('thu_tu', 999), x.id)):
-        if not b.dang:
+        if not b.dang or b.lang != 'vi':
             continue
         m = b.meta
-        bai.append(dict(id=f'{m["khoa"]}/{b.id}', khoa=m['khoa'], cap=m.get('cap'), tieu_de=b.title,
-                        mo_ta=str(m.get('mo_ta', '')), muc_tieu=[str(x) for x in m.get('muc_tieu', [])],
-                        tuoi=str(m.get('tuoi', '')), phut=m.get('phut'), url=SITE + b.url,
-                        chua_day_thu=bool(m.get('chua_day_thu', True))))
+        x = dict(id=f'{m["khoa"]}/{b.id}', khoa=m['khoa'], cap=m.get('cap'), tieu_de=b.title,
+                 mo_ta=str(m.get('mo_ta', '')), muc_tieu=[str(v) for v in m.get('muc_tieu', [])],
+                 tuoi=str(m.get('tuoi', '')), phut=m.get('phut'), url=SITE + b.url,
+                 chua_day_thu=bool(m.get('chua_day_thu', True)))
+        if b.cap and b.cap.dang:
+            x['url_en'] = SITE + b.cap.url
+        bai.append(x)
     d = dict(phien_ban='v1', site=TEN, giay_phep=GIAY_PHEP[0], so_bai=len(bai), bai=bai)
     with open(os.path.join(out, 'lessons.json'), 'w', encoding='utf-8') as f:
         json.dump(d, f, ensure_ascii=False, indent=1)

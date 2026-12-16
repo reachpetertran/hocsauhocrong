@@ -1,114 +1,169 @@
-# Các mạch của phần "Học cùng con". Nguồn: file 03-khung-noi-dung (16/12/2026), khung đang chờ Peter duyệt.
-# Danh sách bài là DỰ KIẾN. Bài chỉ có link khi đã có file content/bai/<ma>.md với trang_thai: da_dang.
+# Các mạch của phần "Học cùng con" (song ngữ). Nguồn: file 03-khung-noi-dung (16/12/2026).
+# Danh sách bài là DỰ KIẾN. Bài chỉ có link khi đã có file content/bai/<ma>.md (và content/en/<ma>.md) với trang_thai: da_dang.
 # nhay_cam: true  -> trang mạch KHÔNG liệt kê tên bài dự kiến; bài chỉ đăng sau khi Peter duyệt từng bài.
+# Mỗi bài: [mã, tên Việt, con làm được (Việt), tên Anh, con làm được (Anh)]
 
 mach:
   - slug: toan
+    slug_en: math
     lop: m-toan
     ten: Toán
+    ten_en: Maths
     bac: "B (6–8 tuổi, lớp 1–3)"
+    bac_en: "B (ages 6–8, grades 1–3)"
     mo_ta: Đo, nhóm bằng nhau, phần bằng nhau. Đồ thật trước, vẽ sau, rồi mới viết số.
+    mo_ta_en: Measuring, equal groups, equal parts. Real objects first, then drawings, then numbers.
     gioi_thieu: >-
       Mười hai bài chia ba cấp. Mỗi bài bắt đầu bằng một câu hỏi về đồ vật trong nhà.
       Con đoán trước, làm bằng tay, rồi nói lý do. Bài bổ trợ, không dạy lại bài trên lớp,
       không giải bài tập trong sách giáo khoa.
+    gioi_thieu_en: >-
+      Twelve lessons in three levels. Each starts with a question about something at home.
+      Your child guesses first, works it out by hand, then explains why. The lessons support
+      school work; they do not re-teach class lessons or solve textbook exercises.
     cap:
       - ten: "Cấp 1 · Đo và ước lượng"
+        ten_en: "Level 1 · Measuring and estimating"
         bai:
-          - {ma: toan-01, ten: "Cái bàn dài bao nhiêu gang tay?", lam: "Đo 3 vật, nói vì sao số của mẹ và con khác nhau"}
-          - {ma: toan-02, ten: "Vì sao người ta cần cái thước?", lam: "Đo bằng cm, lệch dưới 1 cm ở 4/5 vật"}
-          - {ma: toan-03, ten: "1 lít to cỡ nào?", lam: "Đoán trước, đong sau, lệch không quá 1 cốc"}
-          - {ma: toan-04, ten: "Nặng hơn hay nhẹ hơn 1 kg?", lam: "Đoán rồi cân, xếp đúng 5 vật"}
+          - [toan-01, "Cái bàn dài bao nhiêu gang tay?", "Đo 3 vật, nói vì sao số của mẹ và con khác nhau", "How many hand-spans long is the table?", "Measure 3 things and say why mum's number and mine differ"]
+          - [toan-02, "Vì sao người ta cần cái thước?", "Đo bằng cm, lệch dưới 1 cm ở 4/5 vật", "Why do people need a ruler?", "Measure in cm, within 1 cm on 4 of 5 objects"]
+          - [toan-03, "1 lít to cỡ nào?", "Đoán trước, đong sau, lệch không quá 1 cốc", "How big is 1 litre?", "Guess, then pour; off by no more than 1 cup"]
+          - [toan-04, "Nặng hơn hay nhẹ hơn 1 kg?", "Đoán rồi cân, xếp đúng 5 vật", "Heavier or lighter than 1 kg?", "Guess, then weigh; order 5 objects correctly"]
       - ten: "Cấp 2 · Nhóm bằng nhau"
+        ten_en: "Level 2 · Equal groups"
         bai:
-          - {ma: toan-05, ten: "Đếm khay kẹo thế nào cho nhanh?", lam: "Xếp hàng và cột, viết phép nhân"}
-          - {ma: toan-06, ten: "Chia đều 12 cái bánh cho 3 người?", lam: "Chia đều, viết phép chia, đúng 4/5 lần"}
-          - {ma: toan-07, ten: "Chợ nhà mình: nhiều hơn bao nhiêu?", lam: "Giải bài so sánh 2 bước từ bảng"}
+          - [toan-05, "Đếm khay kẹo thế nào cho nhanh?", "Xếp hàng và cột, viết phép nhân", "How can we count a tray of sweets quickly?", "Arrange in rows and columns, write a multiplication"]
+          - [toan-06, "Chia đều 12 cái bánh cho 3 người?", "Chia đều, viết phép chia, đúng 4/5 lần", "Sharing 12 cakes among 3 people?", "Share fairly and write a division, right 4 times out of 5"]
+          - [toan-07, "Chợ nhà mình: nhiều hơn bao nhiêu?", "Giải bài so sánh 2 bước từ bảng", "Our market: how many more?", "Solve a two-step comparison from a table"]
       - ten: "Cấp 3 · Phần bằng nhau"
+        ten_en: "Level 3 · Equal parts"
         bai:
-          - {ma: toan-08, ten: "Thế nào là \"một nửa\" thật?", lam: "Nói được: hai phần không bằng nhau thì không phải 1/2"}
-          - {ma: toan-09, ten: "Gấp giấy thành 4 phần bằng nhau có mấy cách?", lam: "Làm 2 cách, gọi tên 1/4"}
-          - {ma: toan-10, ten: "1/2 nằm ở đâu từ cửa đến bàn?", lam: "Đánh dấu 1/2, 1/4, 3/4 trên dây"}
-          - {ma: toan-11, ten: "1/3 hay 1/4 của cùng một cái bánh lớn hơn?", lam: "Giải thích bằng hình"}
-          - {ma: toan-12, ten: "15 phút là mấy phần của 1 giờ?", lam: "Nối 15, 30, 45 phút với 1/4, 1/2, 3/4"}
+          - [toan-08, "Thế nào là \"một nửa\" thật?", "Nói được: hai phần không bằng nhau thì không phải 1/2", "What is a real \"half\"?", "Say why two unequal parts are not halves"]
+          - [toan-09, "Gấp giấy thành 4 phần bằng nhau có mấy cách?", "Làm 2 cách, gọi tên 1/4", "How many ways can you fold paper into 4 equal parts?", "Find 2 ways and name 1/4"]
+          - [toan-10, "1/2 nằm ở đâu từ cửa đến bàn?", "Đánh dấu 1/2, 1/4, 3/4 trên dây", "Where is 1/2 between the door and the table?", "Mark 1/2, 1/4 and 3/4 on a string"]
+          - [toan-11, "1/3 hay 1/4 của cùng một cái bánh lớn hơn?", "Giải thích bằng hình", "Which is bigger: 1/3 or 1/4 of the same cake?", "Explain with a drawing"]
+          - [toan-12, "15 phút là mấy phần của 1 giờ?", "Nối 15, 30, 45 phút với 1/4, 1/2, 3/4", "What part of an hour is 15 minutes?", "Match 15, 30, 45 minutes to 1/4, 1/2, 3/4"]
 
   - slug: khoa-hoc
+    slug_en: science
     lop: m-kh
     ten: Khoa học
+    ten_en: Science
     bac: "C (9–11 tuổi, lớp 4–5)"
+    bac_en: "C (ages 9–11, grades 4–5)"
     mo_ta: Đoán, thử, ghi lại, tự sửa điều mình đoán sai. Thí nghiệm an toàn tại nhà.
+    mo_ta_en: Predict, test, record, and fix your own wrong guesses. Safe experiments at home.
     gioi_thieu: >-
       Mười hai bài về chất, lực, điện, cơ thể và sự sống. Mỗi bài chỉ đổi một yếu tố,
       có bảng ghi kết quả và mục An toàn. Không điện lưới, pin lithium, nước sôi, lửa
       hay hoá chất tẩy rửa.
+    gioi_thieu_en: >-
+      Twelve lessons on materials, forces, electricity, the body and living things. Each changes
+      only one thing at a time, with a results table and a Safety box. No mains electricity,
+      lithium batteries, boiling water, flames or cleaning chemicals.
     cap:
       - ten: "Chất và lực"
+        ten_en: "Materials and forces"
         bai:
-          - {ma: kh-01, ten: "Đường biến đi đâu khi hoà vào nước?", lam: "Cân trước và sau, nói \"không mất, mà tan\""}
-          - {ma: kh-02, ten: "Cái gì tan, cái gì không, vì sao khó đoán?", lam: "Dự đoán, thử, phân loại 6 chất"}
-          - {ma: kh-03, ten: "Nước đá tan nhanh hơn ở đâu?", lam: "So sánh, chỉ đổi 1 yếu tố"}
-          - {ma: kh-04, ten: "Vật nặng có rơi nhanh hơn không?", lam: "Thử và tự sửa điều mình đoán sai"}
-          - {ma: kh-05, ten: "Đẩy, kéo: ai thắng?", lam: "Vẽ mũi tên lực, nói về ma sát"}
-          - {ma: kh-06, ten: "Mặt nào trơn nhất?", lam: "Đo quãng trượt, lập bảng"}
+          - [kh-01, "Đường biến đi đâu khi hoà vào nước?", "Cân trước và sau, nói \"không mất, mà tan\"", "Where does sugar go when it dissolves?", "Weigh before and after; say \"not gone, dissolved\""]
+          - [kh-02, "Cái gì tan, cái gì không, vì sao khó đoán?", "Dự đoán, thử, phân loại 6 chất", "What dissolves and what doesn't, and why is it hard to guess?", "Predict, test and sort 6 substances"]
+          - [kh-03, "Nước đá tan nhanh hơn ở đâu?", "So sánh, chỉ đổi 1 yếu tố", "Where does ice melt faster?", "Compare, changing only one thing"]
+          - [kh-04, "Vật nặng có rơi nhanh hơn không?", "Thử và tự sửa điều mình đoán sai", "Do heavy things fall faster?", "Test it and correct your own wrong guess"]
+          - [kh-05, "Đẩy, kéo: ai thắng?", "Vẽ mũi tên lực, nói về ma sát", "Push or pull: who wins?", "Draw force arrows and talk about friction"]
+          - [kh-06, "Mặt nào trơn nhất?", "Đo quãng trượt, lập bảng", "Which surface is the most slippery?", "Measure sliding distance and make a table"]
       - ten: "Điện, cơ thể, sự sống"
+        ten_en: "Electricity, the body, living things"
         bai:
-          - {ma: kh-07, ten: "Làm đèn sáng cần mấy dây?", lam: "Lắp mạch kín, giải thích vòng khép kín"}
-          - {ma: kh-08, ten: "Cái gì cho điện đi qua?", lam: "Phân loại 8 vật"}
-          - {ma: kh-09, ten: "Tim đập bao nhiêu lần một phút?", lam: "Đo lúc nghỉ và sau khi nhảy"}
-          - {ma: kh-10, ten: "Phổi thổi ra được bao nhiêu hơi?", lam: "Đo 2 lần, so sánh"}
-          - {ma: kh-11, ten: "Hạt đậu cần gì để nảy mầm?", lam: "Thử 3 điều kiện, ghi nhật ký 7 ngày"}
-          - {ma: kh-12, ten: "Bánh mì để lâu có gì lạ?", lam: "Quan sát qua túi kín, ghi 5 ngày"}
+          - [kh-07, "Làm đèn sáng cần mấy dây?", "Lắp mạch kín, giải thích vòng khép kín", "How many wires does it take to light a bulb?", "Build a closed circuit and explain the loop"]
+          - [kh-08, "Cái gì cho điện đi qua?", "Phân loại 8 vật", "What lets electricity through?", "Sort 8 objects"]
+          - [kh-09, "Tim đập bao nhiêu lần một phút?", "Đo lúc nghỉ và sau khi nhảy", "How many times does your heart beat in a minute?", "Measure at rest and after jumping"]
+          - [kh-10, "Phổi thổi ra được bao nhiêu hơi?", "Đo 2 lần, so sánh", "How much air can your lungs blow out?", "Measure twice and compare"]
+          - [kh-11, "Hạt đậu cần gì để nảy mầm?", "Thử 3 điều kiện, ghi nhật ký 7 ngày", "What does a bean need to sprout?", "Test 3 conditions and keep a 7-day log"]
+          - [kh-12, "Bánh mì để lâu có gì lạ?", "Quan sát qua túi kín, ghi 5 ngày", "What happens to old bread?", "Observe through a sealed bag for 5 days"]
 
   - slug: hoi-nguon
+    slug_en: asking-sources
     lop: m-su
     ten: Hỏi nguồn
+    ten_en: Asking about sources
     bac: "C (9–11 tuổi, lớp 4–5)"
+    bac_en: "C (ages 9–11, grades 4–5)"
     mo_ta: "Lịch sử theo cách hỏi nguồn: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
+    mo_ta_en: "History by asking about sources: Who says so? What is the evidence? Who tells it differently?"
     nhay_cam: true
     gioi_thieu: >-
       Con tập đọc đồ vật, ảnh cũ và lời kể của người trong nhà như một nhà sử học nhỏ.
       Bậc C chỉ dùng tư liệu gia đình và đồ vật hằng ngày. Ba câu hỏi lặp lại ở mọi bài:
       Ai nói? Bằng chứng đâu? Còn ai kể khác?
+    gioi_thieu_en: >-
+      Children practise reading objects, old photos and family stories like a young historian.
+      Level C uses only family materials and everyday objects. Three questions repeat in every
+      lesson: Who says so? What is the evidence? Who tells it differently?
 
   - slug: doc-p4c
+    slug_en: reading-p4c
     lop: m-doc
     ten: Đọc và P4C
+    ten_en: Reading and P4C
     bac: "B–C (6–11 tuổi)"
+    bac_en: "B–C (ages 6–11)"
     mo_ta: Đọc to cùng nhau và hỏi những câu không có đáp án sẵn (Philosophy for Children).
+    mo_ta_en: Reading aloud together and asking questions with no ready-made answer (Philosophy for Children).
     gioi_thieu: >-
       Đọc to, nói về nhân vật, rồi cùng nhau nghĩ về một câu hỏi lớn. P4C không có đáp án đúng:
       giá trị nằm ở việc nghe nhau, nêu lý do và đổi ý khi có lý do tốt hơn.
+    gioi_thieu_en: >-
+      Read aloud, talk about the characters, then think together about a big question. P4C has no
+      right answer: the value lies in listening to each other, giving reasons and changing your mind
+      when there is a better reason.
     cap:
       - ten: "Đọc cùng con (viết mới)"
+        ten_en: "Reading together (new)"
         bai:
-          - {ma: doc-01, ten: "Đọc to cùng nhau: từ mới hôm nay", lam: "Dùng đúng 3 từ mới sau 1 tuần"}
-          - {ma: doc-02, ten: "Nhân vật nghĩ gì lúc này?", lam: "Nêu cảm xúc, chỉ dẫn chứng trong tranh"}
-          - {ma: doc-03, ten: "Kết truyện khác thì sao?", lam: "Kể kết khác, giữ đúng tính nhân vật"}
-          - {ma: doc-04, ten: "Nói dối để người khác vui có được không?", lam: "Nói \"con đồng ý / không đồng ý vì…\""}
-          - {ma: doc-05, ten: "Bạn bè là gì?", lam: "Phân biệt 2 trường hợp, có lý do"}
+          - [doc-01, "Đọc to cùng nhau: từ mới hôm nay", "Dùng đúng 3 từ mới sau 1 tuần", "Reading aloud together: today's new words", "Use 3 new words correctly after a week"]
+          - [doc-02, "Nhân vật nghĩ gì lúc này?", "Nêu cảm xúc, chỉ dẫn chứng trong tranh", "What is the character thinking now?", "Name a feeling and point to evidence in the picture"]
+          - [doc-03, "Kết truyện khác thì sao?", "Kể kết khác, giữ đúng tính nhân vật", "What if the story ended differently?", "Tell a new ending that stays true to the characters"]
+          - [doc-04, "Nói dối để người khác vui có được không?", "Nói \"con đồng ý / không đồng ý vì…\"", "Is it OK to lie to make someone happy?", "Say \"I agree / disagree because…\""]
+          - [doc-05, "Bạn bè là gì?", "Phân biệt 2 trường hợp, có lý do", "What is a friend?", "Tell two cases apart, with reasons"]
       - ten: "Buổi P4C chuyển từ app (đợt đầu)"
+        ten_en: "P4C sessions from the app (first batch)"
         bai:
-          - {ma: p1, ten: "Chiếc nhẫn tàng hình", lam: "Nêu ý kiến và một lý do"}
-          - {ma: p3, ten: "Công bằng là chia đều?", lam: "Nêu ý kiến và một lý do"}
-          - {ma: p5, ten: "Việc nhà là việc của ai?", lam: "Nêu ý kiến và một lý do"}
-          - {ma: p6, ten: "Làm sai có phải là người xấu?", lam: "Nêu ý kiến và một lý do"}
+          - [p1, "Chiếc nhẫn tàng hình", "Nêu ý kiến và một lý do", "The invisible ring", "Give an opinion and one reason"]
+          - [p3, "Công bằng là chia đều?", "Nêu ý kiến và một lý do", "Is fair the same as equal?", "Give an opinion and one reason"]
+          - [p5, "Việc nhà là việc của ai?", "Nêu ý kiến và một lý do", "Whose job is housework?", "Give an opinion and one reason"]
+          - [p6, "Làm sai có phải là người xấu?", "Nêu ý kiến và một lý do", "Does doing wrong make you a bad person?", "Give an opinion and one reason"]
 
   - slug: cong-dan
+    slug_en: young-citizens
     lop: m-cd
     ten: Công dân nhỏ
+    ten_en: Young citizens
     bac: "C (9–11 tuổi, lớp 4–5)"
+    bac_en: "C (ages 9–11, grades 4–5)"
     mo_ta: Luật chơi, nội quy, quyền và bổn phận, nhờ ai khi gặp chuyện.
+    mo_ta_en: Game rules, house rules, rights and duties, and who to ask for help.
     nhay_cam: true
     gioi_thieu: >-
       Bắt đầu từ luật chơi và luật trong nhà, rồi mới đến nội quy và quyền của trẻ em.
       Bài trích đúng văn bản pháp luật hiện hành, không bình luận.
+    gioi_thieu_en: >-
+      We start from game rules and house rules, then move to school rules and children's rights.
+      Lessons quote current Vietnamese law accurately, without commentary.
 
 nhom_nguoi_lon:
   - ten: Tư duy nền tảng, học sâu
+    ten_en: Core thinking, deep learning
     y: "Hiểu khác thuộc ở đâu? Tự kiểm tra thay vì đọc lại. Tách điều biết, điều đoán, điều chưa biết."
+    y_en: "How is understanding different from memorising? Test yourself instead of rereading. Separate what you know, what you guess and what you don't know yet."
   - ten: Liên ngành, học rộng
+    ten_en: Across subjects, learning wide
     y: "Một câu hỏi, ba môn trả lời. Mượn ý từ ngành khác mà không hiểu sai. Rộng đến đâu thì đủ?"
+    y_en: "One question, three subjects answer. Borrow ideas from other fields without getting them wrong. How wide is wide enough?"
   - ten: Ghi chú, tự học suốt đời
+    ten_en: Notes and lifelong self-study
     y: "Ghi chú bằng lời của mình. Ôn giãn cách bằng sổ giấy. Lịch tự học cho người bận."
+    y_en: "Take notes in your own words. Spaced review with a paper notebook. A self-study plan for busy people."
   - ten: Áp dụng vào đời sống
+    ten_en: Using it in daily life
     y: "Ra quyết định khi thiếu thông tin. Viết ra lý do trước, xem lại sau. Học cùng con 20 phút mỗi tối."
+    y_en: "Deciding with incomplete information. Write your reasons first, review later. Learning with your child 20 minutes an evening."

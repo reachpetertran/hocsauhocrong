@@ -2,7 +2,8 @@
 
 Website tự học miễn phí của **Peter Tran**: bài học cùng con 20 phút, không màn hình (Toán, Khoa học, Hỏi nguồn, Đọc và P4C, Công dân nhỏ) và phần "Cách học, cách nghĩ" cho người lớn.
 
-- Nội dung: CC BY-NC-SA 4.0. Logo và tên "Học sâu, học rộng": giữ mọi quyền.
+- Song ngữ: tiếng Việt ở `/`, tiếng Anh ở `/en/` (bản Việt là bản gốc). Bài Anh ở `content/en/<id>.md`.
+- Nội dung: CC BY-NC-SA 4.0 (Peter duyệt 16/12/2026). Logo và tên "Học sâu, học rộng": giữ mọi quyền.
 - Không cookie, không theo dõi, không quảng cáo, không tài khoản.
 
 ## Build

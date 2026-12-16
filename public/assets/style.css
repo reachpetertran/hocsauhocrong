@@ -263,8 +263,11 @@ main a,main li,main td,main th{overflow-wrap:anywhere}
 .hinh-lon figcaption{font-size:.9rem;color:var(--c-muted);margin:.4rem .2rem 0}
 
 /* ---------- hocsauhocrong (16/12/2026) ---------- */
-.hero-cay{background:var(--m2);border-bottom:var(--vien) solid var(--c-line)}
-.hero-cay .rong{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2rem;align-items:center}
+.hero-cay{background:var(--c-ground)}
+.hero-cay .rong{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem;align-items:center}
+.hero-logo{width:min(300px,70%);height:auto;margin:0 auto;display:block}
+.dai-cay{background:var(--m2);border-block:var(--vien) solid var(--c-line)}
+.dai-cay .cay{max-width:760px;margin:0 auto}
 .hero-cay h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05}
 @media (max-width:820px){.hero-cay .rong{grid-template-columns:minmax(0,1fr)}}
 .cay{margin:0;background:#fff;border:var(--vien) solid var(--navy-900);border-radius:var(--bo-lon);box-shadow:0 8px 0 var(--navy-900);padding:.6rem .6rem .8rem}
