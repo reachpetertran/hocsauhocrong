@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 36,
+ "so_bai": 48,
  "bai": [
   {
    "id": "toan-b/toan-01",
@@ -543,6 +543,186 @@
    "url": "https://hocsauhocrong.com/toan/toan-36/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-36/"
+  },
+  {
+   "id": "toan-c/toan-37",
+   "khoa": "toan-c",
+   "cap": 1,
+   "tieu_de": "Một bát gạo có bao nhiêu hạt?",
+   "mo_ta": "Đếm một thìa nhỏ, đếm số thìa đầy bát, rồi nhân để ước lượng một số rất lớn.",
+   "muc_tieu": [
+    "Ước lượng số hạt gạo trong một bát từ một thìa đã đếm, nói rõ 3 bước: đếm mẫu, đếm số mẫu, nhân"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-37/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-37/"
+  },
+  {
+   "id": "toan-c/toan-38",
+   "khoa": "toan-c",
+   "cap": 1,
+   "tieu_de": "Một mét vuông to cỡ nào?",
+   "mo_ta": "Dán giấy báo thành một hình vuông cạnh 1 m, rồi dùng nó ước lượng mặt bàn và sàn nhà.",
+   "muc_tieu": [
+    "Ghép được 1 m² bằng giấy báo; ước lượng diện tích 2 mặt phẳng trong nhà rồi đo để kiểm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-38/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-38/"
+  },
+  {
+   "id": "toan-c/toan-39",
+   "khoa": "toan-c",
+   "cap": 1,
+   "tieu_de": "Cánh cửa mở ra bao nhiêu độ?",
+   "mo_ta": "Chép góc cửa, góc kéo, góc sách lên giấy rồi đo bằng thước đo góc.",
+   "muc_tieu": [
+    "Đo 4 góc thật bằng thước đo góc, lệch dưới 5°; gọi đúng tên góc nhọn, góc vuông, góc tù, góc bẹt"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-39/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-39/"
+  },
+  {
+   "id": "toan-c/toan-40",
+   "khoa": "toan-c",
+   "cap": 1,
+   "tieu_de": "Bước chân của con dài trung bình bao nhiêu?",
+   "mo_ta": "San đều các chồng nắp chai để hiểu trung bình cộng, rồi tính bước chân trung bình.",
+   "muc_tieu": [
+    "San đều 4 chồng nắp chai và nói trung bình cộng là gì; tính bước chân trung bình từ 5 lần đo rồi kiểm bằng 10 bước"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-40/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-40/"
+  },
+  {
+   "id": "toan-c/toan-41",
+   "khoa": "toan-c",
+   "cap": 2,
+   "tieu_de": "3 cái bánh chia 4 người, mỗi người được bao nhiêu?",
+   "mo_ta": "Chia 3 bánh giấy cho 4 người bằng hai cách, để thấy 3 : 4 chính là 3/4.",
+   "muc_tieu": [
+    "Chia 3 hình tròn cho 4 người bằng 2 cách; chỉ ra mỗi người được 3/4 cái bánh và viết 3 : 4 = 3/4"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-41/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-41/"
+  },
+  {
+   "id": "toan-c/toan-42",
+   "khoa": "toan-c",
+   "cap": 2,
+   "tieu_de": "3/4 hay 5/8 lớn hơn?",
+   "mo_ta": "Gấp băng giấy thành phần tư, phần tám để so sánh phân số bằng mắt, rồi mới bằng số.",
+   "muc_tieu": [
+    "So sánh 3 cặp phân số bằng băng giấy gấp; giải thích bằng hình vì sao tử số và mẫu số lớn hơn chưa chắc phân số lớn hơn"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-42/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-42/"
+  },
+  {
+   "id": "toan-c/toan-43",
+   "khoa": "toan-c",
+   "cap": 2,
+   "tieu_de": "0,5 m có bằng 1/2 m không?",
+   "mo_ta": "Đọc thước dây theo mét để thấy phần mười, phần trăm của mét chính là số thập phân.",
+   "muc_tieu": [
+    "Đọc 5 số đo trên thước dây thành số thập phân với đơn vị mét, và nói số đo đó bằng mấy xăng-ti-mét"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-43/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-43/"
+  },
+  {
+   "id": "toan-c/toan-44",
+   "khoa": "toan-c",
+   "cap": 2,
+   "tieu_de": "0,25 hay 0,3 lớn hơn?",
+   "mo_ta": "Đặt số thập phân lên sợi dây 1 m để thấy số nhiều chữ số hơn chưa chắc lớn hơn.",
+   "muc_tieu": [
+    "Xếp đúng 5 số thập phân trên dây 1 m; giải thích bằng xăng-ti-mét vì sao 0,25 < 0,3"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-44/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-44/"
+  },
+  {
+   "id": "toan-c/toan-45",
+   "khoa": "toan-c",
+   "cap": 3,
+   "tieu_de": "Tô 100 ô: 25% là mấy ô?",
+   "mo_ta": "Tô lưới 10 × 10 để thấy phần trăm là phần của 100, rồi thử trên lưới 20 ô.",
+   "muc_tieu": [
+    "Tô đúng 4 tỉ số phần trăm trên lưới 10 × 10; nối 50%, 25%, 10%, 75% với 1/2, 1/4, 1/10, 3/4; tô 25% của lưới 20 ô"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-45/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-45/"
+  },
+  {
+   "id": "toan-c/toan-46",
+   "khoa": "toan-c",
+   "cap": 3,
+   "tieu_de": "Vòng quanh cái nồi dài gấp mấy lần bề ngang?",
+   "mo_ta": "Đo chu vi và đường kính 4 vật tròn trong bếp, chia, và thấy kết quả lần nào cũng gần 3.",
+   "muc_tieu": [
+    "Đo chu vi và đường kính 4 vật tròn; chia chu vi cho đường kính bằng máy tính cầm tay; nói được kết quả luôn gần 3, dù vật to hay nhỏ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-46/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-46/"
+  },
+  {
+   "id": "toan-c/toan-47",
+   "khoa": "toan-c",
+   "cap": 3,
+   "tieu_de": "Hộp 1 dm³ đựng được mấy lít?",
+   "mo_ta": "Làm một cái hộp cạnh 10 cm, đổ đầy gạo rồi đong, để thấy 1 dm³ bằng 1 lít.",
+   "muc_tieu": [
+    "Làm hộp hình lập phương cạnh 1 dm; đổ đầy gạo, đong và nói 1 dm³ bằng 1 lít; giải thích vì sao 1 dm³ bằng 1 000 cm³ bằng hình 10 lớp"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-47/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-47/"
+  },
+  {
+   "id": "toan-c/toan-48",
+   "khoa": "toan-c",
+   "cap": 3,
+   "tieu_de": "Con đi bộ nhanh bao nhiêu?",
+   "mo_ta": "Đo một quãng 20 m, bấm giờ lúc đi thường và đi nhanh, rồi tính vận tốc bằng mét mỗi giây.",
+   "muc_tieu": [
+    "Đo quãng đường 20 m và thời gian đi; tính vận tốc đi thường và đi nhanh (m/giây); nói được đi nhanh hơn thì mất ít thời gian hơn trên cùng quãng đường"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-48/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-48/"
   }
  ]
 }
