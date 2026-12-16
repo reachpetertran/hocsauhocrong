@@ -314,3 +314,4 @@ main a,main li,main td,main th{overflow-wrap:anywhere}
 .lt-ds{margin:.6rem 0 1rem}
 .lt-ds summary{cursor:pointer;font-family:var(--f-title);font-weight:700;padding:.4rem 0}
 .lt-bang table{min-width:600px}
+@media print{.lesson .figs{margin:2mm 0;gap:3mm}.lesson .figs figure{padding:0;border:0!important}.lesson .figs figcaption{display:none}.lesson .figs img{max-height:20mm;width:auto;margin:0 auto}}

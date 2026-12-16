@@ -220,6 +220,22 @@ def trang(out, path, title, desc, body, lang='vi', alt=None, current=None, previ
         f.write(doc)
 
 
+def khoi_hinh(ma, lang):
+    """Dải hình minh họa của bài: assets/hinh/<mã>-<n>-<lang>.svg (vẽ bằng _build/art/hinh_bai.py)."""
+    thu_muc = os.path.join(GOC, 'assets', 'hinh')
+    if not os.path.isdir(thu_muc):
+        return ''
+    tep = sorted(f for f in os.listdir(thu_muc) if re.fullmatch(rf'{re.escape(ma)}-\d+-{lang}\.svg', f))
+    out = ''
+    for f in tep:
+        noi = open(os.path.join(thu_muc, f), encoding='utf-8').read()
+        m = re.search(r'aria-label="([^"]*)"', noi)
+        alt = html.unescape(m.group(1)) if m else ''
+        out += (f'<figure><img src="/assets/hinh/{f}" alt="{e(alt)}" width="320" height="220" loading="lazy">'
+                f'<figcaption>{e(alt)}</figcaption></figure>')
+    return f'<div class="figs">{out}</div>' if out else ''
+
+
 def murl(m, en):
     return f'/en/{m["slug_en"]}/' if en else f'/{m["slug"]}/'
 
@@ -328,7 +344,12 @@ def build(out, preview):
         nut = (f'<div class="print-row"><button class="btn btn-in" type="button" data-in>'
                f'{"Print on 1 A4 page" if en else "In 1 trang A4"}</button> {nhan_thu}</div>')
         if b.md.startswith('# '):
-            body = f'<article class="lesson">{md_html(b.md).replace("</h1>", "</h1>" + nut, 1)}</article>'
+            body = md_html(b.md).replace("</h1>", "</h1>" + nut, 1)
+            hinh = khoi_hinh(b.id, b.lang)
+            if hinh:
+                moc = '<p><strong>Do (' if en else '<p><strong>Làm ('
+                body = body.replace(moc, hinh + moc, 1) if moc in body else body + hinh
+            body = f'<article class="lesson">{body}</article>'
         else:
             muc_tieu = ''.join(f'<li>{e(str(x))}</li>' for x in (m.get('muc_tieu') or []))
             dau = (f'<div class="lesson-meta"><span>{e(str(gm.get("phut", 20)))} {"minutes" if en else "phút"}</span>'
