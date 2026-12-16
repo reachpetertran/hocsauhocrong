@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 290,
+ "so_bai": 297,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -108,6 +108,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ln-01/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-01/"
+  },
+  {
+   "id": "tvm/ls-01",
+   "khoa": "tvm",
+   "cap": 8,
+   "tieu_de": "Lịch sử không phải là quá khứ: sáu câu hỏi của người làm sử",
+   "mo_ta": "Quá khứ đã qua; lịch sử là lời kể về quá khứ, dựng từ bằng chứng còn sót lại. Sáu khái niệm tư duy lịch sử giúp ta đọc mọi lời kể tỉnh táo hơn.",
+   "muc_tieu": [
+    "Gọi tên 6 khái niệm tư duy lịch sử và dùng 2 trong số đó để hỏi về 1 câu chuyện gia đình"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ls-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ls-01/"
   },
   {
    "id": "tvm/tl-01",
@@ -275,6 +290,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-02/"
   },
   {
+   "id": "tvm/ls-02",
+   "khoa": "tvm",
+   "cap": 8,
+   "tieu_de": "Ý nghĩa lịch sử: ai chọn điều gì đáng nhớ?",
+   "mo_ta": "Mỗi ngày có vô số sự việc, nhưng chỉ vài điều được ghi vào sử. Hiểu ai chọn và chọn theo tiêu chí nào giúp ta thấy cả những gì bị bỏ quên.",
+   "muc_tieu": [
+    "Chọn 3 sự việc trong một năm của gia đình, xếp theo mức ý nghĩa bằng 2 tiêu chí, và nêu 1 điều mình đã bỏ qua"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ls-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ls-02/"
+  },
+  {
    "id": "tvm/tl-02",
    "khoa": "tvm",
    "cap": 2,
@@ -438,6 +468,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ln-03/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-03/"
+  },
+  {
+   "id": "tvm/ls-03",
+   "khoa": "tvm",
+   "cap": 8,
+   "tieu_de": "Nguyên nhân và hệ quả: nạn đói lớn ở châu Âu 1315–1317",
+   "mo_ta": "Một nạn đói thường không có một nguyên nhân duy nhất. Ví dụ nạn đói ở Bắc Âu thế kỷ 14 cho thấy khí hậu, mùa màng, giá cả và lòng tin xã hội đan vào nhau.",
+   "muc_tieu": [
+    "Vẽ sơ đồ ít nhất 3 nguyên nhân và 3 hệ quả của một sự kiện, phân biệt nguyên nhân sâu xa và trực tiếp"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ls-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ls-03/"
   },
   {
    "id": "tvm/tl-03",
@@ -605,6 +650,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-04/"
   },
   {
+   "id": "tvm/ls-04",
+   "khoa": "tvm",
+   "cap": 8,
+   "tieu_de": "Liên tục và thay đổi: từ hái lượm đến làm nông",
+   "mo_ta": "Trồng trọt bắt đầu khoảng 10.000 năm trước Công nguyên và dẫn tới làng, thành, nghề chuyên môn. Nhưng không phải mọi thứ đều đổi; tìm cái giữ nguyên cũng quan trọng.",
+   "muc_tieu": [
+    "Lập bảng 3 điều thay đổi và 2 điều giữ nguyên giữa hai thời kỳ, cho một ví dụ lớn và một ví dụ gia đình"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ls-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ls-04/"
+  },
+  {
    "id": "tvm/tl-04",
    "khoa": "tvm",
    "cap": 2,
@@ -710,6 +770,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ln-05/"
   },
   {
+   "id": "tvm/ls-05",
+   "khoa": "tvm",
+   "cap": 8,
+   "tieu_de": "Góc nhìn lịch sử: đừng xét người xưa bằng hiểu biết hôm nay",
+   "mo_ta": "Người châu Âu năm 1315 không có khái niệm \"Tiểu Băng hà\"; tên gọi đó do người sau đặt. Muốn hiểu họ, phải hỏi họ biết gì, tin gì lúc đó.",
+   "muc_tieu": [
+    "Với 1 quyết định của người xưa, liệt kê 3 điều họ biết và 2 điều họ chưa thể biết, rồi viết lại nhận xét không dùng hiểu biết hôm nay"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ls-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ls-05/"
+  },
+  {
    "id": "tvm/tl-05",
    "khoa": "tvm",
    "cap": 2,
@@ -800,6 +875,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-06/"
   },
   {
+   "id": "tvm/ls-06",
+   "khoa": "tvm",
+   "cap": 8,
+   "tieu_de": "Sử gia cũng tranh luận: chữ viết ra đời để làm gì?",
+   "mo_ta": "Chữ hình nêm ở Lưỡng Hà thành hệ chữ viết thật sự khoảng 3000 TCN. Nhưng vì sao nó ra đời, các học giả vẫn tranh luận. Xem cách họ dùng bằng chứng để bất đồng.",
+   "muc_tieu": [
+    "Tóm tắt 2 giả thuyết về nguồn gốc chữ viết, mỗi giả thuyết 1 câu, và nêu loại bằng chứng có thể giúp phân định"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ls-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ls-06/"
+  },
+  {
    "id": "tvm/tl-06",
    "khoa": "tvm",
    "cap": 2,
@@ -888,6 +978,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ks-07/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-07/"
+  },
+  {
+   "id": "tvm/ls-07",
+   "khoa": "tvm",
+   "cap": 8,
+   "tieu_de": "Mạng lưới trao đổi: Con đường tơ lụa không phải một con đường",
+   "mo_ta": "\"Con đường tơ lụa\" thật ra là nhiều tuyến đường bộ, ốc đảo và đường biển. Theo đó không chỉ lụa và hương liệu đi qua, mà cả kỹ thuật làm giấy và tôn giáo.",
+   "muc_tieu": [
+    "Kể 3 loại thứ đi qua mạng lưới tơ lụa (hàng hóa, kỹ thuật, ý tưởng) và tìm 1 ví dụ tương tự trong đời sống hôm nay"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/ls-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/ls-07/"
   },
   {
    "id": "tvm/tl-07",
