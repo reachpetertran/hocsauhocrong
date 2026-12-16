@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 198,
+ "so_bai": 208,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -215,6 +215,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-02/"
   },
   {
+   "id": "tvm/tl-02",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Thí nghiệm, tương quan, khảo sát: ba cách biết khác nhau",
+   "mo_ta": "\"Người ăn kem nhiều thì phạm tội nhiều\" là tương quan, không phải nhân quả. Biết tin đến từ loại nghiên cứu nào để biết được phép kết luận tới đâu.",
+   "muc_tieu": [
+    "Xếp 5 tin tâm lý vào 3 loại nghiên cứu và nói loại nào cho phép kết luận nhân quả"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-02/"
+  },
+  {
    "id": "tvm/tr-02",
    "khoa": "tvm",
    "cap": 1,
@@ -410,6 +425,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-04/"
   },
   {
+   "id": "tvm/tl-04",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Não và hành vi: đọc tin về não cho tỉnh",
+   "mo_ta": "\"Vùng não X sáng lên khi…\" nghe rất khoa học. Học cách tách chỗ đo được và chỗ suy diễn trong một tin về não.",
+   "muc_tieu": [
+    "Chỉ ra trong 1 tin về não chỗ nào đo được, chỗ nào là suy diễn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-04/"
+  },
+  {
    "id": "tvm/tr-04",
    "khoa": "tvm",
    "cap": 1,
@@ -423,6 +453,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-04/"
+  },
+  {
+   "id": "tvm/tl-05",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Mắt thấy chưa chắc đúng: tri giác là kiến tạo",
+   "mo_ta": "Mắt nhận tín hiệu, não đoán ra hình. Phần lớn đoán đúng, nhưng kỳ vọng và sự chú ý có thể làm ta thấy sai hoặc không thấy.",
+   "muc_tieu": [
+    "Làm 2 ảo giác thị giác và giải thích bằng ý \"não đoán\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-05/"
   },
   {
    "id": "tvm/tr-05",
@@ -485,6 +530,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-06/"
   },
   {
+   "id": "tvm/tl-07",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Học bằng hệ quả và bằng quan sát",
+   "mo_ta": "Hành vi được thưởng ngay thì lặp lại. Trẻ còn học bằng cách nhìn người lớn. Hai ý đơn giản này giúp bố mẹ điều chỉnh cách khen, nhắc.",
+   "muc_tieu": [
+    "Ghi 1 tuần các lần khen, nhắc và hành vi đi sau, rút ra 1 điều chỉnh"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-07/"
+  },
+  {
    "id": "tvm/tr-07",
    "khoa": "tvm",
    "cap": 1,
@@ -498,6 +558,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-07/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-07/"
+  },
+  {
+   "id": "tvm/tl-08",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Lối tắt trong suy nghĩ: heuristics và thiên kiến",
+   "mo_ta": "Não dùng lối tắt để quyết nhanh. Thường đúng, nhưng sai theo những kiểu đoán trước được: con số neo, ví dụ dễ nhớ, hình mẫu quen thuộc.",
+   "muc_tieu": [
+    "Gọi tên 3 thiên kiến trong 1 quyết định mua sắm gần đây"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-08/"
   },
   {
    "id": "tvm/tr-08",
@@ -530,6 +605,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/ks-09/"
   },
   {
+   "id": "tvm/tl-09",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Cảm xúc và động lực: không cần lúc nào cũng tích cực",
+   "mo_ta": "Chấp nhận cảm xúc tiêu cực, thay vì phán xét nó, đi kèm sức khỏe tâm lý tốt hơn. \"Cứ vui lên\" ít giúp hơn một câu gọi đúng tên cảm xúc.",
+   "muc_tieu": [
+    "Viết 1 câu ghi nhận cảm xúc thay cho 1 câu \"cứ vui lên\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-09/"
+  },
+  {
    "id": "tvm/tr-09",
    "khoa": "tvm",
    "cap": 1,
@@ -543,6 +633,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-09/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-09/"
+  },
+  {
+   "id": "tvm/tl-10",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Phát triển suốt đời",
+   "mo_ta": "Con người thay đổi từ lúc sinh đến tuổi già, cả thân thể, nhận thức lẫn quan hệ. Có điều thay đổi, có điều khá ổn định.",
+   "muc_tieu": [
+    "Nêu 2 điều thay đổi và 2 điều ổn định từ tuổi thơ đến tuổi già, có nguồn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-10/"
   },
   {
    "id": "tvm/tr-10",
@@ -560,6 +665,21 @@
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-10/"
   },
   {
+   "id": "tvm/tl-11",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Sức mạnh của tình huống, và giới hạn của các thí nghiệm nổi tiếng",
+   "mo_ta": "Milgram cho thấy nhiều người tuân lệnh đến mức đáng sợ, nhưng mức tuân lệnh thay đổi theo tình huống. \"Thí nghiệm nhà tù Stanford\" thì có lỗi phương pháp nghiêm trọng.",
+   "muc_tieu": [
+    "Kể 1 thí nghiệm tâm lý xã hội và nêu 1 phê phán về phương pháp"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-11/"
+  },
+  {
    "id": "tvm/tr-11",
    "khoa": "tvm",
    "cap": 1,
@@ -573,6 +693,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tr-11/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/tr-11/"
+  },
+  {
+   "id": "tvm/tl-12",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Tính cách đo thế nào: Big Five",
+   "mo_ta": "Năm nét tính cách được nghiên cứu nhiều nhất, mỗi nét là một phổ chứ không phải một \"loại người\". Cách phân biệt trắc nghiệm có bằng chứng với trắc nghiệm giải trí.",
+   "muc_tieu": [
+    "Phân biệt trắc nghiệm có bằng chứng và trắc nghiệm giải trí bằng 3 tiêu chí"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-12/"
   },
   {
    "id": "tvm/tr-12",
@@ -603,6 +738,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hh-13/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hh-13/"
+  },
+  {
+   "id": "tvm/tl-13",
+   "khoa": "tvm",
+   "cap": 2,
+   "tieu_de": "Sức khỏe tâm thần là một phổ; không tự chẩn đoán",
+   "mo_ta": "Ai cũng ở đâu đó trên phổ sức khỏe tâm thần, và vị trí thay đổi theo thời gian. Biết dấu hiệu nên gặp chuyên gia, và biết gọi ai khi khẩn cấp.",
+   "muc_tieu": [
+    "Nêu 3 dấu hiệu nên gặp chuyên gia và biết 1 nơi hỗ trợ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/tl-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/tl-13/"
   },
   {
    "id": "tvm/tr-13",

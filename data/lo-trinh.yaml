@@ -51,8 +51,8 @@ giai_doan:
     mach: cach-hoc-cach-nghi
     ten: "Cách học, cách nghĩ (4 nhóm + thư viện môn)"
     ten_en: "How to learn, how to think (4 groups + subject library)"
-    bai: "16 bài nền (ch-01 đến ch-16) + thư viện 5 môn: 25 bài đã đăng 16/12/2026, Triết học đủ 13 bài (tr-, tl-, hh-, ks-, tv-)"
-    bai_en: "16 core articles (ch-01 to ch-16) + a 5-subject library: 25 published 16/12/2026, Philosophy complete at 13 (tr-, tl-, hh-, ks-, tv-)"
+    bai: "16 bài nền (ch-01 đến ch-16) + thư viện 5 môn: 35 bài đã đăng 16/12/2026, Triết học và Tâm lý học đủ 13 bài mỗi môn (tr-, tl-, hh-, ks-, tv-)"
+    bai_en: "16 core articles (ch-01 to ch-16) + a 5-subject library: 35 published 16/12/2026, Philosophy and Psychology complete at 13 each (tr-, tl-, hh-, ks-, tv-)"
     moc: Đã đăng 16/12/2026. Chưa thử áp dụng
     moc_en: Published 16/12/2026. Not yet field-tested
   - so: 7
