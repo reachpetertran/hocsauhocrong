@@ -121,21 +121,23 @@ mach:
     lop: m-kh
     ten: Khoa học
     ten_en: Science
-    bac: "C (9–11 tuổi, lớp 4–5)"
-    bac_en: "C (ages 9–11, grades 4–5)"
+    bac: "C–E (lớp 4–12)"
+    bac_en: "C–E (grades 4–12)"
     mo_ta: Đoán, thử, ghi lại, tự sửa điều mình đoán sai. Thí nghiệm an toàn tại nhà.
     mo_ta_en: Predict, test, record, and fix your own wrong guesses. Safe experiments at home.
     gioi_thieu: >-
-      Mười hai bài về chất, lực, điện, cơ thể và sự sống. Mỗi bài chỉ đổi một yếu tố,
+      Bậc C (lớp 4–5) có mười hai bài về chất, lực, điện, cơ thể và sự sống. Bậc D (lớp 6–9) và E (lớp 10–12)
+      mỗi bậc mười hai bài, dùng thuật ngữ Khoa học tự nhiên 6–9 và Vật lí, Hoá học, Sinh học 10–12. Mỗi bài chỉ đổi một yếu tố,
       có bảng ghi kết quả và mục An toàn. Không điện lưới, pin lithium, nước sôi, lửa
       hay hoá chất tẩy rửa.
     gioi_thieu_en: >-
-      Twelve lessons on materials, forces, electricity, the body and living things. Each changes
-      only one thing at a time, with a results table and a Safety box. No mains electricity,
+      Level C (grades 4–5) has twelve lessons on materials, forces, electricity, the body and living things. Levels D (grades 6–9)
+      and E (grades 10–12) have twelve each, using the terms of Vietnamese Natural Science 6–9 and Physics, Chemistry, Biology 10–12.
+      Each changes only one thing at a time, with a results table and a Safety box. No mains electricity,
       lithium batteries, boiling water, flames or cleaning chemicals.
     cap:
-      - ten: "Chất và lực"
-        ten_en: "Materials and forces"
+      - ten: "Bậc C (lớp 4–5) · Cấp 1 · Chất và lực"
+        ten_en: "Level C (grades 4–5) · Level 1 · Materials and forces"
         bai:
           - [kh-01, "Đường biến đi đâu khi hoà vào nước?", "Cân trước và sau, nói \"không mất, mà tan\"", "Where does sugar go when it dissolves?", "Weigh before and after; say \"not gone, dissolved\""]
           - [kh-02, "Cái gì tan, cái gì không, vì sao khó đoán?", "Dự đoán, thử, phân loại 6 chất", "What dissolves and what doesn't, and why is it hard to guess?", "Predict, test and sort 6 substances"]
@@ -143,8 +145,8 @@ mach:
           - [kh-04, "Vật nặng có rơi nhanh hơn không?", "Thử và tự sửa điều mình đoán sai", "Do heavy things fall faster?", "Test it and correct your own wrong guess"]
           - [kh-05, "Đẩy, kéo: ai thắng?", "Vẽ mũi tên lực, nói về ma sát", "Push or pull: who wins?", "Draw force arrows and talk about friction"]
           - [kh-06, "Mặt nào trơn nhất?", "Đo quãng trượt, lập bảng", "Which surface is the most slippery?", "Measure sliding distance and make a table"]
-      - ten: "Điện, cơ thể, sự sống"
-        ten_en: "Electricity, the body, living things"
+      - ten: "Bậc C · Cấp 2 · Điện, cơ thể, sự sống"
+        ten_en: "Level C · Level 2 · Electricity, the body, living things"
         bai:
           - [kh-07, "Làm đèn sáng cần mấy dây?", "Lắp mạch kín, giải thích vòng khép kín", "How many wires does it take to light a bulb?", "Build a closed circuit and explain the loop"]
           - [kh-08, "Cái gì cho điện đi qua?", "Phân loại 8 vật", "What lets electricity through?", "Sort 8 objects"]
@@ -152,6 +154,48 @@ mach:
           - [kh-10, "Phổi thổi ra được bao nhiêu hơi?", "Đo 2 lần, so sánh", "How much air can your lungs blow out?", "Measure twice and compare"]
           - [kh-11, "Hạt đậu cần gì để nảy mầm?", "Thử 3 điều kiện, ghi nhật ký 7 ngày", "What does a bean need to sprout?", "Test 3 conditions and keep a 7-day log"]
           - [kh-12, "Bánh mì để lâu có gì lạ?", "Quan sát qua túi kín, ghi 5 ngày", "What happens to old bread?", "Observe through a sealed bag for 5 days"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Hỗn hợp, bay hơi, biến dạng"
+        ten_en: "Level D (grades 6–9) · Level 1 · Mixtures, evaporation, stretching"
+        bai:
+          - [kh-13, "Muối tan trong nước rồi, lấy lại được không?", "Tách cát, muối, nước bằng lọc và phơi; lấy lại ít nhất 15/20 g muối", "Salt dissolved in water: can we get it back?", "Separate sand, salt and water by filtering and drying; recover at least 15 of 20 g of salt"]
+          - [kh-14, "Mực bút dạ đen có mấy màu?", "Tách mực 3 bút trên giấy lọc, chỉ đúng bút nào là hỗn hợp", "How many colours are in black felt-tip ink?", "Separate 3 inks on filter paper and say which pen is a mixture"]
+          - [kh-15, "Khăn nào khô trước?", "Nêu yếu tố đổi, đo, giữ nguyên; vẽ đồ thị 2 khăn, kết luận có số", "Which towel dries first?", "Name what is changed, measured and kept; graph 2 towels and conclude with a number"]
+          - [kh-16, "Treo thêm nước, dây chun dãn thêm bao nhiêu?", "Vẽ đồ thị độ dãn theo khối lượng, dự đoán lệch dưới 1 cm", "Add more water: how much further does the rubber band stretch?", "Graph stretch against mass and predict within 1 cm"]
+      - ten: "Bậc D · Cấp 2 · Âm, ánh sáng, từ"
+        ten_en: "Level D · Level 2 · Sound, light, magnetism"
+        bai:
+          - [kh-17, "Dây chun kêu cao hay thấp do đâu?", "Tách âm to với âm cao; nói: to do biên độ, cao do tần số", "What makes a rubber band sound high or low?", "Tell loud from high; loudness is amplitude, pitch is frequency"]
+          - [kh-18, "Đèn lại gần, bóng to ra bao nhiêu?", "Đo bóng ở 4 vị trí, vẽ tia sáng dự đoán vị trí thứ 5 lệch dưới 2 cm", "Move the torch closer: how much bigger does the shadow get?", "Measure the shadow at 4 positions and draw rays to predict a fifth within 2 cm"]
+          - [kh-19, "Ảnh trong gương nằm ở đâu?", "Đo được ảnh cách gương bằng vật cách gương, lệch dưới 0,5 cm", "Where is the image in a mirror?", "Show the image is as far behind the mirror as the object is in front, within 0.5 cm"]
+          - [kh-20, "Cây kim khâu có thành la bàn được không?", "Làm kim nhiễm từ, thả nổi, chỉ Bắc–Nam lệch dưới 20°", "Can a sewing needle become a compass?", "Magnetise and float a needle that points north–south within 20°"]
+      - ten: "Bậc D · Cấp 3 · Khối lượng riêng, acid–base, phản xạ, khúc xạ"
+        ten_en: "Level D · Level 3 · Density, acids and bases, reactions, refraction"
+        bai:
+          - [kh-21, "Quả trứng chìm hay nổi?", "Tính khối lượng riêng của trứng, làm trứng nổi bằng muối và giải thích", "Does an egg sink or float?", "Work out the egg's density, float it with salt and explain why"]
+          - [kh-22, "Nước bắp cải tím đổi màu thế nào?", "Làm chất chỉ thị, xếp 6 dung dịch, chỉ đúng 2 acid và 1 base", "How does red cabbage water change colour?", "Make an indicator, line up 6 liquids, identify 2 acids and 1 base"]
+          - [kh-23, "Con phản xạ nhanh cỡ nào?", "Bắt thước rơi, đổi cm ra giây, so lúc tập trung và lúc phân tâm", "How fast are your reactions?", "Catch a falling ruler, convert cm to seconds, compare focused and distracted"]
+          - [kh-24, "Đồng xu hiện ra khi rót nước?", "Vẽ tia sáng gãy ở mặt nước, giải thích ống hút trông gãy", "Does a coin appear when you pour in water?", "Draw the ray bending at the surface and explain the 'broken' straw"]
+      - ten: "Bậc E (lớp 10–12) · Cấp 1 · Lực, năng lượng, mạch điện"
+        ten_en: "Level E (grades 10–12) · Level 1 · Forces, energy, circuits"
+        bai:
+          - [kh-25, "Con lắc dài gấp 4, chu kỳ gấp mấy?", "Đo chu kỳ 4 độ dài dây, thấy dài gấp 4 thì chu kỳ gấp 2, tính g lệch dưới 10%", "Make a pendulum 4 times longer: how much longer is each swing?", "Time 4 string lengths, find 4× length gives 2× period, and work out g within 10%"]
+          - [kh-26, "Quả bóng nảy lại còn bao nhiêu năng lượng?", "Đo độ cao 5 lần nảy, tính phần cơ năng còn lại mỗi lần, so 2 loại bóng", "How much energy does a bouncing ball keep?", "Measure 5 bounce heights, work out the energy kept each bounce, compare 2 balls"]
+          - [kh-27, "Nghiêng bao nhiêu thì cục tẩy bắt đầu trượt?", "Đo góc trượt trên 3 mặt, tính hệ số ma sát bằng tan α", "How steep before the eraser starts to slide?", "Measure the slip angle on 3 surfaces and find the friction coefficient as tan α"]
+          - [kh-28, "Hai bóng đèn mắc nối tiếp hay song song thì sáng hơn?", "Lắp 2 kiểu mạch bằng pin AA, so độ sáng, giải thích bằng dòng điện và hiệu điện thế", "Two bulbs in series or parallel: which are brighter?", "Build both circuits with AA batteries, compare brightness, explain with current and voltage"]
+      - ten: "Bậc E · Cấp 2 · Phản ứng hoá học và pin"
+        ten_en: "Level E · Level 2 · Chemical reactions and cells"
+        bai:
+          - [kh-29, "Viên sủi tan nhanh hơn khi nào?", "Đo thời gian ở 2 nhiệt độ và 2 kích thước hạt, nêu 2 yếu tố làm phản ứng nhanh hơn", "When does a fizzy tablet dissolve faster?", "Time it at 2 temperatures and 2 particle sizes; name 2 factors that speed up a reaction"]
+          - [kh-30, "Sủi bọt rồi, khối lượng đi đâu?", "Cân trước và sau phản ứng trong cốc hở, so khối lượng mất với số tính theo phương trình", "It fizzed: where did the mass go?", "Weigh before and after in an open cup; compare the mass lost with the chemical equation"]
+          - [kh-31, "Đinh sắt gỉ nhanh nhất ở đâu?", "Đặt 4 đinh trong 4 điều kiện 7 ngày, xếp mức gỉ, nêu 2 thứ sắt cần để gỉ", "Where does an iron nail rust fastest?", "Keep 4 nails in 4 conditions for 7 days, rank the rust, name the 2 things iron needs to rust"]
+          - [kh-32, "Quả chanh có thành pin được không?", "Làm pin chanh với 2 kim loại, đo hiệu điện thế, nối 3 quả để tăng", "Can a lemon be a battery?", "Make a lemon cell with 2 metals, measure the voltage, join 3 to raise it"]
+      - ten: "Bậc E · Cấp 3 · Tế bào, enzyme, di truyền, tiến hoá"
+        ten_en: "Level E · Level 3 · Cells, enzymes, inheritance, evolution"
+        bai:
+          - [kh-33, "Lát khoai tây trong nước muối nặng lên hay nhẹ đi?", "Cân lát khoai trong 4 nồng độ muối, vẽ đồ thị, tìm nồng độ khối lượng không đổi", "Does potato in salt water get heavier or lighter?", "Weigh slices in 4 salt strengths, graph it, find where mass stays the same"]
+          - [kh-34, "Men nở thổi bóng bay nhanh nhất khi nào?", "So 3 chai men, đo vòng bóng sau 20 phút, giải thích bằng enzyme và hô hấp tế bào", "When does yeast blow up a balloon fastest?", "Compare 3 yeast bottles, measure the balloons after 20 minutes, explain with enzymes and respiration"]
+          - [kh-35, "Tung đồng xu: con lai mang tính trạng lặn chiếm bao nhiêu?", "Mô phỏng 40 lần lai Aa × Aa bằng 2 đồng xu, so với 1 : 2 : 1 và 3 : 1", "Toss coins: how many offspring show the recessive trait?", "Simulate 40 Aa × Aa crosses with 2 coins and compare with 1 : 2 : 1 and 3 : 1"]
+          - [kh-36, "Hạt màu nào còn lại trên tấm vải hoa?", "Mô phỏng chọn lọc qua 3 thế hệ bằng hạt 2 màu, vẽ biểu đồ, giải thích chọn lọc không có “ý định”", "Which coloured beans survive on the patterned cloth?", "Simulate selection over 3 generations with 2-colour beans, chart it, explain that selection has no 'intention'"]
 
   - slug: hoi-nguon
     slug_en: asking-sources

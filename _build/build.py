@@ -660,9 +660,9 @@ def build(out, preview):
               + ''.join(f'<h3 class="cap-h">{i}. {e(n["ten_en" if en else "ten"])}</h3>' + ds_nhom(n, en) for i, n in enumerate(nhom, 1))
               + '</details>')
         s += (f'<h2 class="lt-mach"><span class="so">9–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
-              + k('<li>Khoa học bậc D–E: chưa có danh sách bài, dự kiến sau 2028.</li>'
+              + k('<li>Khoa học bậc D–E: đã có danh sách 24 bài, ghi ở mục 3. Bậc D (12 bài) đã đăng, bậc E chưa viết.</li>'
                   '<li>Lịch sử bậc D–E: chưa có danh sách bài, chưa xếp lịch.</li>',
-                  '<li>Science levels D–E: no lesson list yet, planned for after 2028.</li>'
+                  '<li>Science levels D–E: the 24-lesson list is in section 3. Level D (12 lessons) is published; level E is not yet written.</li>'
                   '<li>History levels D–E: no lesson list yet, not scheduled.</li>') + '</ul>')
         s += ('<p class="small muted">' + k('Cập nhật: 16/12/2026. Nguồn: báo cáo nghiên cứu và khung nội dung của dự án.',
                                             'Updated: 16 December 2026. Based on the project\'s research report and '

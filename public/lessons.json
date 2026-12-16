@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 129,
+ "so_bai": 141,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -1128,6 +1128,186 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-12/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-12/"
+  },
+  {
+   "id": "kh-d/kh-13",
+   "khoa": "kh-d",
+   "cap": 1,
+   "tieu_de": "Muối tan trong nước rồi, lấy lại được không?",
+   "mo_ta": "Trộn cát, muối và nước, rồi tách lại từng thứ bằng lọc và phơi; cân muối lấy lại.",
+   "muc_tieu": [
+    "Tách hỗn hợp cát, muối, nước bằng lọc và phơi; nói đúng bước nào giữ cát, bước nào lấy muối; cân lại được ít nhất 15 g trong 20 g muối"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-13/"
+  },
+  {
+   "id": "kh-d/kh-14",
+   "khoa": "kh-d",
+   "cap": 1,
+   "tieu_de": "Mực bút dạ đen có mấy màu?",
+   "mo_ta": "Tách mực của 3 cây bút trên giấy lọc bằng nước; tìm bút nào là hỗn hợp nhiều màu.",
+   "muc_tieu": [
+    "Làm 3 dải giấy cho 3 bút, chỉ đúng bút nào là hỗn hợp; đo quãng đi của 2 màu và nói màu nào đi xa hơn"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-14/"
+  },
+  {
+   "id": "kh-d/kh-15",
+   "khoa": "kh-d",
+   "cap": 1,
+   "tieu_de": "Khăn nào khô trước?",
+   "mo_ta": "Tự thiết kế thí nghiệm chỉ đổi một yếu tố: hai khăn ướt như nhau, một gấp một trải, cân mỗi 30 phút.",
+   "muc_tieu": [
+    "Nêu đúng yếu tố thay đổi, yếu tố đo, 2 yếu tố giữ nguyên; vẽ đồ thị khối lượng theo thời gian cho 2 khăn; kết luận bằng 1 câu có số"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-15/"
+  },
+  {
+   "id": "kh-d/kh-16",
+   "khoa": "kh-d",
+   "cap": 1,
+   "tieu_de": "Treo thêm nước, dây chun dãn thêm bao nhiêu?",
+   "mo_ta": "Treo cốc nhựa vào dây chun, đổ thêm 50 ml nước mỗi lần, đo độ dãn và vẽ đồ thị.",
+   "muc_tieu": [
+    "Ghi bảng 6 lần đo, vẽ đồ thị độ dãn theo khối lượng, chỉ ra đoạn gần thẳng; dự đoán độ dãn cho 1 khối lượng mới, lệch dưới 1 cm khi đo kiểm"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-16/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-16/"
+  },
+  {
+   "id": "kh-d/kh-17",
+   "khoa": "kh-d",
+   "cap": 2,
+   "tieu_de": "Dây chun kêu cao hay thấp do đâu?",
+   "mo_ta": "Gảy dây chun căng trên hộp: tách âm to với âm cao, nối với biên độ và tần số.",
+   "muc_tieu": [
+    "Làm 1 âm to hơn mà không cao hơn và 1 âm cao hơn mà không to hơn; nói đúng: to do biên độ, cao do tần số"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-17/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-17/"
+  },
+  {
+   "id": "kh-d/kh-18",
+   "khoa": "kh-d",
+   "cap": 2,
+   "tieu_de": "Đèn lại gần, bóng to ra bao nhiêu?",
+   "mo_ta": "Đo bóng của một tấm bìa ở 4 khoảng cách đèn, vẽ tia sáng để dự đoán bóng ở vị trí thứ 5.",
+   "muc_tieu": [
+    "Đo bóng ở 4 vị trí đèn; vẽ tia sáng theo tỉ lệ để dự đoán bóng ở vị trí thứ 5, lệch dưới 2 cm khi đo kiểm"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-18/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-18/"
+  },
+  {
+   "id": "kh-d/kh-19",
+   "khoa": "kh-d",
+   "cap": 2,
+   "tieu_de": "Ảnh trong gương nằm ở đâu?",
+   "mo_ta": "Dùng tấm nhựa trong làm gương, tìm chỗ ảnh của một nắp chai bằng nắp chai thứ hai, đo khoảng cách.",
+   "muc_tieu": [
+    "Tìm vị trí ảnh ở 3 khoảng cách; đo khoảng cách từ ảnh tới gương bằng khoảng cách từ vật tới gương, lệch dưới 0,5 cm; vẽ ảnh đối xứng qua gương"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-19/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-19/"
+  },
+  {
+   "id": "kh-d/kh-20",
+   "khoa": "kh-d",
+   "cap": 2,
+   "tieu_de": "Cây kim khâu có thành la bàn được không?",
+   "mo_ta": "Vuốt kim bằng nam châm tủ lạnh, thả nổi trên nắp nhựa trong bát nước, so hướng với la bàn.",
+   "muc_tieu": [
+    "Làm kim nhiễm từ, thả nổi, kim chỉ hướng Bắc–Nam lệch dưới 20° so với la bàn; giải thích vì sao đưa nam châm lại gần thì kim quay"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-20/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-20/"
+  },
+  {
+   "id": "kh-d/kh-21",
+   "khoa": "kh-d",
+   "cap": 3,
+   "tieu_de": "Quả trứng chìm hay nổi?",
+   "mo_ta": "Đo khối lượng và thể tích quả trứng, tính khối lượng riêng; thêm muối vào nước đến khi trứng nổi.",
+   "muc_tieu": [
+    "Đo khối lượng và thể tích quả trứng, tính khối lượng riêng (g/cm³); làm trứng nổi bằng muối và giải thích bằng so sánh khối lượng riêng"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-21/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-21/"
+  },
+  {
+   "id": "kh-d/kh-22",
+   "khoa": "kh-d",
+   "cap": 3,
+   "tieu_de": "Nước bắp cải tím đổi màu thế nào?",
+   "mo_ta": "Làm chất chỉ thị từ bắp cải tím và nước ấm, thử 6 dung dịch trong bếp, xếp từ acid đến base.",
+   "muc_tieu": [
+    "Làm chất chỉ thị từ bắp cải tím; xếp 6 dung dịch theo màu; chỉ đúng 2 dung dịch acid và 1 dung dịch base"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-22/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-22/"
+  },
+  {
+   "id": "kh-d/kh-23",
+   "khoa": "kh-d",
+   "cap": 3,
+   "tieu_de": "Con phản xạ nhanh cỡ nào?",
+   "mo_ta": "Bắt cây thước rơi, đổi số cm ra phần giây bằng bảng; so lúc tập trung và lúc vừa làm việc khác.",
+   "muc_tieu": [
+    "Đo 5 lần bắt thước ở mỗi điều kiện, đổi cm ra giây bằng bảng, tính trung bình; nói được điều kiện nào chậm hơn và chậm hơn bao nhiêu phần giây"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-23/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-23/"
+  },
+  {
+   "id": "kh-d/kh-24",
+   "khoa": "kh-d",
+   "cap": 3,
+   "tieu_de": "Đồng xu hiện ra khi rót nước?",
+   "mo_ta": "Đồng xu khuất sau thành cốc hiện ra khi rót nước; vẽ tia sáng gãy ở mặt nước; ống hút trông gãy.",
+   "muc_tieu": [
+    "Làm đồng xu hiện ra; vẽ đúng tia sáng từ đồng xu tới mắt, gãy ở mặt nước; giải thích vì sao ống hút trong cốc trông gãy"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-24/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-24/"
   },
   {
    "id": "toan-b/toan-01",
