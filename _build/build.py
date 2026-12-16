@@ -681,9 +681,7 @@ def build(out, preview):
             s += ('<details class="lt-ds"><summary>' + k(f'Đi sâu từng môn: {d_mon}/{n_mon} bài đã đăng',
                                                         f'Go deeper by subject: {d_mon} of {n_mon} articles published') + '</summary>'
                   + ''.join(f'<h3 class="cap-h">{e(n["ten_en" if en else "ten"])}</h3>' + ds_nhom(n, en) for n in mon)
-                  + '<p class="small muted">' + k('Một số bài về chủ đề nhạy cảm được đọc duyệt riêng trước khi ghi tên lên đây.',
-                                                  'A few articles on sensitive topics are reviewed separately before being listed here.')
-                  + '</p></details>')
+                  + '</details>')
         s += (f'<h2 class="lt-mach"><span class="so">9–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
               + k('<li>Khoa học bậc D–E: đủ 24 bài (kh-13 đến kh-36) đã đăng, ghi ở mục 3, chưa dạy thử.</li>'
                   '<li>Lịch sử bậc D–E: đã đăng 20 bài (su-11 đến su-30), ghi ở mục 4. Chưa dạy thử.</li>',
