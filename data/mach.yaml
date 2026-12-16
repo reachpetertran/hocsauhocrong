@@ -461,8 +461,8 @@ mon_nguoi_lon:
       - [hh-11, "Cân bằng hóa học: phản ứng đi cả hai chiều", "Giải thích nước có ga xì hơi khi mở nắp bằng ý cân bằng", "Chemical equilibrium: reactions go both ways", "Explain why a fizzy drink goes flat after opening, using equilibrium"]
       - [hh-12, "Axit, bazơ và chất chỉ thị", "Xếp 5 chất ở bếp theo axit hay bazơ bằng nước bắp cải tím", "Acids, bases and indicators", "Sort 5 kitchen substances as acid or base with red cabbage water"]
       - [hh-13, "Tự nhiên không có nghĩa là an toàn, hóa học không có nghĩa là độc", "Viết lại 3 câu quảng cáo \"tự nhiên, không hóa chất\" thành câu kiểm chứng được (chất gì, liều bao nhiêu, bằng chứng đâu)", "Natural doesn't mean safe, chemical doesn't mean toxic", "Rewrite 3 \"natural, chemical-free\" advertising claims as checkable statements (which substance, what dose, what evidence)"]
-  - ten: "Khoa học: Vật lí và Sinh học"
-    ten_en: "Science: physics and biology"
+  - ten: "Vật lí và Sinh học"
+    ten_en: "Physics and biology"
     y: "Mô hình tốt nhất hiện có, dự đoán trước, thí nghiệm chỉ đổi một yếu tố."
     y_en: "The best current model, predict first, test one change at a time."
     bai:

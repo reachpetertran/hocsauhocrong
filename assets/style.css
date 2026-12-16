@@ -332,3 +332,12 @@ main a,main li,main td,main th{overflow-wrap:anywhere}
 .ds-mon{list-style:none;padding:0;display:grid;gap:.8rem}
 .ds-mon li{border:var(--vien) solid var(--c-line);border-radius:var(--bo);padding:.8rem 1rem;background:var(--c-surface)}
 @media print{.nav-nhanh{display:none}}
+.nav-con a.thut{padding-left:1.4rem;font-size:.88rem}
+.bat-dau{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.8rem}
+.bat-dau .card{display:flex;flex-direction:column;gap:.25rem;text-decoration:none}
+.di-sau{margin-top:1rem}
+.truoc-sau{display:flex;justify-content:space-between;gap:1rem;margin-top:1rem;flex-wrap:wrap}
+.truoc-sau a{max-width:48%}.truoc-sau a.sau{margin-left:auto;text-align:right}
+#tim input{width:100%;font:inherit;padding:.6rem .8rem;border:var(--vien) solid var(--c-line);border-radius:var(--bo);margin:.3rem 0}
+#kq-tim .g{display:block;font-size:.8rem;color:var(--c-muted,#5b6475)}
+.nav-nhan{display:block;padding:.45rem .8rem .15rem;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--c-muted,#5b6475);border-top:1px solid var(--c-line);margin-top:.3rem}
