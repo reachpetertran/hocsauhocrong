@@ -375,6 +375,8 @@ def build(out, preview):
                 ten = f'<a href="{bb.url}">{t}</a>' if bb else t
                 if bb and not bb.dang:
                     ten += f' <span class="tag soon">{"draft" if en else "nháp"}</span>'
+                elif bb and (bb.cap.meta if en and bb.cap else bb.meta).get('chua_day_thu', True):
+                    ten += f' <span class="nhan can-kiem-chung">{"not yet tried at home" if en else "chưa dạy thử"}</span>'
                 items += (f'<li><span class="ma">{e(ma)}</span><span>{ten}<span class="lam">'
                           f'{"Your child can" if en else "Con làm được"}: {e(l_en if en else l_vi)}</span></span></li>')
             s += f'<h3 class="cap-h">{e(c["ten_en" if en else "ten"])}</h3><ul class="ds-bai">{items}</ul>'
@@ -545,7 +547,12 @@ def build(out, preview):
             ten = e(g[k('ten', 'ten_en')])
             if mc:
                 ten = f'<a href="{murl(mc, en)}">{ten}</a>'
-                n = dem[mc['slug']]
+                if 'dem_tu' in g or 'dem_den' in g:
+                    tu, den = g.get('dem_tu', 0), g.get('dem_den', 10 ** 6)
+                    n = sum(1 for b in dang if b.mach == mc['slug'] and b.dang and b.lang == 'vi'
+                            and tu <= int(re.sub(r'\D', '', b.id) or 0) <= den)
+                else:
+                    n = dem[mc['slug']]
                 tt = (f'{n} {k("bài đã đăng", "published")}' if n else k('Chưa đăng', 'Not yet'))
             else:
                 tt = '–'
@@ -562,11 +569,12 @@ def build(out, preview):
         s += f'<h2>{k("Khung chung của cả site", "The framework for the whole site")}</h2>' + khoi_khung(khung['chung'], en)
         for g in lt['giai_doan']:
             mc = theo_slug.get(g.get('mach'))
-            if not mc:
+            if not mc or 'dem_tu' in g:
                 continue
             s += (f'<h2 class="lt-mach {mc["lop"]}"><span class="so">{g["so"]}</span> '
                   f'<a href="{murl(mc, en)}">{e(mc[k("ten", "ten_en")])}</a></h2>'
-                  f'<p class="small muted">{k("Bậc", "Level")} {e(mc[k("bac", "bac_en")])} · {e(g[k("bai", "bai_en")])}</p>'
+                  f'<p class="small muted">{k("Bậc", "Level")} {e(mc[k("bac", "bac_en")])} · '
+                  + ' + '.join(e(x[k("bai", "bai_en")]) for x in lt['giai_doan'] if x.get('mach') == mc['slug']) + '</p>'
                   f'<p>{e(mc[k("gioi_thieu", "gioi_thieu_en")])}</p>')
             if mc['slug'] in khung:
                 s += khoi_khung(khung[mc['slug']], en)
@@ -589,11 +597,13 @@ def build(out, preview):
                         'For adults and students from grade 10, in 4 groups. Each group has three proposed first '
                         'articles. This part needs its own research before writing starts.')
               + f'</p><div class="grid">{nh}</div>')
-        s += (f'<h2 class="lt-mach"><span class="so">7–8</span> {k("Bậc D–E", "Levels D–E")}</h2><p>'
-              + k('Toán, Khoa học và Lịch sử cho học sinh lớp 6–12 chưa có danh sách bài. '
-                  'Toán và Khoa học bậc D–E dự kiến làm sau 2028.',
-                  'Maths, Science and History for grades 6–12 have no lesson list yet. '
-                  'Maths and Science at levels D–E are planned for after 2028.') + '</p>')
+        s += (f'<h2 class="lt-mach"><span class="so">8–10</span> {k("Phần còn lại", "Still to plan")}</h2><ul>'
+              + k('<li>Toán bậc C (lớp 4–5): đang soạn chương trình; danh sách bài sẽ đăng ở đây.</li>'
+                  '<li>Khoa học bậc D–E: chưa có danh sách bài, dự kiến sau 2028.</li>'
+                  '<li>Lịch sử bậc D–E: chưa có danh sách bài, chưa xếp lịch.</li>',
+                  '<li>Maths level C (grades 4–5): programme being planned; the lesson list will appear here.</li>'
+                  '<li>Science levels D–E: no lesson list yet, planned for after 2028.</li>'
+                  '<li>History levels D–E: no lesson list yet, not scheduled.</li>') + '</ul>')
         s += ('<p class="small muted">' + k('Cập nhật: 16/12/2026. Nguồn: báo cáo nghiên cứu và khung nội dung của dự án.',
                                             'Updated: 16 December 2026. Based on the project\'s research report and '
                                             'content framework.') + '</p>')

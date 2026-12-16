@@ -8,10 +8,11 @@ giai_doan:
     mach: toan
     ten: Toán bậc B
     ten_en: Maths, level B
-    bai: "12 bài mới"
-    bai_en: "12 new lessons"
+    bai: "12 bài mới (toan-01 đến toan-12)"
+    bai_en: "12 new lessons (toan-01 to toan-12)"
     moc: Trước tháng 9/2027
     moc_en: Before September 2027
+    dem_den: 12
   - so: 2
     mach: doc-p4c
     ten: Đọc và P4C
@@ -52,13 +53,29 @@ giai_doan:
     moc: Sau khi có nghiên cứu riêng cho người lớn
     moc_en: After separate research for adults
   - so: 7
-    ten: Toán và Khoa học bậc D–E
-    ten_en: Maths and Science, levels D–E
+    mach: toan
+    ten: Toán bậc D–E (lớp 6–12)
+    ten_en: Maths, levels D–E (grades 6–12)
+    bai: "24 bài mới (toan-13 đến toan-36)"
+    bai_en: "24 new lessons (toan-13 to toan-36)"
+    moc: Đang viết. Chưa dạy thử
+    moc_en: Being written. Not yet tried at home
+    dem_tu: 13
+  - so: 8
+    ten: Toán bậc C (lớp 4–5)
+    ten_en: Maths, level C (grades 4–5)
+    bai: "Đang soạn chương trình"
+    bai_en: "Programme being planned"
+    moc: Danh sách bài sẽ đăng ở đây
+    moc_en: Lesson list will appear here
+  - so: 9
+    ten: Khoa học bậc D–E
+    ten_en: Science, levels D–E
     bai: "Chưa lên danh sách bài"
     bai_en: "No lesson list yet"
     moc: Sau 2028
     moc_en: After 2028
-  - so: 8
+  - so: 10
     ten: Lịch sử bậc D–E
     ten_en: History, levels D–E
     bai: "Chưa lên danh sách bài"
