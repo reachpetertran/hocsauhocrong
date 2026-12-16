@@ -56,12 +56,12 @@ giai_doan:
     mach: toan
     ten: Toán bậc C (lớp 4–5)
     ten_en: Maths, level C (grades 4–5)
-    bai: "12 bài mới (toan-37 đến toan-48)"
-    bai_en: "12 new lessons (toan-37 to toan-48)"
-    moc: Đang viết. Chưa dạy thử
-    moc_en: Being written. Not yet tried at home
+    bai: "18 bài mới (toan-37 đến toan-54)"
+    bai_en: "18 new lessons (toan-37 to toan-54)"
+    moc: Đã đăng. Chưa dạy thử
+    moc_en: Published. Not yet tried at home
     dem_tu: 37
-    dem_den: 48
+    dem_den: 54
   - so: 8
     mach: toan
     ten: Toán bậc D–E (lớp 6–12)
