@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 339,
+ "so_bai": 343,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4278,6 +4278,66 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-27/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-27/"
+  },
+  {
+   "id": "nk-c/nk-28",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Khảo cổ: xếp đồ vật theo kiểu dáng để đoán thứ tự thời gian",
+   "mo_ta": "Xếp 5 đồ cùng loại (điện thoại, ảnh, vỏ hộp) theo kiểu dáng đổi dần để đoán cái nào cũ nhất, rồi kiểm bằng ngày ghi trên đồ hoặc hỏi người lớn.",
+   "muc_tieu": [
+    "xếp 5 đồ cùng loại theo kiểu dáng đổi dần, nói thứ tự cũ đến mới kèm 1 đặc điểm dùng để xếp, và nêu 1 điều có thể làm con xếp sai"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-28/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-28/"
+  },
+  {
+   "id": "nk-c/nk-29",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Khảo cổ: một mảnh vỡ nói được bao nhiêu?",
+   "mo_ta": "Nhà khảo cổ so mảnh vành bát vỡ với các vòng tròn đã đo để đoán miệng bát rộng bao nhiêu. Con làm thử với mảnh đĩa giấy.",
+   "muc_tieu": [
+    "vẽ bảng 5 vòng tròn, so mảnh vành đĩa giấy để đoán đường kính, đo đĩa thật để kiểm, và nói mảnh càng nhỏ thì càng khó chắc"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-29/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-29/"
+  },
+  {
+   "id": "nk-c/nk-30",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Sinh học: chỗ nào trên da nhạy hơn?",
+   "mo_ta": "Nhắm mắt, để người khác chạm nhẹ một hoặc hai đầu kẹp giấy, tìm khoảng cách nhỏ nhất còn thấy là hai điểm ở đầu ngón tay, mu bàn tay và cẳng tay.",
+   "muc_tieu": [
+    "thử chạm hai điểm ở 3 chỗ trên tay, ghi khoảng cách nhỏ nhất còn thấy 2 điểm, xếp 3 chỗ theo độ nhạy, và đoán vì sao đầu ngón tay nhạy nhất"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-30/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-30/"
+  },
+  {
+   "id": "nk-c/nk-31",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Sinh học: lát khoai tây trong nước muối và nước thường",
+   "mo_ta": "Ngâm hai lát khoai tây như nhau, một trong nước thường, một trong nước muối đặc, rồi so độ cứng và cỡ để thấy nước đi vào hay đi ra khỏi tế bào.",
+   "muc_tieu": [
+    "ngâm 2 lát khoai tây 30 phút, so độ cong và chiều dài, và nói nước đã đi vào hay đi ra ở mỗi lát"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-31/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-31/"
   },
   {
    "id": "toan-b/toan-01",
