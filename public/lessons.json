@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 415,
+ "so_bai": 416,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -2013,6 +2013,21 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-30/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-30/"
+  },
+  {
+   "id": "tvm/hs-31",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Dữ liệu cá nhân của bạn: những quyền theo luật Việt Nam từ 1/1/2026",
+   "mo_ta": "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 1/1/2026. Người dân có quyền được biết, đồng ý, rút lại đồng ý, xem, sửa, xoá dữ liệu của mình.",
+   "muc_tieu": [
+    "Kể ít nhất 5 quyền của chủ thể dữ liệu theo khoản 1 Điều 4, và gửi 1 yêu cầu xem hoặc xoá dữ liệu tới 1 dịch vụ mình dùng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-31/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-31/"
   },
   {
    "id": "tvm/hs-32",
