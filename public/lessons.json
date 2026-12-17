@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 304,
+ "so_bai": 312,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -1700,6 +1700,36 @@
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-09/"
   },
   {
+   "id": "cd-d/cd-17",
+   "khoa": "cd-d",
+   "cap": 1,
+   "tieu_de": "Bị bắt nạt trên mạng: giữ bằng chứng, chặn, báo",
+   "mo_ta": "Tập trước 4 bước khi bị (hoặc thấy bạn bị) bắt nạt trên mạng, bằng một tình huống giả định, để khi gặp thật không lúng túng.",
+   "muc_tieu": [
+    "làm đúng 4 bước (không đáp trả, chụp màn hình, chặn và báo cáo, kể người lớn tin cậy) với 1 tình huống giả định"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-17/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-17/"
+  },
+  {
+   "id": "cd-e/cd-21",
+   "khoa": "cd-e",
+   "cap": 3,
+   "tieu_de": "Đủ 16 tuổi: được lái xe gì, chưa được lái xe gì?",
+   "mo_ta": "Tra luật để tự trả lời câu hỏi nhiều bạn 16 tuổi hỏi: được đi xe máy chưa? Rồi tập chở người đúng luật.",
+   "muc_tieu": [
+    "nói đúng loại xe được lái ở tuổi 16 và tuổi 18 theo Luật 36/2024/QH15, và tự tìm điều luật định nghĩa \"xe gắn máy\""
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-21/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-21/"
+  },
+  {
    "id": "cd-c/cd-02",
    "khoa": "cd-c",
    "cap": 1,
@@ -1728,6 +1758,36 @@
    "url": "https://hocsauhocrong.com/cong-dan/cd-10/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-10/"
+  },
+  {
+   "id": "cd-d/cd-18",
+   "khoa": "cd-d",
+   "cap": 1,
+   "tieu_de": "Dữ liệu cá nhân của con: ai đang giữ, con có quyền gì?",
+   "mo_ta": "Liệt kê các ứng dụng con dùng và dữ liệu mỗi ứng dụng biết về con, rồi đọc các quyền của chủ thể dữ liệu theo luật mới.",
+   "muc_tieu": [
+    "lập bảng 3 ứng dụng với dữ liệu mỗi ứng dụng giữ, và nêu đúng 3 quyền của chủ thể dữ liệu"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-18/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-18/"
+  },
+  {
+   "id": "cd-e/cd-22",
+   "khoa": "cd-e",
+   "cap": 3,
+   "tieu_de": "Đi làm thêm khi chưa 18 tuổi: luật giới hạn gì?",
+   "mo_ta": "Lập thử lịch làm thêm hè cho một bạn 16 tuổi, rồi đối chiếu với giới hạn giờ làm trong Bộ luật Lao động.",
+   "muc_tieu": [
+    "lập 1 lịch làm thêm 1 tuần và chỉ ra chỗ vượt giới hạn 8 giờ/ngày, 40 giờ/tuần cho người 15–18 tuổi"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-22/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-22/"
   },
   {
    "id": "cd-c/cd-03",
@@ -1760,6 +1820,36 @@
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-11/"
   },
   {
+   "id": "cd-d/cd-19",
+   "khoa": "cd-d",
+   "cap": 2,
+   "tieu_de": "Cả lớp bỏ phiếu: ba cách đếm, ba người thắng",
+   "mo_ta": "Cùng một bộ phiếu chọn nơi đi dã ngoại, đếm theo 3 cách lại ra 3 kết quả khác nhau. Luật đếm phải chọn trước khi bỏ phiếu.",
+   "muc_tieu": [
+    "đếm 1 bộ phiếu xếp hạng theo 3 cách (nhiều phiếu nhất, loại dần, cho điểm) và giải thích vì sao luật đếm phải chọn trước"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-19/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-19/"
+  },
+  {
+   "id": "cd-e/cd-23",
+   "khoa": "cd-e",
+   "cap": 3,
+   "tieu_de": "Ký tên lần đầu: người 15–18 tuổi tự quyết được giao dịch nào?",
+   "mo_ta": "Xếp 6 giao dịch đời thường vào hai nhóm: tự làm được, và cần bố mẹ đồng ý, theo Bộ luật Dân sự.",
+   "muc_tieu": [
+    "xếp đúng 6 giao dịch vào 2 nhóm và giải thích 1 trường hợp cần người đại diện đồng ý"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-23/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-23/"
+  },
+  {
    "id": "cd-c/cd-04",
    "khoa": "cd-c",
    "cap": 1,
@@ -1788,6 +1878,36 @@
    "url": "https://hocsauhocrong.com/cong-dan/cd-12/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-12/"
+  },
+  {
+   "id": "cd-d/cd-20",
+   "khoa": "cd-d",
+   "cap": 2,
+   "tieu_de": "Mua hàng trên mạng: đọc trước khi bấm \"Đặt hàng\"",
+   "mo_ta": "Cùng xem một trang bán hàng thật, tìm 5 thông tin cần có trước khi mua, và đọc các quyền của người tiêu dùng trong luật.",
+   "muc_tieu": [
+    "tìm đủ 5 thông tin trên 1 trang bán hàng (giá cuối, phí giao, người bán, đổi trả, hình ảnh thật) và nêu 2 quyền của người tiêu dùng"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-20/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-20/"
+  },
+  {
+   "id": "cd-e/cd-24",
+   "khoa": "cd-e",
+   "cap": 3,
+   "tieu_de": "Đọc một văn bản luật: số hiệu, hiệu lực, còn hiệu lực không",
+   "mo_ta": "Lấy một luật con đã gặp, đọc số hiệu, tìm ngày thông qua, ngày hiệu lực và tình trạng hiệu lực. Thói quen này giúp tránh tin \"luật mới\" sai trên mạng.",
+   "muc_tieu": [
+    "đọc đúng 4 thông tin của 1 văn bản luật (số hiệu, cơ quan ban hành, ngày hiệu lực, tình trạng hiệu lực) và kiểm 1 tin \"luật mới\" trên mạng"
+   ],
+   "tuoi": "16-18",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-24/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-24/"
   },
   {
    "id": "cd-c/cd-05",

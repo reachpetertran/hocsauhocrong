@@ -137,6 +137,16 @@ giai_doan:
     tien_to: "doc-"
     dem_tu: 6
     dem_den: 13
+  - so: 15
+    mach: cong-dan
+    ten: Công dân nhỏ bậc D–E (lớp 6–12)
+    ten_en: Young citizens, levels D–E (grades 6–12)
+    bai: "8 bài mới (cd-17 đến cd-24): bắt nạt trên mạng, dữ liệu cá nhân, ba cách đếm phiếu, mua hàng trên mạng, tuổi lái xe, làm thêm, giao dịch tuổi 15–18, đọc văn bản luật"
+    bai_en: "8 new lessons (cd-17 to cd-24): online bullying, personal data, three ways to count votes, online shopping, driving age, part-time work, deals at 15–18, reading a law"
+    moc: Đã đăng, Peter duyệt 17/12/2026. Chưa dạy thử
+    moc_en: Published, reviewed by Peter on 17/12/2026. Not yet tried at home
+    dem_tu: 17
+    dem_den: 24
 
 # Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
 khung:

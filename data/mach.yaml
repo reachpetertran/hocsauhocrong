@@ -386,8 +386,8 @@ mach:
     lop: m-cd
     ten: Công dân nhỏ
     ten_en: Young citizens
-    bac: "B–C (6–11 tuổi, lớp 1–5)"
-    bac_en: "B–C (ages 6–11, grades 1–5)"
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
     mo_ta: Luật chơi, nội quy, quyền và bổn phận, nhờ ai khi gặp chuyện.
     mo_ta_en: Game rules, house rules, rights and duties, and who to ask for help.
     nhay_cam: true
@@ -407,6 +407,20 @@ mach:
           - [cd-14, "Bảng nội quy công viên nói gì?", "Nêu 3 điều trong một bảng nội quy, và với mỗi điều nói 1 lý do (\"để… không…\")", "What does the park rules sign say?", "Name 3 rules from a rules sign and give 1 reason for each (\"so that… doesn't…\")"]
           - [cd-15, "Bí mật nào phải kể cho người lớn?", "Xếp đúng 5/6 thẻ vào \"bất ngờ vui\" và \"phải kể\", và nêu tên 3 người lớn con tin cậy", "Which secrets must I tell a grown-up?", "Sort 5 of 6 cards into \"happy surprise\" or \"must tell\", and name 3 trusted adults"]
           - [cd-16, "Lạc ở chỗ đông người thì làm gì?", "Đọc thuộc 1 số điện thoại của bố hoặc mẹ, và chọn đúng 3/4 người nên nhờ khi lạc", "What do I do if I get lost in a crowd?", "Say 1 parent's phone number from memory, and pick 3 of 4 right people to ask when lost"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 3 · Mạng, dữ liệu, bỏ phiếu, mua hàng"
+        ten_en: "Level D (grades 6–9) · Level 3 · Online, data, voting, shopping"
+        bai:
+          - [cd-17, "Bị bắt nạt trên mạng: giữ bằng chứng, chặn, báo", "Làm đúng 4 bước (không đáp trả, chụp màn hình, chặn và báo cáo, kể người lớn tin cậy) với 1 tình huống giả định", "Bullied online: keep evidence, block, report", "Carry out the 4 steps (don't reply, screenshot, block and report, tell a trusted adult) on 1 made-up case"]
+          - [cd-18, "Dữ liệu cá nhân của con: ai đang giữ, con có quyền gì?", "Lập bảng 3 ứng dụng với dữ liệu mỗi ứng dụng giữ, và nêu đúng 3 quyền của chủ thể dữ liệu", "Your personal data: who holds it, what rights do you have?", "Make a table of 3 apps and the data each holds, and name 3 rights of a data subject correctly"]
+          - [cd-19, "Cả lớp bỏ phiếu: ba cách đếm, ba người thắng", "Đếm 1 bộ phiếu xếp hạng theo 3 cách (nhiều phiếu nhất, loại dần, cho điểm) và giải thích vì sao luật đếm phải chọn trước", "A class vote: three counting methods, three winners", "Count 1 set of ranked ballots in 3 ways (most votes, elimination, points) and explain why the rule must be chosen in advance"]
+          - [cd-20, "Mua hàng trên mạng: đọc trước khi bấm \"Đặt hàng\"", "Tìm đủ 5 thông tin trên 1 trang bán hàng (giá cuối, phí giao, người bán, đổi trả, hình ảnh thật) và nêu 2 quyền của người tiêu dùng", "Shopping online: read before you press \"Order\"", "Find 5 details on 1 shop page (final price, delivery fee, seller, returns, real photos) and name 2 consumer rights"]
+      - ten: "Bậc E (lớp 10–12) · Cấp 4 · Lái xe, làm thêm, ký kết, đọc luật"
+        ten_en: "Level E (grades 10–12) · Level 4 · Driving, part-time work, signing, reading the law"
+        bai:
+          - [cd-21, "Đủ 16 tuổi: được lái xe gì, chưa được lái xe gì?", "Nói đúng loại xe được lái ở tuổi 16 và tuổi 18 theo Luật 36/2024/QH15, và tự tìm điều luật định nghĩa \"xe gắn máy\"", "Turning 16: what you may and may not drive", "State which vehicles may be driven at 16 and at 18 under Law 36/2024/QH15, and find the article that defines \"moped\" yourself"]
+          - [cd-22, "Đi làm thêm khi chưa 18 tuổi: luật giới hạn gì?", "Lập 1 lịch làm thêm 1 tuần và chỉ ra chỗ vượt giới hạn 8 giờ/ngày, 40 giờ/tuần cho người 15–18 tuổi", "A part-time job before 18: what the law limits", "Draft a 1-week job schedule and spot where it breaks the 8 hours/day, 40 hours/week limit for ages 15–18"]
+          - [cd-23, "Ký tên lần đầu: người 15–18 tuổi tự quyết được giao dịch nào?", "Xếp đúng 6 giao dịch vào 2 nhóm và giải thích 1 trường hợp cần người đại diện đồng ý", "Signing for the first time: which deals can 15–18-year-olds make alone?", "Sort 6 deals correctly into 2 groups and explain 1 case needing a legal representative's consent"]
+          - [cd-24, "Đọc một văn bản luật: số hiệu, hiệu lực, còn hiệu lực không", "Đọc đúng 4 thông tin của 1 văn bản luật (số hiệu, cơ quan ban hành, ngày hiệu lực, tình trạng hiệu lực) và kiểm 1 tin \"luật mới\" trên mạng", "Reading a law: number, effective date, still in force?", "Read 4 facts of 1 law correctly (number, issuing body, effective date, status) and check 1 online \"new law\" post"]
       - ten: "Bậc C · Từ luật chơi đến quyền trẻ em"
         ten_en: "Level C · From game rules to children's rights"
         bai:
