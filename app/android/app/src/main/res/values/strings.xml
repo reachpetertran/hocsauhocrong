@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Học Sâu Học Rộng</string>
+    <string name="title_activity_main">Học Sâu Học Rộng</string>
+    <string name="package_name">com.hocsauhocrong.app</string>
+    <string name="custom_url_scheme">com.hocsauhocrong.app</string>
+</resources>

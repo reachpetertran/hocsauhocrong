@@ -1,0 +1,13 @@
+{
+  "appId": "com.hocsauhocrong.app",
+  "appName": "Học Sâu Học Rộng",
+  "webDir": "www",
+  "android": {
+    "androidScheme": "https",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css" }
+  }
+}
