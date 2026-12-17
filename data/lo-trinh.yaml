@@ -161,22 +161,22 @@ giai_doan:
     mach: nha-khoa-hoc
     ten: Nhà khoa học nhỏ bậc C (lớp 4–5)
     ten_en: Young scientists, level C (grades 4–5)
-    bai: "14 bài (nk-24 đến nk-37): đo lặp lại, giả thuyết, nhóm đối chứng, báo cáo 5 phần; 9 ngành × 1 bài; 1 dự án có đối chứng"
-    bai_en: "14 lessons (nk-24 to nk-37): repeated measurement, hypotheses, control groups, 5-part reports; 9 fields × 1 lesson; 1 controlled project"
+    bai: "23 bài (nk-24 đến nk-46): đo lặp lại, giả thuyết, nhóm đối chứng, báo cáo 5 phần; 9 ngành × 2 bài; 1 dự án có đối chứng"
+    bai_en: "23 lessons (nk-24 to nk-46): repeated measurement, hypotheses, control groups, 5-part reports; 9 fields × 2 lessons; 1 controlled project"
     moc: "Lên khung 17/12/2026. Chưa viết. Bài Sử học duyệt riêng"
     moc_en: "Planned 17/12/2026. Not yet written. History lessons reviewed one by one"
     dem_tu: 24
-    dem_den: 37
+    dem_den: 46
   - so: 18
     mach: nha-khoa-hoc
     ten: Nhà khoa học nhỏ bậc D (lớp 6–9)
     ten_en: Young scientists, level D (grades 6–9)
-    bai: "14 bài (nk-38 đến nk-51): đọc bài báo khoa học, tương quan và nhân quả, bình duyệt, đạo đức nghiên cứu; 9 ngành × 1 bài; 1 dự án sáu tuần"
-    bai_en: "14 lessons (nk-38 to nk-51): reading research papers, correlation and cause, peer review, research ethics; 9 fields × 1 lesson; 1 six-week project"
+    bai: "23 bài (nk-47 đến nk-69): đọc bài báo khoa học, tương quan và nhân quả, bình duyệt, đạo đức nghiên cứu; 9 ngành × 2 bài; 1 dự án sáu tuần"
+    bai_en: "23 lessons (nk-47 to nk-69): reading research papers, correlation and cause, peer review, research ethics; 9 fields × 2 lessons; 1 six-week project"
     moc: "Lên khung 17/12/2026. Chưa viết. Bài Sử học duyệt riêng"
     moc_en: "Planned 17/12/2026. Not yet written. History lessons reviewed one by one"
-    dem_tu: 38
-    dem_den: 51
+    dem_tu: 47
+    dem_den: 69
 
 # Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
 khung:
