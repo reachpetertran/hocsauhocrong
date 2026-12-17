@@ -26,6 +26,8 @@ kiem_ngay: 2026-12-16
 
 **You need:** a kitchen scale (dial or digital); an unopened 1 kg bag of sugar or salt; 5 objects: a pillow, a full 1.5 l water bottle, a thick book, a pomelo or cabbage, a pencil case.
 
+**Reference prices** (checked 17 Dec 2026, may change): digital kitchen scale, 1 g ~129,000 VND (Tiki).
+
 **Safety:** digital scales often use a button battery. An adult holds the scale and never opens the battery cover with the little one around [our caution]. Don't overload the scale.
 
 **Recall (2 min).**

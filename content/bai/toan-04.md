@@ -28,6 +28,8 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Chuẩn bị:** cân bếp (cân đồng hồ hoặc cân điện tử); một gói đường hoặc muối 1 kg chưa mở; 5 vật: cái gối, chai nước 1,5 l đầy, quyển sách dày, quả bưởi hoặc bắp cải, hộp bút.
 
+**Giá tham khảo** (tra 17/12/2026, giá có thể đổi): cân bếp điện tử 1 g ~129.000 đ (Tiki).
+
 **An toàn:** cân điện tử thường dùng pin cúc áo: người lớn giữ cân, không mở nắp pin khi có em nhỏ [Suy luận]. Không cân vật quá sức cân.
 
 **Nhớ lại (2 phút).**

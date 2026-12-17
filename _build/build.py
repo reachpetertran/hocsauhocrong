@@ -148,6 +148,8 @@ def md_html(text):
     text = re.sub(r'^  (?=[-*] )', '    ', text, flags=re.M)  # danh sách lồng thụt 2 dấu cách -> 4
     out = markdown.markdown(text, extensions=['tables', 'attr_list', 'sane_lists'])
     out = out.replace('<table>', '<div class="table-wrap"><table>').replace('</table>', '</table></div>')
+    # Giá tham khảo đồ cần mua (17/12/2026): hiện trên web, ẩn khi in để bài vẫn vừa 1 trang A4
+    out = re.sub(r'<p>(<strong>(?:Giá tham khảo|Reference prices)</strong>)', r'<p class="small no-print">\1', out)
 
     def nhan(m):
         lop = NHAN.get(m.group(1))
