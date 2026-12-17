@@ -46,6 +46,455 @@ mach:
       - ten: "Bậc C (lớp 4–5) · Cấp 1 · Số lớn, đo lớn"
         ten_en: "Level C (grades 4–5) · Level 1 · Big numbers, big measures"
         bai:
+          - [toan-37, "Một bát gạo có bao nhiêu hạt?", "Ước lượng số hạt trong một bát từ một thìa đã đếm, nói rõ 3 bước", "How many grains of rice are in a bowl?", "Estimate the grains in a bowl from one counted spoonful and explain the 3 steps"]
+          - [toan-38, "Một mét vuông to cỡ nào?", "Ghép 1 m² bằng giấy báo, ước lượng 2 mặt phẳng trong nhà rồi đo để kiểm", "How big is one square metre?", "Build 1 m² from newspaper, estimate 2 surfaces, then measure to check"]
+          - [toan-39, "Cánh cửa mở ra bao nhiêu độ?", "Đo 4 góc, lệch dưới 5°, gọi tên góc nhọn, vuông, tù, bẹt", "How many degrees does the door open?", "Measure 4 angles within 5° and name them acute, right, obtuse or straight"]
+          - [toan-40, "Bước chân của con dài trung bình bao nhiêu?", "San đều 4 chồng nắp chai, rồi tính bước chân trung bình từ 5 lần đo", "How long is your average step?", "Level out 4 stacks of bottle caps, then find the average step from 5 measurements"]
+      - ten: "Bậc C · Cấp 2 · Phân số và số thập phân"
+        ten_en: "Level C · Level 2 · Fractions and decimals"
+        bai:
+          - [toan-41, "3 cái bánh chia 4 người, mỗi người được bao nhiêu?", "Chia bằng 2 cách, chỉ ra mỗi người được 3/4 cái bánh", "3 cakes shared by 4 people: how much each?", "Share in 2 ways and show each person gets 3/4 of a cake"]
+          - [toan-42, "3/4 hay 5/8 lớn hơn?", "So sánh 3 cặp phân số bằng băng giấy gấp, giải thích bằng hình", "Which is bigger: 3/4 or 5/8?", "Compare 3 pairs of fractions with folded strips and explain with a drawing"]
+          - [toan-43, "0,5 m có bằng 1/2 m không?", "Đọc 5 số đo trên thước dây thành số thập phân mét", "Is 0.5 m the same as 1/2 m?", "Read 5 tape-measure lengths as decimals of a metre"]
+          - [toan-44, "0,25 hay 0,3 lớn hơn?", "Xếp 5 số thập phân trên dây 1 m, giải thích vì sao nhiều chữ số hơn chưa chắc lớn hơn", "Which is bigger: 0.25 or 0.3?", "Place 5 decimals on a 1 m string and explain why more digits is not always bigger"]
+      - ten: "Bậc C · Cấp 3 · Tỉ số, hình tròn, thể tích, vận tốc"
+        ten_en: "Level C · Level 3 · Ratios, circles, volume, speed"
+        bai:
+          - [toan-45, "Tô 100 ô: 25% là mấy ô?", "Tô 4 tỉ số phần trăm trên lưới 10×10, nối 50%, 25%, 10%, 75% với phân số", "Shade 100 squares: how many is 25%?", "Shade 4 percentages on a 10×10 grid and match 50%, 25%, 10%, 75% to fractions"]
+          - [toan-46, "Vòng quanh cái nồi dài gấp mấy lần bề ngang?", "Đo 4 vật tròn, chia chu vi cho đường kính, thấy luôn ra khoảng 3", "How many widths go round a pot?", "Measure 4 round objects; circumference ÷ diameter always comes out near 3"]
+          - [toan-47, "Hộp 1 dm³ đựng được mấy lít?", "Làm hộp 1 dm³, đổ đầy gạo, nói 1 dm³ bằng 1 lít", "How many litres fit in a 1 dm³ box?", "Make a 1 dm³ box, fill it with rice and say 1 dm³ is 1 litre"]
+          - [toan-48, "Con đi bộ nhanh bao nhiêu?", "Đo 20 m và thời gian, tính vận tốc đi thường và đi nhanh (m/giây)", "How fast do you walk?", "Measure 20 m and the time, then work out normal and fast walking speed (m/s)"]
+      - ten: "Bậc C · Cấp 4 · Dữ liệu, tỉ lệ, sơ đồ"
+        ten_en: "Level C · Level 4 · Data, scale, bar models"
+        bai:
+          - [toan-49, "Tủ quần áo nhà mình màu gì nhiều nhất?", "Thu số liệu, vẽ biểu đồ cột đúng, trả lời 3 câu từ biểu đồ", "What colour is most common in our wardrobe?", "Collect data, draw a correct bar chart, answer 3 questions from it"]
+          - [toan-50, "Nắp chai rơi xuống: ngửa hay úp nhiều hơn?", "Tung 2 lượt 20 lần, viết tỉ số số lần ngửa so với tổng số lần tung", "Does a bottle cap land up or down more often?", "Toss 2 rounds of 20 and write the ratio of 'up' to total tosses"]
+          - [toan-51, "Hai chồng sách: biết tổng và hơn kém, mỗi chồng mấy quyển?", "Dựng lại 2 bài tổng–hiệu bằng đồ thật, vẽ sơ đồ đoạn thẳng", "Two piles of books: given the total and the difference, how many in each?", "Rebuild 2 sum-and-difference problems with real objects and draw a bar model"]
+          - [toan-52, "Một ngày 24 giờ của con chia thế nào?", "Vẽ biểu đồ hình quạt 24 phần, nói 6 giờ là 25% của ngày", "How is your 24-hour day divided up?", "Draw a 24-part pie chart and say 6 hours is 25% of a day"]
+          - [toan-53, "Trên bản đồ 1 cm, ngoài đời bao xa?", "Vẽ phòng tỉ lệ 1 : 100, đọc ngược 3 khoảng cách, đo kiểm lệch dưới 30 cm", "1 cm on the map: how far in real life?", "Draw a room at 1 : 100, read 3 distances back, check within 30 cm"]
+          - [toan-54, "Chia 20 nắp chai theo tỉ số 2 : 3 thế nào?", "Chia đồ thật theo tỉ số, làm 1 bài tổng–tỉ và 1 bài hiệu–tỉ", "How do we share 20 bottle caps in the ratio 2 : 3?", "Share real objects in a ratio; solve 1 sum-and-ratio and 1 difference-and-ratio problem"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Tỉ số và số âm"
+        ten_en: "Level D (grades 6–9) · Level 1 · Ratios and negative numbers"
+        bai:
+          - [toan-13, "Âm 18 độ lạnh hơn âm 5 độ bao nhiêu?", "Đặt đúng 6 số nguyên lên trục số và tính đúng 3 khoảng chênh nhiệt độ, có ít nhất 1 khoảng đi qua số 0", "How much colder is −18 degrees than −5?", "Place 6 integers correctly on a number line and work out 3 temperature gaps, at least one crossing zero"]
+          - [toan-14, "Cốc nào ngọt hơn?", "Xếp đúng 3 cốc nước đường từ nhạt đến ngọt bằng tỉ số trước khi nếm, và giải thích vì sao 2:3 và 4:6 ngọt như nhau", "Which cup is sweeter?", "Order 3 cups of sugar water from weakest to sweetest by ratio before tasting, and explain why 2:3 and 4:6 taste the same"]
+          - [toan-15, "Căn phòng của con có vừa một tờ A4?", "Vẽ sơ đồ phòng và 3 đồ vật theo một tỉ lệ tự chọn; một khoảng cách đo trên giấy đổi ra thật lệch dưới 10% so với đo thật", "Can your room fit on a sheet of A4?", "Draw the room and 3 pieces of furniture to a chosen scale; one distance read off the drawing is within 10% of the real measurement"]
+          - [toan-16, "Phóng to 20% rồi thu nhỏ 20% có về như cũ?", "Giải thích bằng băng giấy và phép nhân vì sao 10 cm tăng 20% rồi giảm 20% còn 9,6 cm; đoán đúng kết quả cho một cặp phần trăm mới", "Enlarge by 20%, shrink by 20%: back to the start?", "Explain with a paper strip and multiplication why 10 cm up 20% then down 20% is 9.6 cm; predict correctly for a new pair of percentages"]
+      - ten: "Bậc D · Cấp 2 · Chữ thay số"
+        ten_en: "Level D · Level 2 · Letters for numbers"
+        bai:
+          - [toan-17, "Hình thứ 100 cần bao nhiêu que?", "Viết đúng biểu thức 3n + 1 (hoặc dạng tương đương) cho số que của hình thứ n, chỉ được trên que từng phần của biểu thức, và tính đúng hình thứ 100", "How many sticks for shape number 100?", "Write 3n + 1 (or an equivalent) for the sticks in shape n, point to the sticks each part counts, and get shape 100 right"]
+          - [toan-18, "Dưới mỗi cốc có bao nhiêu nắp chai?", "Giải 2 bài cốc úp bằng cách bỏ cùng một thứ ở hai bên, viết phương trình tương ứng, mở cốc thấy đúng", "How many caps are under each cup?", "Solve 2 cup puzzles by removing the same thing from both sides, write the matching equation, and lift the cups to confirm"]
+          - [toan-19, "Thêm một cốc nước, mực nước dâng bao nhiêu?", "Ghi bảng 5 lần đổ cho 2 lọ, vẽ 2 đồ thị trên cùng hệ trục, nói đúng đường nào dốc hơn và vì sao", "One more cup of water: how far does the level rise?", "Record 5 pours for 2 jars, draw 2 graphs on one set of axes, and say correctly which line is steeper and why"]
+          - [toan-20, "(a + b)² có bằng a² + b² không?", "Cắt ghép hình vuông cạnh a + b thành 4 mảnh, chỉ ra 2 mảnh ab, viết đúng (a + b)² = a² + 2ab + b² và dùng nó tính nhẩm 21²", "Does (a + b)² equal a² + b²?", "Cut an (a + b) square into 4 pieces, point to the two ab pieces, write (a + b)² = a² + 2ab + b² and use it to work out 21² mentally"]
+      - ten: "Bậc D · Cấp 3 · Hình và dữ liệu"
+        ten_en: "Level D · Level 3 · Shapes and data"
+        bai:
+          - [toan-21, "Cái cây cao bao nhiêu, không cần trèo?", "Đo chiều cao một vật đã biết bằng bóng nắng, lệch dưới 10%; rồi đo một cây hoặc cột bằng 2 gậy khác nhau, hai kết quả lệch nhau dưới 10%", "How tall is the tree, without climbing it?", "Measure a known height by shadows within 10%, then measure a tree or pole with 2 different sticks, the two results within 10% of each other"]
+          - [toan-22, "Góc tường nhà mình có vuông không?", "Dựng góc vuông bằng dây 3–4–5; kiểm 2 góc thật trong nhà và nói đúng góc nào vuông, góc nào rộng hơn hoặc hẹp hơn góc vuông", "Is the corner of our wall square?", "Make a right angle with a 3-4-5 rope; test 2 real corners at home and say correctly which is square and which is wider or narrower"]
+          - [toan-23, "Tung 2 xúc xắc: tổng nào hay ra nhất?", "Lập đúng bảng 6 × 6 các kết quả, giải thích bằng bảng vì sao tổng 7 có xác suất lớn nhất (6/36), và so được với kết quả tung thật", "Roll two dice: which total comes up most?", "Build the 6 × 6 table of outcomes, use it to explain why a total of 7 is most likely (6/36), and compare with real rolls"]
+          - [toan-24, "Biểu đồ này có nói dối không?", "Vẽ 2 biểu đồ cột từ cùng số liệu và nói đúng: trông gấp mấy lần, thật ra gấp mấy lần; kiểm trục của 1 biểu đồ có sẵn", "Is this chart lying?", "Draw 2 bar charts from the same data and say correctly how many times bigger it looks and how many times bigger it really is; check the axis of 1 real chart"]
+      - ten: "Bậc E (lớp 10–12) · Cấp 1 · Mô hình bằng hàm số"
+        ten_en: "Level E (grades 10–12) · Level 1 · Modelling with functions"
+        bai:
+          - [toan-25, "Tia nước có phải đường parabol?", "Đo độ rơi y ở 5 khoảng cách x, tính y/x² cho từng điểm và kết luận có cơ sở: tia nước gần parabol nếu các tỉ số lệch nhau dưới 20%", "Is a water jet a parabola?", "Measure the drop y at 5 distances x, compute y/x² for each, and conclude with evidence: the jet is close to a parabola if the ratios agree within 20%"]
+          - [toan-26, "Gấp tờ giấy 42 lần có chạm tới Mặt Trăng?", "Đo độ dày 1 tờ qua 100 tờ, tính độ dày sau n lần gấp bằng 2ⁿ, tìm n nhỏ nhất vượt khoảng cách Trái Đất – Mặt Trăng, và so với cách thêm từng tờ", "Could folding paper 42 times reach the Moon?", "Measure one sheet via 100 sheets, work out the thickness after n folds as 2ⁿ, find the first n past the Earth–Moon distance, and compare with adding one sheet at a time"]
+          - [toan-27, "Xếp một người và cả nước lên cùng một sợi dây?", "Đặt đúng 5 số lên dây theo thang đều và thang lôgarit, tính vị trí bằng log₁₀, nói được 1 trường hợp nên dùng thang lôgarit", "One person and a whole country on the same rope?", "Place 5 numbers correctly on an even scale and a log scale, work out positions with log₁₀, and name 1 situation where a log scale fits"]
+          - [toan-28, "Hộp giấy nào đựng được nhiều nhất?", "Gấp 5 hộp và đong để thấy có cỡ tốt nhất; viết V(x) = x(21 − 2x)(29,7 − 2x), giải V'(x) = 0 ra x ≈ 4 cm", "Which paper box holds the most?", "Make and fill 5 boxes to see there is a best size; write V(x) = x(21 − 2x)(29.7 − 2x) and solve V'(x) = 0 to get x ≈ 4 cm"]
+      - ten: "Bậc E · Cấp 2 · Dữ liệu, xác suất, lập luận"
+        ten_en: "Level E · Level 2 · Data, probability, reasoning"
+        bai:
+          - [toan-29, "23 người có hay trùng ngày sinh?", "Mô phỏng 20 lượt bằng xúc xắc và so với 1 − 360/1296 ≈ 72%; tính đúng xác suất có ít nhất 2 người trùng ngày sinh trong 23 người (≈ 50,7%) bằng biến cố đối", "Do 23 people often share a birthday?", "Simulate 20 rounds with a die and compare with 1 − 360/1296 ≈ 72%; correctly work out the chance that at least 2 of 23 people share a birthday (≈ 50.7%) using the complement"]
+          - [toan-30, "Xét nghiệm dương tính thì chắc chắn mắc bệnh?", "Vẽ cây tần số cho 1000 người giả định, tính P(bệnh | dương tính) ≈ 27%, giải thích vì sao thấp hơn 90%, và tính lại đúng khi tỉ lệ bệnh là 20%", "Does a positive test mean you're definitely ill?", "Draw a frequency tree for 1000 imaginary people, find P(ill | positive) ≈ 27%, explain why it is below 90%, and redo it correctly with a 20% illness rate"]
+          - [toan-31, "Ai ném đều tay hơn?", "Ghi 8 lần ném của 2 người, tính đúng số trung bình, khoảng biến thiên và độ lệch chuẩn; chọn người đều tay hơn và nói lý do bằng số", "Who throws more consistently?", "Record 8 throws each for 2 people, correctly work out mean, range and standard deviation, and choose the more consistent thrower with a numerical reason"]
+          - [toan-32, "Đúng 40 lần có phải luôn đúng?", "Tìm phản ví dụ n = 40 cho mệnh đề 'n² + n + 41 luôn là số nguyên tố', nói khác biệt giữa kiểm tra và chứng minh, và chứng minh được n² + n luôn chẵn", "True 40 times: always true?", "Find the counterexample n = 40 to 'n² + n + 41 is always prime', explain the difference between checking and proving, and prove that n² + n is always even"]
+      - ten: "Bậc E · Cấp 3 · Lượng giác, vectơ, toạ độ"
+        ten_en: "Level E · Level 3 · Trigonometry, vectors, coordinates"
+        bai:
+          - [toan-33, "Đo chiều cao toà nhà mà không đến được chân nhà?", "Làm thước đo góc nâng, kiểm trên một vật biết chiều cao (lệch dưới 10%), rồi đo một toà nhà từ 2 chỗ đứng và tính được chiều cao", "How tall is a building you can't walk up to?", "Make a clinometer, test it on a known height (within 10%), then measure a building from 2 spots and work out its height"]
+          - [toan-34, "Bánh xe quay thì một điểm trên vành vẽ ra đường gì?", "Đo độ cao chấm ở 9 vị trí từ 0° đến 360°, vẽ đồ thị, nhận ra dạng y = R sin x, nói đúng biên độ và chu kỳ", "A wheel turns: what path does a point on its rim trace?", "Measure the dot's height at 9 positions from 0° to 360°, graph it, recognise y = R sin x, and state the amplitude and period correctly"]
+          - [toan-35, "Vẽ thẳng mà sao nét bút lại chéo?", "Tạo nét chéo bằng thước trượt, vẽ hai vectơ và tổng của chúng theo quy tắc hình bình hành, và chỉ được hướng cần vẽ để nét đi thẳng lên", "You drew straight, so why is the line slanted?", "Make a slanted line with a sliding ruler, draw the two vectors and their sum by the parallelogram rule, and show which way to draw so the line goes straight up"]
+          - [toan-36, "Ba khoảng cách có tìm ra một điểm?", "Tìm đúng điểm bí mật từ 3 khoảng cách bằng compa (lệch dưới 3 mm), giải thích vì sao 2 khoảng cách chưa đủ, viết đúng phương trình 1 đường tròn trên hệ trục", "Can three distances pin down a point?", "Find the secret point from 3 distances with compasses (within 3 mm), explain why 2 distances aren't enough, and write the equation of 1 circle on coordinate axes"]
+
+  - slug: khoa-hoc
+    slug_en: science
+    lop: m-kh
+    ten: Khoa học
+    ten_en: Science
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
+    mo_ta: Đoán, thử, ghi lại, tự sửa điều mình đoán sai. Thí nghiệm an toàn tại nhà.
+    mo_ta_en: Predict, test, record, and fix your own wrong guesses. Safe experiments at home.
+    gioi_thieu: >-
+      Bậc B (lớp 1–3) có mười hai bài quan sát, phân loại, cơ thể và bầu trời. Bậc C (lớp 4–5) có mười hai bài về chất, lực, điện, cơ thể và sự sống. Bậc D (lớp 6–9) và E (lớp 10–12)
+      mỗi bậc mười hai bài, dùng thuật ngữ Khoa học tự nhiên 6–9 và Vật lí, Hoá học, Sinh học 10–12. Mỗi bài chỉ đổi một yếu tố,
+      có bảng ghi kết quả và mục An toàn. Không điện lưới, pin lithium, nước sôi, lửa
+      hay hoá chất tẩy rửa.
+    gioi_thieu_en: >-
+      Level B (grades 1–3) has twelve lessons on observing, sorting, the body and the sky. Level C (grades 4–5) has twelve lessons on materials, forces, electricity, the body and living things. Levels D (grades 6–9)
+      and E (grades 10–12) have twelve each, using the terms of Vietnamese Natural Science 6–9 and Physics, Chemistry, Biology 10–12.
+      Each changes only one thing at a time, with a results table and a Safety box. No mains electricity,
+      lithium batteries, boiling water, flames or cleaning chemicals.
+    cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Quan sát, phân loại"
+        ten_en: "Level B (grades 1–3) · Level 1 · Observe and sort"
+        bai:
+          - [kh-37, "Vật nào chìm, vật nào nổi?", "Đoán trước cho 8 vật, thả thử, xếp đúng hai nhóm chìm và nổi, và tự khoanh những lần mình đoán sai", "Which things sink and which float?", "Guess for 8 things, test them, sort them into sinkers and floaters, and circle the guesses that were wrong"]
+          - [kh-38, "Nam châm hút những gì?", "Thử 8 vật với nam châm, xếp đúng 2 nhóm, và nói được \"nam châm hút một số vật bằng sắt, không hút gỗ, nhựa, giấy\"", "What does a magnet pick up?", "Test 8 objects with a magnet, sort them into 2 groups, and say \"a magnet pulls some iron things, not wood, plastic or paper\""]
+          - [kh-39, "Âm thanh từ đâu ra?", "Chỉ ra được 3 chỗ \"đang rung\" khi có tiếng (cổ, màng bọc, dây chun), và nói \"có tiếng là có cái gì đó rung\"", "Where does sound come from?", "Point to 3 things that shake when there is a sound (throat, cling film, rubber band), and say \"a sound means something is shaking\""]
+          - [kh-40, "Vũng nước đi đâu mất?", "Đánh dấu mực nước 3 lần, nói được đĩa nào cạn nhanh hơn, và nói \"nước không mất, nước bay vào không khí\"", "Where does a puddle go?", "Mark the water level 3 times, say which saucer dried faster, and say \"the water is not gone, it went into the air\""]
+          - [kh-41, "Cái gì cho ánh sáng đi qua?", "Thử 6 vật với đèn pin, xếp đúng 3 nhóm (trong suốt, mờ, chắn sáng), và chỉ ra 1 đồ dùng trong nhà cần mỗi loại", "What lets light through?", "Test 6 things with a torch, sort them into 3 groups (clear, frosted, blocks light), and name 1 household use for each"]
+          - [kh-42, "Bóng dài ra hay ngắn lại?", "Đo bóng hộp sữa 2 lần (đèn cao, đèn thấp) bằng gang tay, và nói được \"đèn càng thấp, bóng càng dài\"", "Does a shadow grow or shrink?", "Measure a carton's shadow twice (torch high, torch low) in hand spans, and say \"the lower the light, the longer the shadow\""]
+      - ten: "Bậc B · Cấp 2 · Cơ thể và bầu trời"
+        ten_en: "Level B · Level 2 · The body and the sky"
+        bai:
+          - [kh-43, "Hít vào, thở ra: ngực đổi thế nào?", "Đo vòng ngực 2 lần bằng sợi len, đánh dấu và so sánh, và nói \"hít vào thì ngực phồng ra vì phổi chứa thêm không khí\"", "Breathing in and out: how does your chest change?", "Measure the chest twice with yarn, mark and compare, and say \"breathing in, the chest gets bigger because the lungs fill with air\""]
+          - [kh-44, "Tay gập được ở đâu?", "Đếm đúng số khớp trên 1 ngón tay (3 chỗ gập), và giải thích bằng 1 câu vì sao không có khớp khuỷu tay thì khó đưa thức ăn lên miệng", "Where can your arm bend?", "Count the bending places on 1 finger (3), and explain in 1 sentence why eating is hard without an elbow joint"]
+          - [kh-45, "Tay, tai, mũi đoán đồ vật giỏi đến đâu?", "Đoán 9 đồ vật bằng 3 giác quan (mỗi giác quan 3 vật), ghi đúng sai, và nói \"giác quan gửi tin lên não, não đoán ra\"", "How well can hands, ears and nose guess things?", "Guess 9 objects with 3 senses (3 each), record right and wrong, and say \"the senses send messages to the brain, and the brain works it out\""]
+          - [kh-46, "Mặt Trời mọc ở đâu?", "Chỉ đúng hướng Mặt Trời mọc và lặn nhìn từ nhà mình, và gọi tên hướng đông, tây", "Where does the Sun rise?", "Point to where the Sun rises and sets as seen from home, and name east and west"]
+          - [kh-47, "Vì sao có ngày và đêm?", "Xoay quả cam trước đèn pin và chỉ ra nửa ngày, nửa đêm, rồi nói \"Trái Đất tự quay nên có ngày và đêm\"", "Why do we have day and night?", "Turn an orange in front of a torch, show the day half and the night half, and say \"the Earth spins, so we get day and night\""]
+          - [kh-48, "Mặt Trăng đổi hình thế nào?", "Vẽ Mặt Trăng ít nhất 5 tối trong 2 tuần, xếp đúng thứ tự từ lưỡi liềm đến tròn, và nói \"trăng không thay đổi thật, ta thấy phần được chiếu sáng khác nhau\"", "How does the Moon change shape?", "Draw the Moon on at least 5 evenings in 2 weeks, put the drawings in order from crescent to full, and say \"the Moon doesn't really change; we see different amounts of its lit side\""]
+      - ten: "Bậc C (lớp 4–5) · Cấp 1 · Chất và lực"
+        ten_en: "Level C (grades 4–5) · Level 1 · Materials and forces"
+        bai:
+          - [kh-01, "Đường biến đi đâu khi hoà vào nước?", "Cân trước và sau, nói \"không mất, mà tan\"", "Where does sugar go when it dissolves?", "Weigh before and after; say \"not gone, dissolved\""]
+          - [kh-02, "Cái gì tan, cái gì không, vì sao khó đoán?", "Dự đoán, thử, phân loại 6 chất", "What dissolves and what doesn't, and why is it hard to guess?", "Predict, test and sort 6 substances"]
+          - [kh-03, "Nước đá tan nhanh hơn ở đâu?", "So sánh, chỉ đổi 1 yếu tố", "Where does ice melt faster?", "Compare, changing only one thing"]
+          - [kh-04, "Vật nặng có rơi nhanh hơn không?", "Thử và tự sửa điều mình đoán sai", "Do heavy things fall faster?", "Test it and correct your own wrong guess"]
+          - [kh-05, "Đẩy, kéo: ai thắng?", "Vẽ mũi tên lực, nói về ma sát", "Push or pull: who wins?", "Draw force arrows and talk about friction"]
+          - [kh-06, "Mặt nào trơn nhất?", "Đo quãng trượt, lập bảng", "Which surface is the most slippery?", "Measure sliding distance and make a table"]
+      - ten: "Bậc C · Cấp 2 · Điện, cơ thể, sự sống"
+        ten_en: "Level C · Level 2 · Electricity, the body, living things"
+        bai:
+          - [kh-07, "Làm đèn sáng cần mấy dây?", "Lắp mạch kín, giải thích vòng khép kín", "How many wires does it take to light a bulb?", "Build a closed circuit and explain the loop"]
+          - [kh-08, "Cái gì cho điện đi qua?", "Phân loại 8 vật", "What lets electricity through?", "Sort 8 objects"]
+          - [kh-09, "Tim đập bao nhiêu lần một phút?", "Đo lúc nghỉ và sau khi nhảy", "How many times does your heart beat in a minute?", "Measure at rest and after jumping"]
+          - [kh-10, "Phổi thổi ra được bao nhiêu hơi?", "Đo 2 lần, so sánh", "How much air can your lungs blow out?", "Measure twice and compare"]
+          - [kh-11, "Hạt đậu cần gì để nảy mầm?", "Thử 3 điều kiện, ghi nhật ký 7 ngày", "What does a bean need to sprout?", "Test 3 conditions and keep a 7-day log"]
+          - [kh-12, "Bánh mì để lâu có gì lạ?", "Quan sát qua túi kín, ghi 5 ngày", "What happens to old bread?", "Observe through a sealed bag for 5 days"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Hỗn hợp, bay hơi, biến dạng"
+        ten_en: "Level D (grades 6–9) · Level 1 · Mixtures, evaporation, stretching"
+        bai:
+          - [kh-13, "Muối tan trong nước rồi, lấy lại được không?", "Tách cát, muối, nước bằng lọc và phơi; lấy lại ít nhất 15/20 g muối", "Salt dissolved in water: can we get it back?", "Separate sand, salt and water by filtering and drying; recover at least 15 of 20 g of salt"]
+          - [kh-14, "Mực bút dạ đen có mấy màu?", "Tách mực 3 bút trên giấy lọc, chỉ đúng bút nào là hỗn hợp", "How many colours are in black felt-tip ink?", "Separate 3 inks on filter paper and say which pen is a mixture"]
+          - [kh-15, "Khăn nào khô trước?", "Nêu yếu tố đổi, đo, giữ nguyên; vẽ đồ thị 2 khăn, kết luận có số", "Which towel dries first?", "Name what is changed, measured and kept; graph 2 towels and conclude with a number"]
+          - [kh-16, "Treo thêm nước, dây chun dãn thêm bao nhiêu?", "Vẽ đồ thị độ dãn theo khối lượng, dự đoán lệch dưới 1 cm", "Add more water: how much further does the rubber band stretch?", "Graph stretch against mass and predict within 1 cm"]
+      - ten: "Bậc D · Cấp 2 · Âm, ánh sáng, từ"
+        ten_en: "Level D · Level 2 · Sound, light, magnetism"
+        bai:
+          - [kh-17, "Dây chun kêu cao hay thấp do đâu?", "Tách âm to với âm cao; nói: to do biên độ, cao do tần số", "What makes a rubber band sound high or low?", "Tell loud from high; loudness is amplitude, pitch is frequency"]
+          - [kh-18, "Đèn lại gần, bóng to ra bao nhiêu?", "Đo bóng ở 4 vị trí, vẽ tia sáng dự đoán vị trí thứ 5 lệch dưới 2 cm", "Move the torch closer: how much bigger does the shadow get?", "Measure the shadow at 4 positions and draw rays to predict a fifth within 2 cm"]
+          - [kh-19, "Ảnh trong gương nằm ở đâu?", "Đo được ảnh cách gương bằng vật cách gương, lệch dưới 0,5 cm", "Where is the image in a mirror?", "Show the image is as far behind the mirror as the object is in front, within 0.5 cm"]
+          - [kh-20, "Cây kim khâu có thành la bàn được không?", "Làm kim nhiễm từ, thả nổi, chỉ Bắc–Nam lệch dưới 20°", "Can a sewing needle become a compass?", "Magnetise and float a needle that points north–south within 20°"]
+      - ten: "Bậc D · Cấp 3 · Khối lượng riêng, acid–base, phản xạ, khúc xạ"
+        ten_en: "Level D · Level 3 · Density, acids and bases, reactions, refraction"
+        bai:
+          - [kh-21, "Quả trứng chìm hay nổi?", "Tính khối lượng riêng của trứng, làm trứng nổi bằng muối và giải thích", "Does an egg sink or float?", "Work out the egg's density, float it with salt and explain why"]
+          - [kh-22, "Nước bắp cải tím đổi màu thế nào?", "Làm chất chỉ thị, xếp 6 dung dịch, chỉ đúng 2 acid và 1 base", "How does red cabbage water change colour?", "Make an indicator, line up 6 liquids, identify 2 acids and 1 base"]
+          - [kh-23, "Con phản xạ nhanh cỡ nào?", "Bắt thước rơi, đổi cm ra giây, so lúc tập trung và lúc phân tâm", "How fast are your reactions?", "Catch a falling ruler, convert cm to seconds, compare focused and distracted"]
+          - [kh-24, "Đồng xu hiện ra khi rót nước?", "Vẽ tia sáng gãy ở mặt nước, giải thích ống hút trông gãy", "Does a coin appear when you pour in water?", "Draw the ray bending at the surface and explain the 'broken' straw"]
+      - ten: "Bậc E (lớp 10–12) · Cấp 1 · Lực, năng lượng, mạch điện"
+        ten_en: "Level E (grades 10–12) · Level 1 · Forces, energy, circuits"
+        bai:
+          - [kh-25, "Con lắc dài gấp 4, chu kỳ gấp mấy?", "Đo chu kỳ 4 độ dài dây, thấy dài gấp 4 thì chu kỳ gấp 2, tính g lệch dưới 10%", "Make a pendulum 4 times longer: how much longer is each swing?", "Time 4 string lengths, find 4× length gives 2× period, and work out g within 10%"]
+          - [kh-26, "Quả bóng nảy lại còn bao nhiêu năng lượng?", "Đo độ cao 5 lần nảy, tính phần cơ năng còn lại mỗi lần, so 2 loại bóng", "How much energy does a bouncing ball keep?", "Measure 5 bounce heights, work out the energy kept each bounce, compare 2 balls"]
+          - [kh-27, "Nghiêng bao nhiêu thì cục tẩy bắt đầu trượt?", "Đo góc trượt trên 3 mặt, tính hệ số ma sát bằng tan α", "How steep before the eraser starts to slide?", "Measure the slip angle on 3 surfaces and find the friction coefficient as tan α"]
+          - [kh-28, "Hai bóng đèn mắc nối tiếp hay song song thì sáng hơn?", "Lắp 2 kiểu mạch bằng pin AA, so độ sáng, giải thích bằng dòng điện và hiệu điện thế", "Two bulbs in series or parallel: which are brighter?", "Build both circuits with AA batteries, compare brightness, explain with current and voltage"]
+      - ten: "Bậc E · Cấp 2 · Phản ứng hoá học và pin"
+        ten_en: "Level E · Level 2 · Chemical reactions and cells"
+        bai:
+          - [kh-29, "Viên sủi tan nhanh hơn khi nào?", "Đo thời gian ở 2 nhiệt độ và 2 kích thước hạt, nêu 2 yếu tố làm phản ứng nhanh hơn", "When does a fizzy tablet dissolve faster?", "Time it at 2 temperatures and 2 particle sizes; name 2 factors that speed up a reaction"]
+          - [kh-30, "Sủi bọt rồi, khối lượng đi đâu?", "Cân trước và sau phản ứng trong cốc hở, so khối lượng mất với số tính theo phương trình", "It fizzed: where did the mass go?", "Weigh before and after in an open cup; compare the mass lost with the chemical equation"]
+          - [kh-31, "Đinh sắt gỉ nhanh nhất ở đâu?", "Đặt 4 đinh trong 4 điều kiện 7 ngày, xếp mức gỉ, nêu 2 thứ sắt cần để gỉ", "Where does an iron nail rust fastest?", "Keep 4 nails in 4 conditions for 7 days, rank the rust, name the 2 things iron needs to rust"]
+          - [kh-32, "Quả chanh có thành pin được không?", "Làm pin chanh với 2 kim loại, đo hiệu điện thế, nối 3 quả để tăng", "Can a lemon be a battery?", "Make a lemon cell with 2 metals, measure the voltage, join 3 to raise it"]
+      - ten: "Bậc E · Cấp 3 · Tế bào, enzyme, di truyền, tiến hoá"
+        ten_en: "Level E · Level 3 · Cells, enzymes, inheritance, evolution"
+        bai:
+          - [kh-33, "Lát khoai tây trong nước muối nặng lên hay nhẹ đi?", "Cân lát khoai trong 4 nồng độ muối, vẽ đồ thị, tìm nồng độ khối lượng không đổi", "Does potato in salt water get heavier or lighter?", "Weigh slices in 4 salt strengths, graph it, find where mass stays the same"]
+          - [kh-34, "Men nở thổi bóng bay nhanh nhất khi nào?", "So 3 chai men, đo vòng bóng sau 20 phút, giải thích bằng enzyme và hô hấp tế bào", "When does yeast blow up a balloon fastest?", "Compare 3 yeast bottles, measure the balloons after 20 minutes, explain with enzymes and respiration"]
+          - [kh-35, "Tung đồng xu: con lai mang tính trạng lặn chiếm bao nhiêu?", "Mô phỏng 40 lần lai Aa × Aa bằng 2 đồng xu, so với 1 : 2 : 1 và 3 : 1", "Toss coins: how many offspring show the recessive trait?", "Simulate 40 Aa × Aa crosses with 2 coins and compare with 1 : 2 : 1 and 3 : 1"]
+          - [kh-36, "Hạt màu nào còn lại trên tấm vải hoa?", "Mô phỏng chọn lọc qua 3 thế hệ bằng hạt 2 màu, vẽ biểu đồ, giải thích chọn lọc không có “ý định”", "Which coloured beans survive on the patterned cloth?", "Simulate selection over 3 generations with 2-colour beans, chart it, explain that selection has no 'intention'"]
+
+  - slug: hoi-nguon
+    slug_en: asking-sources
+    lop: m-su
+    ten: Hỏi nguồn
+    ten_en: Asking about sources
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
+    mo_ta: "Lịch sử theo cách hỏi nguồn: Ai nói? Bằng chứng đâu? Còn ai kể khác?"
+    mo_ta_en: "History by asking about sources: Who says so? What is the evidence? Who tells it differently?"
+    nhay_cam: true
+    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026 (su-01..10, và su-11..30 bậc D–E): ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
+    cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Trước và sau, dấu vết"
+        ten_en: "Level B (grades 1–3) · Level 1 · Before and after, traces"
+        bai:
+          - [su-31, "Hôm qua, hôm nay, ngày mai", "Xếp đúng 6 thẻ vào 3 cột hôm qua, hôm nay, ngày mai, và với 2 thẻ nói được \"con biết vì…\"", "Yesterday, today, tomorrow", "Sort 6 cards into 3 columns (yesterday, today, tomorrow) and, for 2 of them, say \"I know because…\""]
+          - [su-32, "Hồi bé con khác bây giờ thế nào?", "So 1 đồ cũ với 1 đồ bây giờ, nói 2 điều khác nhau, và 1 điều suy ra có \"vì thấy…\"", "How were you different when you were little?", "Compare 1 old item with 1 current one, name 2 differences, and make 1 inference with \"because I see…\""]
+          - [su-33, "Hồi 7 tuổi, ông bà và bố mẹ chơi gì?", "Hỏi 2 người lớn 2 câu, ghi câu trả lời vào bảng 3 thế hệ, và nói 1 điều giống, 1 điều khác", "What did grandparents and parents play at age 7?", "Ask 2 adults 2 questions, record the answers in a 3-generation table, and name 1 thing the same and 1 different"]
+          - [su-34, "Dấu vết trong nhà kể chuyện gì?", "Tìm 3 dấu vết, mỗi dấu vết nói 1 câu đoán có \"vì thấy…\", và hỏi 1 người lớn để kiểm", "What stories do marks around the home tell?", "Find 3 marks, make 1 guess about each with \"because I see…\", and ask 1 adult to check"]
+      - ten: "Bậc B · Cấp 2 · Thấy, nghe kể, ghi nguồn"
+        ten_en: "Level B · Level 2 · Seen, told, noting sources"
+        bai:
+          - [su-35, "Con thấy tận mắt hay nghe kể lại?", "Phân loại đúng 6 việc vào \"con thấy\" và \"con nghe kể\", và nói việc nào mình chắc hơn, vì sao", "Did you see it or hear about it?", "Sort 6 events correctly into \"I saw\" and \"I was told\", and say which you are surer about and why"]
+          - [su-36, "Lời kể đổi thế nào khi qua nhiều người?", "Chơi 2 lượt truyền tin, chỉ ra 2 chỗ bị đổi, và nói 1 cách giữ tin đúng (viết ra, hỏi người kể đầu tiên)", "How does a story change as it passes along?", "Play 2 rounds of pass-the-message, point out 2 changes, and name 1 way to keep it right (write it down, ask the first teller)"]
+          - [su-37, "Làm nhãn bảo tàng cho hộp kỷ niệm", "Viết 3 nhãn đủ 3 dòng (Cái gì, Khi nào, Ai kể), và chỉ ra 1 ô mình chưa chắc, ghi \"?\"", "Museum labels for a memory box", "Write 3 labels with all 3 lines (What, When, Who told) and mark 1 uncertain box with \"?\""]
+          - [su-38, "Những ngày kỉ niệm của nhà mình", "Đánh dấu 4 ngày kỉ niệm trên lịch, xếp theo thứ tự trong năm, và ghi nguồn cho mỗi ngày (giấy tờ, ảnh, lời kể)", "Our family's special days", "Mark 4 special days on a calendar, order them through the year, and note a source for each (a document, a photo, an account)"]
+      - ten: "Bậc C · Tư liệu gia đình"
+        ten_en: "Level C · Family sources"
+        bai:
+          - [su-01, "Đồ vật này kể gì về người dùng nó?", "3 điều suy ra, mỗi điều có \"vì thấy…\"", "What does this object tell us about its owner?", "3 inferences, each with \"because I see…\""]
+          - [su-02, "Cái này bao nhiêu tuổi, đoán bằng gì?", "Xếp 3 đồ theo thời gian, nêu dấu hiệu", "How old is this, and how can we tell?", "Order 3 objects by age and name the clues"]
+          - [su-03, "Ảnh này ai chụp, để làm gì?", "Nói ai, khi nào, ở đâu, vì sao", "Who took this photo, and why?", "Say who, when, where and why"]
+          - [su-04, "Ngoài khung ảnh có gì?", "Nêu điều ảnh không cho biết", "What lies outside the photo?", "Name what the photo does not tell us"]
+          - [su-05, "Ngày xưa ông bà đi học thế nào?", "3 câu hỏi, 3 câu trả lời ghi lại", "What was school like for grandparents?", "3 questions, 3 answers written down"]
+          - [su-06, "Trí nhớ có sai không?", "Tìm 2 chi tiết khác giữa 2 lần kể", "Can memory be wrong?", "Find 2 details that differ between two tellings"]
+          - [su-07, "Hai người kể một ngày khác nhau ở đâu?", "Bảng giống và khác", "Where do two people's stories of one day differ?", "A same-and-different table"]
+          - [su-08, "Làm sao biết ai nhớ đúng hơn?", "Dùng nguồn thứ ba để kiểm 1 chi tiết", "How can we tell who remembers better?", "Use a third source to check one detail"]
+          - [su-09, "Tờ lịch cũ, giấy khen là loại nguồn gì?", "Phân biệt nguồn làm lúc đó và lời kể về sau", "What kind of source is an old calendar or a certificate?", "Tell sources made at the time from later accounts"]
+          - [su-10, "Dòng thời gian nhà mình", "Xếp 6 sự kiện, mỗi sự kiện ghi nguồn", "Our family timeline", "Order 6 events, each with its source"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Sử liệu và thời gian"
+        ten_en: "Level D (grades 6–9) · Level 1 · Sources and time"
+        bai:
+          - [su-11, "Chuyện đã xảy ra và chuyện được kể lại khác nhau thế nào?", "Với 1 sự kiện trong nhà, viết 3 bản kể và chỉ ra 2 chỗ khác do người kể chọn", "How is what happened different from what is told?", "For 1 family event, write 3 accounts and point out 2 differences the tellers chose"]
+          - [su-12, "Tư liệu gốc hay tư liệu kể lại?", "Phân loại đúng 7/8 tư liệu, nêu lý do", "Primary source or later account?", "Sort 7 of 8 sources correctly and give reasons"]
+          - [su-13, "Trước Công nguyên đếm năm thế nào?", "Đổi 5 năm sang thế kỷ, tính khoảng cách giữa 2 năm có TCN", "How do we count years before the Common Era?", "Convert 5 years to centuries and work out the gap between 2 years when one is BCE"]
+          - [su-14, "Nhà khảo cổ biết gì từ đồ người ta bỏ đi?", "Từ 10 món đồ bỏ đi đã rửa sạch, suy ra 3 điều về một gia đình, mỗi điều có \"vì thấy…\"", "What can an archaeologist learn from what people throw away?", "From 10 cleaned discarded items, infer 3 things about a household, each with \"because I see…\""]
+      - ten: "Bậc D · Cấp 2 · Đọc kỹ một nguồn"
+        ten_en: "Level D · Level 2 · Reading one source closely"
+        bai:
+          - [su-15, "Ai viết, viết cho ai, để làm gì?", "Điền đủ 4 ô ai, khi nào, cho ai, để làm gì cho 3 nguồn", "Who wrote it, for whom, and why?", "Fill in who, when, for whom and why for 3 sources"]
+          - [su-16, "Một tấm bia kể gì, không kể gì?", "Liệt kê 3 điều bia nói và 2 điều bia không nói", "What does a stone inscription tell, and leave out?", "List 3 things the inscription says and 2 it does not"]
+          - [su-17, "Bản đồ cũ cho biết người vẽ biết gì?", "Chỉ ra 3 chỗ bản đồ thế giới thế kỷ XV–XVI khác bản đồ nay, giải thích bằng hiểu biết thời đó", "What does an old map show about its maker's knowledge?", "Point out 3 ways a 15th–16th century world map differs from today's and explain them by what people knew then"]
+          - [su-18, "Khu phố nhà mình đổi thế nào?", "Lập bảng xưa và nay 5 dòng, mỗi dòng ghi nguồn", "How has our neighbourhood changed?", "Make a then-and-now table of 5 rows, each with its source"]
+      - ten: "Bậc D · Cấp 3 · So sánh và đối chiếu nguồn"
+        ten_en: "Level D · Level 3 · Comparing and checking sources"
+        bai:
+          - [su-19, "Hai nguồn kể khác nhau, tin bên nào?", "Viết 3 câu so sánh, mỗi câu dẫn 1 chi tiết của nguồn", "Two sources disagree: which do we trust?", "Write 3 comparison sentences, each citing a detail from a source"]
+          - [su-20, "Phát minh nào đổi đời sống nhà mình?", "Dòng thời gian 6 đồ dùng qua 3 thế hệ, mỗi mốc có nguồn", "Which inventions changed life at home?", "A timeline of 6 household items across 3 generations, each with a source"]
+          - [su-21, "Con số trong sử: ai đếm, đếm thế nào?", "Với 1 bảng số liệu, nêu nguồn, cách đếm và 1 điều bảng không cho biết", "Numbers in history: who counted, and how?", "For 1 data table, name the source, how it was counted and 1 thing it does not tell"]
+          - [su-22, "Viết một đoạn sử có chú thích nguồn", "Đoạn 150 chữ, ít nhất 3 chú thích, có câu \"còn chưa biết…\"", "Write a short history with source notes", "150 words, at least 3 source notes, and a \"still unknown…\" sentence"]
+      - ten: "Bậc E (lớp 10–12) · Cấp 1 · Sử học là gì"
+        ten_en: "Level E (grades 10–12) · Level 1 · What history writing is"
+        bai:
+          - [su-23, "Ai xây kim tự tháp: sử cũ kể khác khảo cổ thế nào?", "Nêu 2 nguồn và 1 lý do vì sao mỗi nguồn kể như vậy", "Who built the pyramids: how do old accounts differ from archaeology?", "Name 2 sources and 1 reason each tells it that way"]
+          - [su-24, "Người kể có thật sự ở đó không?", "Dùng 4 tiêu chí chấm độ tin cậy của 1 nguồn du ký", "Was the writer really there?", "Use 4 criteria to rate how reliable 1 travel account is"]
+          - [su-25, "Vì sao người xưa khắc luật lên đá?", "Trả lời ai, cho ai, để làm gì và 1 điều văn bản cho biết về xã hội đó", "Why did ancient people carve laws in stone?", "Answer who, for whom and why, and 1 thing the text shows about that society"]
+          - [su-26, "Ảnh này có thật, chú thích có đúng?", "Kiểm 3 ảnh trên mạng bằng tìm ảnh ngược và đọc ngang, ghi kết quả", "Is this photo real, and is its caption right?", "Check 3 online photos with reverse image search and lateral reading, and record the results"]
+      - ten: "Bậc E · Cấp 2 · Diễn giải và tranh luận"
+        ten_en: "Level E · Level 2 · Interpretation and debate"
+        bai:
+          - [su-27, "Cùng một cuộc cải cách, sao có hai cách đánh giá?", "Tóm tắt 2 cách đánh giá, chỉ ra mỗi bên dựa vào bằng chứng nào", "One reform, two verdicts: why?", "Summarise 2 assessments and show what evidence each rests on"]
+          - [su-28, "Tên đường, tượng đài, ngày kỷ niệm kể gì?", "Với 1 tên đường gần nhà, tìm năm đặt tên, nơi quyết định và nguồn ghi lại, không đánh giá", "What do street names, monuments and anniversaries tell us?", "For 1 nearby street name, find when it was named, who decided and where it is recorded, without judging"]
+          - [su-29, "Phỏng vấn lịch sử truyền miệng cho đúng cách", "Làm 1 buổi phỏng vấn 20 phút: xin đồng ý, ghi lại, chép lại, đối chiếu 1 chi tiết", "Doing an oral history interview properly", "Hold a 20-minute interview: ask consent, record, transcribe and check 1 detail"]
+          - [su-30, "Dự án: viết lịch sử một nơi chốn", "Bài 600–800 chữ về chợ, trường hoặc con phố, có ít nhất 3 loại nguồn và mục \"còn chưa biết\"", "Project: write the history of a place", "600–800 words on a market, school or street, with at least 3 kinds of source and a \"still unknown\" section"]
+    gioi_thieu: >-
+      Con tập đọc đồ vật, ảnh cũ và lời kể của người trong nhà như một nhà sử học nhỏ.
+      Bậc C chỉ dùng tư liệu gia đình và đồ vật hằng ngày. Ba câu hỏi lặp lại ở mọi bài:
+      Ai nói? Bằng chứng đâu? Còn ai kể khác? Bậc D–E chuyển sang tư liệu ngoài gia đình
+      và tập phân biệt chuyện đã xảy ra với chuyện được viết lại. Mạch này dạy cách đọc nguồn,
+      không dạy lại nội dung sử của trường.
+    gioi_thieu_en: >-
+      Children practise reading objects, old photos and family stories like a young historian.
+      Level C uses only family materials and everyday objects. Three questions repeat in every
+      lesson: Who says so? What is the evidence? Who tells it differently? Levels D–E move to
+      sources outside the family and practise telling what happened from how it was written
+      up. This strand teaches how to read sources; it does not re-teach school history.
+
+  - slug: doc-p4c
+    slug_en: reading-p4c
+    lop: m-doc
+    ten: Đọc và P4C
+    ten_en: Reading and P4C
+    bac: "B–C (6–11 tuổi)"
+    bac_en: "B–C (ages 6–11)"
+    mo_ta: Đọc to cùng nhau và hỏi những câu không có đáp án sẵn (Philosophy for Children).
+    mo_ta_en: Reading aloud together and asking questions with no ready-made answer (Philosophy for Children).
+    gioi_thieu: >-
+      Đọc to, nói về nhân vật, rồi cùng nhau nghĩ về một câu hỏi lớn. P4C không có đáp án đúng:
+      giá trị nằm ở việc nghe nhau, nêu lý do và đổi ý khi có lý do tốt hơn.
+    gioi_thieu_en: >-
+      Read aloud, talk about the characters, then think together about a big question. P4C has no
+      right answer: the value lies in listening to each other, giving reasons and changing your mind
+      when there is a better reason.
+    cap:
+      - ten: "Đọc cùng con · Cấp 1 · Đọc to, nhìn tranh, kể lại"
+        ten_en: "Reading together · Level 1 · Read aloud, look, retell"
+        bai:
+          - ["doc-01", "Đọc to cùng nhau: từ mới hôm nay", "Con dùng đúng 3 từ mới trong câu của mình sau 1 tuần", "Reading aloud together: today's new words", "Use 3 new words correctly in sentences of their own after 1 week"]
+          - ["doc-02", "Nhân vật nghĩ gì lúc này?", "Con nêu cảm xúc của nhân vật và chỉ 1 dẫn chứng trong tranh, đúng ở 2 trong 3 lần dừng", "What is the character thinking now?", "Name a character's feeling and point to 1 piece of evidence in the picture, on 2 of 3 stops"]
+          - ["doc-03", "Kết truyện khác thì sao?", "Con kể một kết truyện khác, giữ đúng tính của nhân vật, và nói vì sao kết đó hợp", "What if the story ended differently?", "Tell a different ending that keeps the character true to themselves, and say why it fits"]
+      - ten: "Đọc cùng con · Cấp 2 · Đọc và đối thoại"
+        ten_en: "Reading together · Level 2 · Reading and dialogue"
+        bai:
+          - ["doc-04", "Nói dối để người khác vui có được không?", "Con nói \"con đồng ý / không đồng ý vì…\" và nêu được 1 cách nói thật mà vẫn tử tế", "Is it OK to lie to make someone happy?", "Say \"I agree / disagree because…\" and name 1 way to be honest and still kind"]
+          - ["doc-05", "Bạn bè là gì?", "Con phân biệt 2 trường hợp, nói trường hợp nào giống bạn bè hơn và vì sao", "What is a friend?", "Tell 2 cases apart, saying which is more like a friend and why"]
+      - ten: "Đọc cùng con · Cấp 3 · Bốn việc của người đọc giỏi"
+        ten_en: "Reading together · Level 3 · Four things good readers do"
+        bai:
+          - [doc-06, "Đoán trước khi đọc", "Nói 1 lời đoán có \"vì…\" trước khi đọc, và sau khi đọc nói lời đoán đúng, sai hay đúng một phần", "Predict before you read", "Make 1 prediction with \"because…\" before reading, and afterwards say whether it was right, wrong or partly right"]
+          - [doc-07, "Hỏi trong khi đọc", "Đặt 3 câu hỏi trong lúc đọc, và với 1 câu chỉ ra chỗ trong truyện có câu trả lời (hoặc nói \"truyện không nói\")", "Ask questions while you read", "Ask 3 questions while reading, and for 1 of them point to where the story answers it (or say \"the story doesn't say\")"]
+          - [doc-08, "Gặp từ khó thì làm gì?", "Với 2 từ khó trong đoạn văn, đoán nghĩa bằng câu xung quanh, nói \"con đoán… vì…\", rồi kiểm với người lớn hoặc từ điển", "What do I do with a hard word?", "For 2 hard words in a passage, guess the meaning from the sentence around them, say \"I think… because…\", then check with an adult or a dictionary"]
+          - [doc-09, "Kể lại bằng 3 câu", "Kể lại 1 truyện bằng 3 câu đúng thứ tự đầu, giữa, cuối, mỗi câu có tên nhân vật", "Retell in 3 sentences", "Retell 1 story in 3 sentences in order (beginning, middle, end), each naming the character"]
+      - ten: "Đọc bậc C (lớp 4–5) · Cấp 4 · Sách thông tin, đọc có phán đoán"
+        ten_en: "Reading, level C (grades 4–5) · Level 4 · Information books, reading with judgement"
+        bai:
+          - [doc-10, "Sách thông tin đọc khác truyện thế nào?", "Tìm đúng 2 thông tin trong 1 cuốn sách thông tin trong 5 phút, và nói đã dùng mục lục, tiêu đề hay chú thích", "How is an information book read differently from a story?", "Find 2 facts in an information book within 5 minutes, and say whether you used the contents, headings or captions"]
+          - [doc-11, "Ý chính của đoạn là gì?", "Viết 1 câu ý chính cho 2 đoạn văn, câu đó bao được ít nhất 3 chi tiết trong đoạn", "What is the main idea of a paragraph?", "Write a 1-sentence main idea for 2 paragraphs, each covering at least 3 details"]
+          - [doc-12, "Sự thật hay ý kiến?", "Xếp đúng 6/8 câu vào sự thật và ý kiến, và với 1 sự thật nói cách kiểm", "Fact or opinion?", "Sort 6 of 8 sentences into fact and opinion, and for 1 fact say how to check it"]
+          - [doc-13, "Hai bài viết về cùng một chuyện", "Lập bảng 2 điều giống, 2 điều khác giữa 2 bài, và nói 1 lý do vì sao hai bạn viết khác nhau", "Two pieces about the same event", "Make a table of 2 similarities and 2 differences between the pieces, and give 1 reason why they differ"]
+      - ten: "P4C · Cấp 1 · Nói \"con nghĩ… vì…\" (p1–p8)"
+        ten_en: "P4C · Level 1 · Saying \"I think… because…\" (p1–p8)"
+        bai:
+          - ["p1", "Chiếc nhẫn tàng hình", "Con nêu ý kiến kèm \"vì…\" và nhắc lại được một ý của người khác", "The invisible ring", "Give an opinion with \"because…\" and repeat back one idea from someone else"]
+          - ["p2", "Con vật có buồn không?", "Con nêu 1 dấu hiệu cho thấy con vật đang sợ hoặc vui, nói rõ \"con thấy…\" hay \"con đoán…\"", "Can animals be sad?", "Name 1 sign that an animal is scared or happy, saying clearly \"I see…\" or \"I guess…\""]
+          - ["p3", "Công bằng là chia đều?", "Con phân biệt \"chia đều\" và \"chia công bằng\" bằng 1 ví dụ của mình", "Is fair the same as equal?", "Tell \"equal sharing\" from \"fair sharing\" with one example of their own"]
+          - ["p4", "Việc nào trong tay mình?", "Con xếp 6 việc vào 2 nhóm \"trong tay mình\" và \"ngoài tay mình\", nói 1 lý do", "What is in my hands?", "Sort 6 things into \"in my hands\" and \"not in my hands\" and give 1 reason"]
+          - ["p5", "Việc nhà là việc của ai?", "Con nêu 1 lý do vì sao mỗi người trong nhà nên có một việc, kèm \"vì…\"", "Whose job is housework?", "Give 1 reason, with \"because…\", why everyone at home should have a job"]
+          - ["p6", "Làm sai có phải là người xấu?", "Con phân biệt \"việc sai\" và \"người xấu\" bằng 1 ví dụ, và nói 1 cách sửa", "Does doing wrong make you a bad person?", "Tell \"a wrong act\" from \"a bad person\" with 1 example, and name 1 way to put it right"]
+          - ["p7", "Mình có biết bạn đang nghĩ gì không?", "Con nói được \"con đoán…\" khác \"con biết…\", và hỏi lại để kiểm tra", "Can we know what a friend is thinking?", "Say \"I guess…\" as different from \"I know…\", and ask to check"]
+          - ["p8", "Công việc nào quan trọng nhất?", "Con nêu 2 công việc khác nhau và nói mỗi việc giúp mọi người thế nào", "Which job matters most?", "Name 2 different jobs and say how each one helps people"]
+      - ten: "P4C · Cấp 2 · Đồng ý, không đồng ý (p9–p16)"
+        ten_en: "P4C · Level 2 · Agreeing and disagreeing (p9–p16)"
+        bai:
+          - ["p9", "Nhanh hơn có phải tốt hơn?", "Con nêu 1 việc nên làm nhanh và 1 việc nên làm chậm, mỗi việc kèm \"vì…\"", "Is faster better?", "Name 1 thing best done fast and 1 thing best done slowly, each with \"because…\""]
+          - ["p10", "Hứa rồi mà quên thì sao?", "Con nêu 1 lý do vì sao giữ lời hứa quan trọng, và 1 việc nên làm khi lỡ quên", "What if you promise and forget?", "Give 1 reason why keeping promises matters, and 1 thing to do if you forget"]
+          - ["p11", "Mình có phải giỏi nhất không?", "Con phân biệt \"giỏi hơn bạn\" và \"giỏi hơn chính mình hôm qua\" bằng 1 ví dụ", "Do I have to be the best?", "Tell \"better than a friend\" from \"better than myself yesterday\" with 1 example"]
+          - ["p12", "Câu hỏi hay nhất của con", "Con chọn 1 câu trong hộp \"Câu hỏi hay\", nói vì sao chọn, và dẫn cả nhà bàn câu đó", "Your child's best question", "Pick 1 question from the \"Good questions\" box, say why, and lead the family in discussing it"]
+          - ["p13", "Ai được chơi trước?", "Con nêu 2 cách chọn người đi trước và nói cách nào công bằng hơn, kèm \"vì…\"", "Who gets to play first?", "Name 2 ways to choose who goes first and say which is fairer, with \"because…\""]
+          - ["p14", "Giúp mà người kia không muốn thì sao?", "Con nói được vì sao nên hỏi trước khi giúp, bằng 1 ví dụ", "What if you help and they don't want it?", "Say why we should ask before helping, with 1 example"]
+          - ["p15", "Công viên là của ai?", "Con nêu 1 đồ dùng chung và 1 việc mình làm để giữ gìn nó, kèm \"vì…\"", "Who owns the park?", "Name 1 shared thing and 1 thing you do to look after it, with \"because…\""]
+          - ["p16", "Cảm ơn trong lòng có đủ không?", "Con nói 1 lý do nên nói (hoặc viết) lời cảm ơn ra, và 1 trường hợp con thấy cảm ơn trong lòng là đủ", "Is a silent thank-you enough?", "Give 1 reason to say (or write) thank you out loud, and 1 case where a silent thank-you is enough"]
+      - ten: "P4C · Cấp 3 (p17–p20)"
+        ten_en: "P4C · Level 3 (p17–p20)"
+        bai:
+          - ["p17", "Khác nhau có chơi với nhau được không?", "Con nêu 1 cách hai bạn rất khác nhau vẫn chơi được với nhau, kèm \"vì…\"", "Can very different friends play together?", "Name 1 way two very different friends can still play together, with \"because…\""]
+          - ["p18", "Sợ có phải là xấu không?", "Con nói được 1 điều con sợ và phân biệt \"sợ\" với \"nhát\", kèm \"vì…\"", "Is being scared bad?", "Name 1 thing you are scared of and tell \"scared\" from \"cowardly\", with \"because…\""]
+          - ["p19", "Bạn giỏi hơn mình thì sao?", "Con nêu 1 việc nên làm khi thấy bạn giỏi hơn mình, kèm \"vì…\"", "What if a friend is better than me?", "Name 1 thing to do when a friend is better than you, with \"because…\""]
+          - ["p20", "Thầy giáo có phải biết hết không?", "Con nói 1 lý do vì sao nói \"mình chưa biết\" là được, và 1 cách tìm câu trả lời", "Does the teacher know everything?", "Give 1 reason why saying \"I don't know yet\" is OK, and 1 way to find the answer"]
+      - ten: "P4C · Cấp 4 (p21–p24)"
+        ten_en: "P4C · Level 4 (p21–p24)"
+        bai:
+          - ["p21", "Luật có làm mình mất vui không?", "Con nêu 1 luật giúp mình được chơi lâu và an toàn hơn, kèm \"vì…\"", "Do rules spoil the fun?", "Name 1 rule that lets us play longer and more safely, with \"because…\""]
+          - ["p22", "Đồ này của ai?", "Con nói được 1 cách biết một đồ vật là của ai, và 1 lý do vì sao nên hỏi trước khi dùng", "Whose is this?", "Name 1 way to tell whose something is, and 1 reason to ask before using it"]
+          - ["p23", "Kết thúc có buồn không?", "Con nói được 1 điều mình mang theo được khi một việc kết thúc, kèm \"vì…\"", "Are endings sad?", "Name 1 thing we can take with us when something ends, with \"because…\""]
+          - ["p24", "Lớn lên là gì?", "Con nói 1 điều cho thấy con đã lớn hơn mấy tháng trước, không phải chiều cao, kèm \"vì…\"", "What is growing up?", "Name 1 way you have grown in the past few months, other than height, with \"because…\""]
+
+  - slug: cong-dan
+    slug_en: young-citizens
+    lop: m-cd
+    ten: Công dân nhỏ
+    ten_en: Young citizens
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
+    mo_ta: Luật chơi, nội quy, quyền và bổn phận, nhờ ai khi gặp chuyện.
+    mo_ta_en: Game rules, house rules, rights and duties, and who to ask for help.
+    nhay_cam: true
+    hien_ten_lo_trinh: true  # Peter duyệt 16/12/2026 (su-01..10, và su-11..30 bậc D–E): ghi tên bài dự kiến trên trang Lộ trình (từng bài vẫn duyệt riêng trước khi đăng)
+    cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Lượt, lời hứa, đồ dùng, nhận lỗi"
+        ten_en: "Level B (grades 1–3) · Level 1 · Turns, promises, belongings, owning up"
+        bai:
+          - [cd-09, "Đến lượt ai?", "Nói được 1 việc rắc rối khi không có lượt, và cùng đặt 1 luật lượt mà mọi người đồng ý", "Whose turn is it?", "Name 1 problem when there are no turns, and agree 1 turn rule that everyone accepts"]
+          - [cd-10, "Hứa rồi thì sao?", "Viết 1 lời hứa làm được, đánh dấu 3 ngày, và nói 1 câu đúng khi lỡ không giữ được (\"con xin lỗi, con sẽ…\")", "What does a promise mean?", "Write 1 doable promise, tick it for 3 days, and say 1 right sentence if it slips (\"I'm sorry, I will…\")"]
+          - [cd-11, "Đồ của ai?", "Xếp đúng 9 đồ vào 3 nhóm, và nói đúng câu hỏi mượn (\"Con mượn… được không? Con sẽ trả lúc…\")", "Whose is it?", "Sort 9 items into 3 groups and say a proper borrowing question (\"May I borrow…? I'll give it back at…\")"]
+          - [cd-12, "Làm sai thì sao?", "Với 3/4 tình huống chọn đúng cách nhận lỗi, và nói 1 câu xin lỗi đủ 2 phần: \"Con xin lỗi vì… Con sẽ…\"", "What if I get something wrong?", "Choose the right way to own up in 3 of 4 situations, and say a 2-part apology: \"I'm sorry I… I will…\""]
+      - ten: "Bậc B · Cấp 2 · Bất hòa, nội quy, nhờ giúp"
+        ten_en: "Level B · Level 2 · Disagreements, signs, getting help"
+        bai:
+          - [cd-13, "Hai bạn cãi nhau, ai phân xử?", "Nêu 3 cách giải quyết một vụ tranh nhau, và nói cách nào cả hai bên thấy công bằng, vì sao", "When two friends argue, who sorts it out?", "Name 3 ways to settle a squabble, and say which one both sides find fair, and why"]
+          - [cd-14, "Bảng nội quy công viên nói gì?", "Nêu 3 điều trong một bảng nội quy, và với mỗi điều nói 1 lý do (\"để… không…\")", "What does the park rules sign say?", "Name 3 rules from a rules sign and give 1 reason for each (\"so that… doesn't…\")"]
+          - [cd-15, "Bí mật nào phải kể cho người lớn?", "Xếp đúng 5/6 thẻ vào \"bất ngờ vui\" và \"phải kể\", và nêu tên 3 người lớn con tin cậy", "Which secrets must I tell a grown-up?", "Sort 5 of 6 cards into \"happy surprise\" or \"must tell\", and name 3 trusted adults"]
+          - [cd-16, "Lạc ở chỗ đông người thì làm gì?", "Đọc thuộc 1 số điện thoại của bố hoặc mẹ, và chọn đúng 3/4 người nên nhờ khi lạc", "What do I do if I get lost in a crowd?", "Say 1 parent's phone number from memory, and pick 3 of 4 right people to ask when lost"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 3 · Mạng, dữ liệu, bỏ phiếu, mua hàng"
+        ten_en: "Level D (grades 6–9) · Level 3 · Online, data, voting, shopping"
+        bai:
+          - [cd-17, "Bị bắt nạt trên mạng: giữ bằng chứng, chặn, báo", "Làm đúng 4 bước (không đáp trả, chụp màn hình, chặn và báo cáo, kể người lớn tin cậy) với 1 tình huống giả định", "Bullied online: keep evidence, block, report", "Carry out the 4 steps (don't reply, screenshot, block and report, tell a trusted adult) on 1 made-up case"]
+          - [cd-18, "Dữ liệu cá nhân của con: ai đang giữ, con có quyền gì?", "Lập bảng 3 ứng dụng với dữ liệu mỗi ứng dụng giữ, và nêu đúng 3 quyền của chủ thể dữ liệu", "Your personal data: who holds it, what rights do you have?", "Make a table of 3 apps and the data each holds, and name 3 rights of a data subject correctly"]
+          - [cd-19, "Cả lớp bỏ phiếu: ba cách đếm, ba người thắng", "Đếm 1 bộ phiếu xếp hạng theo 3 cách (nhiều phiếu nhất, loại dần, cho điểm) và giải thích vì sao luật đếm phải chọn trước", "A class vote: three counting methods, three winners", "Count 1 set of ranked ballots in 3 ways (most votes, elimination, points) and explain why the rule must be chosen in advance"]
+          - [cd-20, "Mua hàng trên mạng: đọc trước khi bấm \"Đặt hàng\"", "Tìm đủ 5 thông tin trên 1 trang bán hàng (giá cuối, phí giao, người bán, đổi trả, hình ảnh thật) và nêu 2 quyền của người tiêu dùng", "Shopping online: read before you press \"Order\"", "Find 5 details on 1 shop page (final price, delivery fee, seller, returns, real photos) and name 2 consumer rights"]
+      - ten: "Bậc E (lớp 10–12) · Cấp 4 · Lái xe, làm thêm, ký kết, đọc luật"
+        ten_en: "Level E (grades 10–12) · Level 4 · Driving, part-time work, signing, reading the law"
+        bai:
+          - [cd-21, "Đủ 16 tuổi: được lái xe gì, chưa được lái xe gì?", "Nói đúng loại xe được lái ở tuổi 16 và tuổi 18 theo Luật 36/2024/QH15, và tự tìm điều luật định nghĩa \"xe gắn máy\"", "Turning 16: what you may and may not drive", "State which vehicles may be driven at 16 and at 18 under Law 36/2024/QH15, and find the article that defines \"moped\" yourself"]
+          - [cd-22, "Đi làm thêm khi chưa 18 tuổi: luật giới hạn gì?", "Lập 1 lịch làm thêm 1 tuần và chỉ ra chỗ vượt giới hạn 8 giờ/ngày, 40 giờ/tuần cho người 15–18 tuổi", "A part-time job before 18: what the law limits", "Draft a 1-week job schedule and spot where it breaks the 8 hours/day, 40 hours/week limit for ages 15–18"]
+          - [cd-23, "Ký tên lần đầu: người 15–18 tuổi tự quyết được giao dịch nào?", "Xếp đúng 6 giao dịch vào 2 nhóm và giải thích 1 trường hợp cần người đại diện đồng ý", "Signing for the first time: which deals can 15–18-year-olds make alone?", "Sort 6 deals correctly into 2 groups and explain 1 case needing a legal representative's consent"]
+          - [cd-24, "Đọc một văn bản luật: số hiệu, hiệu lực, còn hiệu lực không", "Đọc đúng 4 thông tin của 1 văn bản luật (số hiệu, cơ quan ban hành, ngày hiệu lực, tình trạng hiệu lực) và kiểm 1 tin \"luật mới\" trên mạng", "Reading a law: number, effective date, still in force?", "Read 4 facts of 1 law correctly (number, issuing body, effective date, status) and check 1 online \"new law\" post"]
+      - ten: "Bậc C · Từ luật chơi đến quyền trẻ em"
+        ten_en: "Level C · From game rules to children's rights"
+        bai:
+          - [cd-01, "Không có luật chơi thì sao?", "Nêu 2 việc xảy ra", "What happens with no game rules?", "Name 2 things that would happen"]
+          - [cd-02, "Ai làm ra luật trong nhà mình?", "Viết 3 luật nhà có lý do", "Who makes the rules in our home?", "Write 3 house rules with reasons"]
+          - [cd-03, "Luật tốt là luật thế nào?", "Xét theo: công bằng, rõ, làm được", "What makes a good rule?", "Judge by: fair, clear, doable"]
+          - [cd-04, "Nội quy lớp được làm ra thế nào?", "Kể các bước theo lời con", "How are class rules made?", "Describe the steps in your own words"]
+          - [cd-05, "Biển báo giao thông nói gì?", "Giải thích 5 biển và lý do", "What do road signs say?", "Explain 5 signs and why they exist"]
+          - [cd-06, "Quyền khác \"muốn\" ở đâu?", "Phân loại đúng 8/10 thẻ", "How is a right different from a want?", "Sort 8 of 10 cards correctly"]
+          - [cd-07, "Trẻ em có những quyền gì theo luật Việt Nam?", "Nêu 3 quyền, 1 bổn phận", "What rights do children have under Vietnamese law?", "Name 3 rights and 1 duty"]
+          - [cd-08, "Khi bị bắt nạt, con nhờ ai?", "Nêu 3 người hoặc kênh giúp", "Who can I ask for help if I am bullied?", "Name 3 people or places to get help"]
+    gioi_thieu: >-
+      Bậc B (lớp 1–3) tập chờ lượt, giữ lời hứa, nhận lỗi và biết nhờ ai giúp. Bậc C bắt đầu từ luật chơi và luật trong nhà, rồi mới đến nội quy và quyền của trẻ em.
+      Bài trích đúng văn bản pháp luật hiện hành, không bình luận.
+    gioi_thieu_en: >-
+      Level B (grades 1–3) practises taking turns, keeping promises, owning up and knowing who to ask for help. Level C starts from game rules and house rules, then moves to school rules and children's rights.
+      Lessons quote current Vietnamese law accurately, without commentary.
+  - slug: nha-khoa-hoc
+    slug_en: young-scientists
+    lop: m-nk
+    ten: Nhà khoa học nhỏ
+    ten_en: Young scientists
+    bac: "B–D (lớp 1–9)"
+    bac_en: "B–D (grades 1–9)"
+    mo_ta: Làm như nhà khoa học của chín ngành. Ghi sổ tay, tách điều thấy với điều đoán, thử lại, trình bày.
+    mo_ta_en: Work like scientists in nine fields. Keep a notebook, separate what you see from what you guess, repeat, present.
+    gioi_thieu: >-
+      Chuỗi bài cho trẻ thích làm khoa học. Cấp 1 tập những thói quen chung của mọi nhà khoa học: ghi sổ tay,
+      tách điều thấy với điều đoán, đặt câu hỏi thử được, thử nhiều lần. Cấp 2 đi qua chín ngành, mỗi ngành hai bài:
+      khảo cổ học, sinh học, vật lí, hoá học, thiên văn học, toán học, triết học, sử học, địa lí. Cấp 3 là một dự án nhỏ
+      con tự chọn câu hỏi. Bậc C (lớp 4–5) thêm giả thuyết, nhóm đối chứng, đo lặp lại và báo cáo 5 phần; bậc D (lớp 6–9) thêm đọc bài báo khoa học, tương quan và nhân quả, bình duyệt, đạo đức nghiên cứu. Bài nào trùng mạch khác thì dẫn link, không viết lại. Bố mẹ nên nói "mình cùng làm khoa học"
+      hơn là "con phải là nhà khoa học".
+    gioi_thieu_en: >-
+      A series for children who love doing science. Level 1 practises habits shared by every scientist: keeping a notebook,
+      separating what you see from what you guess, asking testable questions, repeating a test. Level 2 visits nine fields,
+      two lessons each: archaeology, biology, physics, chemistry, astronomy, mathematics, philosophy, history, geography.
+      Level 3 is a small project on a question your child picks. Level C (grades 4–5) adds hypotheses, control groups, repeated measurement and 5-part reports; level D (grades 6–9) adds reading research papers, correlation versus cause, peer review and research ethics. Where another strand already covers a topic, we link to it.
+      Parents can say "let's do science together" rather than "you must be a scientist".
+    cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Làm khoa học"
+        ten_en: "Level B (grades 1–3) · Level 1 · Doing science"
+        bai:
+          - [nk-01, "Sổ tay nhà khoa học ghi gì?", "Ghi 1 trang sổ tay đủ 4 thứ: ngày, câu hỏi, hình vẽ có nhãn, điều con thấy", "What goes in a scientist's notebook?", "Fill 1 notebook page with 4 things: date, question, labelled drawing, what I saw"]
+          - [nk-02, "Con thấy, hay con đoán?", "Xếp đúng ít nhất 6/8 câu vào cột Thấy và Đoán, và nói 1 câu đoán có \"vì con thấy…\"", "Did you see it, or guess it?", "Sort at least 6 of 8 sentences into Saw and Guessed, and say 1 guess with \"because I saw…\""]
+          - [nk-03, "Câu hỏi nào thử được?", "Chọn ra 3 câu hỏi thử được trong 6 câu, và đổi 1 câu chưa thử được thành câu thử được", "Which questions can we test?", "Pick the 3 testable questions out of 6, and turn 1 untestable question into a testable one"]
+          - [nk-04, "Vì sao phải thử nhiều lần?", "Phóng máy bay giấy 5 lần, xếp 5 số từ nhỏ đến lớn, chỉ ra số ở giữa, và nói vì sao 1 lần chưa đủ", "Why test more than once?", "Fly a paper plane 5 times, order the 5 numbers, point to the middle one, and say why once is not enough"]
+      - ten: "Bậc B · Cấp 2 · Chín ngành, chín cách nhìn"
+        ten_en: "Level B · Level 2 · Nine fields, nine ways of looking"
+        bai:
+          - [nk-05, "Khảo cổ: lớp dưới cũ hơn hay mới hơn?", "Đổ 3 lớp vào hộp trong, giấu đồ vật giữa các lớp, và nói đúng đồ nào được chôn trước nhờ thứ tự lớp", "Archaeology: is the bottom layer older or newer?", "Pour 3 layers into a clear box with objects between them, and say which was buried first from the layer order"]
+          - [nk-06, "Khảo cổ: ghi chỗ tìm thấy trước khi nhặt", "Đào khay cát có lưới ô, ghi 4 đồ vật vào đúng ô trên sơ đồ trước khi nhặt lên", "Archaeology: record where it lay before you lift it", "Dig a gridded sand tray and mark 4 finds in the right squares on a plan before lifting them"]
+          - [nk-07, "Sinh học: nấm men có đang sống không?", "Làm 2 chai nước đường ấm (có và không có men), đo vòng bóng sau 1 giờ, và nói 1 dấu hiệu của sự sống", "Biology: is yeast alive?", "Set up 2 bottles of warm sugar water (with and without yeast), measure the balloons after 1 hour, and name 1 sign of life"]
+          - [nk-08, "Sinh học: chia rau củ bằng câu hỏi có/không", "Dùng 3 câu hỏi có/không chia 6 loại rau củ, vẽ thành cây phân loại", "Biology: sort vegetables with yes/no questions", "Use 3 yes/no questions to sort 6 vegetables and draw them as a sorting tree"]
+          - [nk-09, "Vật lí: dốc cao hơn, xe chạy xa hơn?", "Thả xe đồ chơi ở 3 độ cao dốc, mỗi độ cao 3 lần, ghi bảng, và nói quy luật bằng câu \"càng… càng…\"", "Physics: higher ramp, further car?", "Roll a toy car from 3 ramp heights, 3 times each, fill a table, and state the pattern as \"the higher…, the further…\""]
+          - [nk-10, "Vật lí: con lắc dây dài đưa nhanh hay chậm?", "Đếm số lần đưa trong 15 giây với 2 độ dài dây, và nói dây nào đưa chậm hơn", "Physics: does a longer pendulum swing faster or slower?", "Count swings in 15 seconds for 2 string lengths and say which swings more slowly"]
+          - [nk-11, "Hoá học: giấm gặp baking soda sinh ra gì?", "Thổi phồng bóng bay bằng khí từ giấm và baking soda, và nói \"có chất mới, là chất khí\"", "Chemistry: what do vinegar and baking soda make?", "Blow up a balloon with gas from vinegar and baking soda, and say \"a new substance, a gas\""]
+          - [nk-12, "Hoá học: mực bút có mấy màu?", "Tách màu 3 bút dạ bằng giấy ăn và nước, và chỉ ra bút nào là nhiều màu trộn lại", "Chemistry: how many colours hide in a marker?", "Separate the ink of 3 markers with paper towel and water, and point to the one made of mixed colours"]
+          - [nk-13, "Thiên văn: bóng que đổi thế nào trong một ngày?", "Đánh dấu đầu bóng que 4 lần trong ngày, và nói bóng ngắn nhất lúc nào", "Astronomy: how does a stick's shadow change in a day?", "Mark the tip of a stick's shadow 4 times in a day and say when it is shortest"]
+          - [nk-14, "Thiên văn: nhìn qua ống giấy đếm được mấy ngôi sao?", "Đếm sao qua ống giấy ở 3 hướng trời, ghi bảng, và nói hướng nào thấy ít sao hơn, đoán vì sao", "Astronomy: how many stars through a paper tube?", "Count stars through a paper tube in 3 directions, fill a table, and say where you saw fewer and guess why"]
+          - [nk-15, "Toán học: đếm từ cửa sổ, vẽ biểu đồ cột", "Đếm xe bằng gạch đếm trong 10 phút, vẽ biểu đồ cột, và đọc ra 2 điều từ biểu đồ", "Maths: count from the window, draw a bar chart", "Tally vehicles for 10 minutes, draw a bar chart, and read 2 facts from it"]
+          - [nk-16, "Toán học: tìm quy luật rồi đoán trước", "Xếp que thành 1, 2, 3 ô vuông, đoán số que cho 5 ô, rồi xếp để kiểm", "Maths: spot the pattern, then predict", "Build 1, 2, 3 squares from sticks, predict the sticks for 5 squares, then build to check"]
+          - [nk-17, "Triết học: nhà khoa học có được đổi ý không?", "Kể 1 lần mình đổi ý vì thấy điều mới, bằng câu \"Trước con nghĩ…, giờ con nghĩ…, vì…\"", "Philosophy: may a scientist change their mind?", "Tell 1 time you changed your mind after seeing something new: \"I used to think…, now I think…, because…\""]
+          - [nk-18, "Triết học: vì sao? rồi vì sao nữa?", "Hỏi \"vì sao\" 4 lần liền về 1 chuyện, và chỉ ra chỗ cả nhà phải nói \"chưa biết\"", "Philosophy: why? and why again?", "Ask \"why\" 4 times in a row about 1 thing, and point to where the family has to say \"we don't know yet\""]
+          - [nk-19, "Sử học: ngày xưa người ta biết giờ bằng cách nào?", "Kể 3 cách biết giờ ngày xưa, mỗi cách ghi 1 nguồn (người kể, sách, hiện vật)", "History: how did people tell the time long ago?", "Name 3 old ways of telling the time, each with 1 source (a person, a book, an object)"]
+          - [nk-20, "Sử học: đồ vật này ra đời để giải quyết việc gì?", "Chọn 2 đồ vật trong nhà, hỏi người lớn \"trước khi có nó, người ta làm thế nào?\", và ghi nguồn câu trả lời", "History: what problem was this object made to solve?", "Pick 2 household objects, ask an adult \"before this existed, what did people do?\", and note the source of the answer"]
+          - [nk-21, "Địa lí: phòng con nhìn từ trên xuống", "Vẽ sơ đồ phòng nhìn từ trên xuống, có 5 ký hiệu và bảng chú giải", "Geography: your room from above", "Draw a plan of your room from above with 5 symbols and a key"]
+          - [nk-22, "Địa lí: bản đồ kho báu trong nhà", "Vẽ đường đi có 3 mốc và mũi tên, để người khác đi theo tìm được đồ giấu", "Geography: a treasure map of home", "Draw a route with 3 landmarks and arrows so someone else can follow it to a hidden object"]
+      - ten: "Bậc B · Cấp 3 · Dự án nhỏ"
+        ten_en: "Level B · Level 3 · A small project"
+        bai:
+          - [nk-23, "Dự án hai tuần: câu hỏi của con", "Chọn 1 câu hỏi thử được, thử ít nhất 3 lần, và trình bày áp phích 4 ô cho cả nhà", "Two-week project: my own question", "Choose 1 testable question, test it at least 3 times, and present a 4-box poster to the family"]
+      - ten: "Bậc C (lớp 4–5) · Cấp 1 · Số lớn, đo lớn"
+        ten_en: "Level C (grades 4–5) · Level 1 · Big numbers, big measures"
+        bai:
           - [nk-24, "Đo 3 lần ra 3 số: ghi thế nào cho thật?", "Đo một vật 3 lần, ghi cả 3 số, chỉ ra số nhỏ nhất, lớn nhất và nói kết quả là \"khoảng từ… đến…\"", "Three measurements, three numbers: how do we record them honestly?", "Measure one thing 3 times, record all 3, find the smallest and largest, and give the result as \"between… and…\""]
           - [nk-25, "Giả thuyết: câu \"Nếu… thì… vì…\"", "Viết 2 giả thuyết đúng mẫu \"Nếu… thì… vì…\" và nói kết quả nào sẽ cho thấy giả thuyết sai", "Hypotheses: \"If… then… because…\"", "Write 2 hypotheses as \"If… then… because…\" and say which result would show each is wrong"]
           - [nk-26, "Nhóm đối chứng để làm gì?", "Làm 1 thí nghiệm có nhóm đối chứng và nói nếu bỏ nhóm đó thì không kết luận được điều gì", "What is a control group for?", "Run 1 test with a control and say what you could not conclude without it"]
