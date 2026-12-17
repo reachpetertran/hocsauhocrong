@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 416,
+ "so_bai": 451,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -2193,6 +2193,531 @@
    "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-42/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-42/"
+  },
+  {
+   "id": "tvm/hs-43",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Biểu đồ kiểm soát: dao động bình thường hay có chuyện",
+   "mo_ta": "Mọi con số đều dao động. Biểu đồ kiểm soát vẽ đường giữa và hai giới hạn từ dữ liệu cũ, giúp phân biệt dao động sẵn có với một nguyên nhân bất thường.",
+   "muc_tieu": [
+    "Ghi 1 con số hằng ngày trong 3 tuần, vẽ đường giữa, và chỉ ra được điểm nào đáng tìm nguyên nhân"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-43/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-43/"
+  },
+  {
+   "id": "tvm/hs-44",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Phiếu kiểm: đếm bằng gạch trước khi tranh luận",
+   "mo_ta": "Một tờ giấy kẻ sẵn, mỗi lần việc xảy ra thì gạch một nét. Phiếu kiểm biến cảm giác \"lúc nào cũng thế\" thành con số.",
+   "muc_tieu": [
+    "Lập 1 phiếu kiểm có 3–5 loại sự việc, đếm trong 1 tuần, và nêu loại nào xảy ra nhiều nhất"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-44/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-44/"
+  },
+  {
+   "id": "tvm/hs-45",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Lưu đồ: vẽ ra việc mình thật sự làm",
+   "mo_ta": "Vẽ các bước của một việc bằng hộp và mũi tên thường lộ ra bước thừa, chỗ chờ, và chỗ không ai biết ai làm.",
+   "muc_tieu": [
+    "Vẽ 1 lưu đồ 6–10 bước cho 1 việc lặp lại trong nhà, đánh dấu ít nhất 1 bước thừa hoặc 1 chỗ chờ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-45/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-45/"
+  },
+  {
+   "id": "tvm/hs-46",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Biểu đồ tần suất: hình dạng của dữ liệu kể chuyện",
+   "mo_ta": "Trung bình giấu nhiều điều. Biểu đồ tần suất cho thấy các giá trị dồn vào đâu, lệch về phía nào, và có hai đỉnh hay không.",
+   "muc_tieu": [
+    "Vẽ 1 biểu đồ tần suất từ ít nhất 20 số đo và gọi đúng tên hình dạng: chuông, lệch, hay hai đỉnh"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-46/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-46/"
+  },
+  {
+   "id": "tvm/hs-47",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "5S: sắp xếp chỗ làm để thấy ngay cái bất thường",
+   "mo_ta": "5S gồm sàng lọc, sắp xếp, sạch sẽ, săn sóc (chuẩn hóa), sẵn sàng (duy trì). Mục đích không phải gọn đẹp mà là tìm nhanh và thấy ngay chỗ sai.",
+   "muc_tieu": [
+    "Áp 5S cho 1 khu nhỏ (ngăn kéo, tủ thuốc, góc học), đo thời gian tìm 3 món trước và sau"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-47/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-47/"
+  },
+  {
+   "id": "tvm/hs-48",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Báo khói: thiết bị rẻ, giảm một nửa nguy cơ chết khi cháy nhà",
+   "mo_ta": "Ở các nước phát triển, nhà nào cũng được khuyên lắp báo khói và thử mỗi tháng. Ở Việt Nam, nhiều nhà ống, nhà trọ vẫn chưa có.",
+   "muc_tieu": [
+    "Kiểm được nhà mình có báo khói ở mỗi tầng chưa, thử nút mỗi tháng, và ghi ngày thay"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-48/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-48/"
+  },
+  {
+   "id": "tvm/hs-49",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Khí CO: kẻ giết người không mùi từ bếp than, máy phát điện",
+   "mo_ta": "CO không màu, không mùi. Đốt than trong phòng kín hay chạy máy phát điện trong nhà có thể gây ngộ độc chết người.",
+   "muc_tieu": [
+    "Kể được 3 nguồn CO hay gặp ở Việt Nam, 4 dấu hiệu ngộ độc, và việc làm ngay khi nghi ngờ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-49/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-49/"
+  },
+  {
+   "id": "tvm/hs-50",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Ổ cắm kéo dài: không cắm nối tiếp, không vượt số ampe",
+   "mo_ta": "Ổ cắm kéo dài nào cũng có giới hạn dòng điện. Cắm nồi cơm, ấm siêu tốc, bàn là cùng lúc vào một ổ là cách dễ gây nóng chảy và cháy.",
+   "muc_tieu": [
+    "Đọc được số ampe trên ổ cắm kéo dài, nêu 3 dấu hiệu nguy hiểm, và gỡ được 1 chỗ cắm nối tiếp trong nhà"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-50/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-50/"
+  },
+  {
+   "id": "tvm/hs-51",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Kế hoạch thoát hiểm khi cháy: hai lối ra và chìa khóa để đúng chỗ",
+   "mo_ta": "Nhà ống nhiều tầng, cửa cuốn khóa, cửa sổ có song sắt: lối thoát dễ bị chặn. Một kế hoạch vẽ trên giấy và tập thử mất 15 phút.",
+   "muc_tieu": [
+    "Vẽ sơ đồ nhà có 2 lối thoát cho mỗi tầng, chỗ để chìa khóa cố định, và tập thử 1 lần với cả nhà"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-51/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-51/"
+  },
+  {
+   "id": "tvm/hs-52",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Túi đồ khẩn cấp: nước, đèn, thuốc cho vài ngày mất điện, ngập lụt",
+   "mo_ta": "Bão, ngập, mất điện kéo dài có thể cắt nước và hàng quán vài ngày. Một túi đồ chuẩn bị trước giúp cả nhà không phải chạy đi mua lúc mọi người cùng mua.",
+   "muc_tieu": [
+    "Lập 1 danh sách túi đồ khẩn cấp cho nhà mình, tính đủ nước theo số người và số ngày, và hẹn ngày kiểm hạn mỗi năm"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-52/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-52/"
+  },
+  {
+   "id": "tvm/hs-53",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Lãng phí thực phẩm: phần lớn xảy ra ở hộ gia đình",
+   "mo_ta": "Năm 2022 thế giới bỏ đi khoảng 1,05 tỷ tấn thực phẩm, 60% từ hộ gia đình. Đây là chỗ mỗi nhà làm được ngay.",
+   "muc_tieu": [
+    "Cân hoặc đếm thực phẩm bỏ đi trong 1 tuần, tìm 1 nguyên nhân chính, và giảm ở tuần sau"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-53/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-53/"
+  },
+  {
+   "id": "tvm/hs-54",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Nhựa: chỉ khoảng 9% được tái chế",
+   "mo_ta": "Rác nhựa toàn cầu tăng gấp đôi trong khoảng hai thập kỷ, nhưng chỉ khoảng 9% được tái chế. Vì vậy giảm dùng và dùng lại quan trọng hơn bỏ đúng thùng.",
+   "muc_tieu": [
+    "Đếm đồ nhựa dùng một lần nhà mình thải trong 3 ngày, và thay được 2 món bằng đồ dùng lại"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-54/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-54/"
+  },
+  {
+   "id": "tvm/hs-55",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Quần áo: tác động môi trường lớn hơn ta nghĩ",
+   "mo_ta": "Ở EU, may mặc đứng thứ ba về áp lực lên nước và đất trong các nhóm tiêu dùng. Mặc lâu hơn là cách giảm đơn giản nhất.",
+   "muc_tieu": [
+    "Kiểm tủ quần áo, đếm món mặc dưới 3 lần trong năm, và đặt 1 quy tắc mua mới cho gia đình"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-55/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-55/"
+  },
+  {
+   "id": "tvm/hs-56",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Nhãn năng lượng: đọc số kWh, không chỉ đếm sao",
+   "mo_ta": "Châu Âu đổi nhãn về thang A–G cho dễ hiểu và gắn mã QR dẫn tới dữ liệu sản phẩm. Cách đọc nhãn giúp so tiền điện cả vòng đời, không chỉ giá mua.",
+   "muc_tieu": [
+    "So 2 tủ lạnh hoặc 2 điều hòa bằng số kWh mỗi năm, tính tiền điện 10 năm theo giá điện nhà mình"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-56/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-56/"
+  },
+  {
+   "id": "tvm/hs-57",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Hình dung tương lai: ba năng lực nhìn xa của GreenComp",
+   "mo_ta": "Khung năng lực bền vững của châu Âu có một nhóm riêng về tương lai: hình dung nhiều kịch bản, thích nghi khi bất định, và nghĩ liên ngành.",
+   "muc_tieu": [
+    "Viết 3 kịch bản 10 năm cho 1 quyết định gia đình và chọn 1 bước làm ngay hợp với cả 3"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-57/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-57/"
+  },
+  {
+   "id": "tvm/hs-58",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "EUDR và định vị vườn cà phê: tọa độ 6 chữ số thập phân",
+   "mo_ta": "Để bán cà phê, cao su, gỗ vào châu Âu, doanh nghiệp phải biết hàng đến từ mảnh đất nào. Với nông hộ, điều đó bắt đầu bằng tọa độ vườn.",
+   "muc_tieu": [
+    "Giải thích được vì sao EUDR cần tọa độ, khi nào cần điểm và khi nào cần đa giác, và mốc 31/12/2020"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-58/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-58/"
+  },
+  {
+   "id": "tvm/hs-59",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Báo cáo bền vững GRI: doanh nghiệp kể tác động lên kinh tế, môi trường, con người",
+   "mo_ta": "Nhiều doanh nghiệp lớn ở Việt Nam đã ra báo cáo bền vững theo GRI. Biết cấu trúc GRI giúp người đọc tìm đúng chỗ và hỏi đúng câu.",
+   "muc_tieu": [
+    "Mở 1 báo cáo bền vững, tìm được bảng chỉ mục GRI và danh sách chủ đề trọng yếu, rồi đặt 1 câu hỏi kiểm chứng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-59/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-59/"
+  },
+  {
+   "id": "tvm/hs-60",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "NDC của Việt Nam: cam kết giảm phát thải đến 2030 và net zero 2050",
+   "mo_ta": "NDC là bản cam kết khí hậu mỗi nước nộp theo Thỏa thuận Paris. Bản cập nhật 2022 của Việt Nam có hai mức: tự lực và khi có hỗ trợ quốc tế.",
+   "muc_tieu": [
+    "Nói đúng hai mức giảm phát thải đến 2030 trong NDC 2022, so với kịch bản nào, và mục tiêu 2050"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-60/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-60/"
+  },
+  {
+   "id": "tvm/hs-61",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Chuẩn ISSB (IFRS S1, S2): thông tin bền vững cho nhà đầu tư",
+   "mo_ta": "ISSB ban hành hai chuẩn đầu tiên năm 2023. Khác GRI, ISSB hỏi: rủi ro và cơ hội bền vững ảnh hưởng thế nào tới doanh nghiệp và nhà đầu tư.",
+   "muc_tieu": [
+    "Phân biệt được góc nhìn của GRI và ISSB, và kể 4 mục nội dung cốt lõi của IFRS S1, S2"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-61/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-61/"
+  },
+  {
+   "id": "tvm/hs-62",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Tín chỉ carbon chất lượng cao: 10 nguyên tắc cốt lõi của ICVCM",
+   "mo_ta": "Không phải tín chỉ carbon nào cũng thật sự giảm phát thải. ICVCM đặt 10 nguyên tắc để nhận diện tín chỉ đáng tin.",
+   "muc_tieu": [
+    "Giải thích được tính bổ sung, tính lâu dài và không đếm trùng, và dùng chúng để đặt câu hỏi cho 1 lời quảng cáo \"trung hòa carbon\""
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-62/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-62/"
+  },
+  {
+   "id": "tvm/hs-63",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Cập nhật phần mềm: bật tự động, đừng bấm \"để sau\"",
+   "mo_ta": "Cơ quan an ninh mạng Anh đưa việc cập nhật vào 5 việc thiết yếu để an toàn trên mạng. Đây là việc rẻ nhất mà nhiều người vẫn bỏ qua.",
+   "muc_tieu": [
+    "Bật cập nhật tự động trên điện thoại và máy tính của cả nhà, và liệt kê thiết bị nào đã quá cũ để nhận bản vá"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-63/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-63/"
+  },
+  {
+   "id": "tvm/hs-64",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Wi-Fi công cộng: an toàn hơn bạn nghĩ, nhưng trang giả thì không",
+   "mo_ta": "Lời khuyên \"đừng bao giờ dùng Wi-Fi quán cà phê\" đã cũ. Hầu hết trang web nay mã hóa; rủi ro chính chuyển sang trang giả và lừa đảo.",
+   "muc_tieu": [
+    "Nhận ra được ổ khóa hoặc https trên thanh địa chỉ, và nói được vì sao ổ khóa không chứng minh trang là thật"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-64/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-64/"
+  },
+  {
+   "id": "tvm/hs-65",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Giọng nói giả bằng AI: cuộc gọi \"con đang gặp nạn\"",
+   "mo_ta": "Chỉ cần một đoạn ghi âm ngắn, kẻ gian có thể giả giọng người thân. Cách chống đơn giản: cúp máy và gọi lại số mình đã biết.",
+   "muc_tieu": [
+    "Lập 1 quy ước kiểm tra trong gia đình (gọi lại số đã lưu hoặc câu hỏi riêng) và tập 1 lần"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-65/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-65/"
+  },
+  {
+   "id": "tvm/hs-66",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Mã QR giả: quét trước, nhìn đường link sau là ngược",
+   "mo_ta": "Mã QR dán đè lên đồng hồ đỗ xe, tin nhắn \"giao hàng thất bại\" kèm mã QR: kẻ gian giấu đường link độc sau một hình vuông vô hại.",
+   "muc_tieu": [
+    "Đọc được đường link hiện ra sau khi quét trước khi mở, và nêu 2 tình huống không nên quét"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-66/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-66/"
+  },
+  {
+   "id": "tvm/hs-67",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Ảnh của con trên mạng: dấu vết số bắt đầu từ bố mẹ",
+   "mo_ta": "Đến 5 tuổi, một đứa trẻ có thể đã có tới 1.000 ảnh trên mạng. Vài thói quen nhỏ giữ ảnh đẹp mà không lộ trường, nhà, lịch sinh hoạt.",
+   "muc_tieu": [
+    "Rà 10 ảnh con gần nhất đã đăng, tìm chi tiết nhận dạng, và đặt quyền riêng tư cao nhất cho tài khoản"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-67/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-67/"
+  },
+  {
+   "id": "tvm/hs-68",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Lạm phát và CPI: rổ hàng hóa đo giá cả thế nào",
+   "mo_ta": "Tin \"CPI tăng 3%\" không có nghĩa mọi món đều tăng 3%. CPI đo giá một rổ hàng cố định, và có những sai lệch đã biết.",
+   "muc_tieu": [
+    "Tự lập rổ 5 món của nhà mình, tính phần trăm thay đổi giá sau 3 tháng, và so với CPI công bố"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-68/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-68/"
+  },
+  {
+   "id": "tvm/hs-69",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Lập ngân sách gia đình: 5 bước của Moneysmart",
+   "mo_ta": "Ngân sách không phải để cấm tiêu, mà để biết tiền đi đâu và để dành trước khi tiêu. Cơ quan tài chính Úc chia việc này thành 5 bước.",
+   "muc_tieu": [
+    "Lập ngân sách 1 tháng theo 5 bước, có 1 khoản tiết kiệm cụ thể, và hẹn ngày xem lại"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-69/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-69/"
+  },
+  {
+   "id": "tvm/hs-70",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Bảo hiểm: mua để chặn rủi ro mình không gánh nổi",
+   "mo_ta": "Bảo hiểm là cách bảo vệ những gì mình có khi có chuyện. Câu hỏi đầu tiên không phải \"gói nào lời\" mà \"mất gì thì nhà mình không gượng dậy được\".",
+   "muc_tieu": [
+    "Liệt kê 3 rủi ro lớn nhất về tài chính của gia đình, đối chiếu với bảo hiểm đang có, và tìm 1 chỗ trống hoặc chỗ trùng"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-70/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-70/"
+  },
+  {
+   "id": "tvm/hs-71",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Thẻ tín dụng: trả tối thiểu là cách trả lâu và đắt nhất",
+   "mo_ta": "Với ví dụ giả định 10 triệu đồng, lãi 2% mỗi tháng, trả tối thiểu mất khoảng 55 tháng và hơn 5 triệu tiền lãi; trả 1 triệu mỗi tháng thì 12 tháng.",
+   "muc_tieu": [
+    "Tìm số dư, lãi suất và mức trả tối thiểu trên sao kê thẻ của mình, và đặt 1 mức trả cố định cao hơn tối thiểu"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-71/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-71/"
+  },
+  {
+   "id": "tvm/hs-72",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Phí 1% mỗi năm: nhỏ lúc đầu, lớn sau 20 năm",
+   "mo_ta": "Phí quản lý quỹ, phí bảo hiểm liên kết đầu tư tính theo phần trăm mỗi năm. Qua 20 năm, chênh lệch phí cộng dồn theo kiểu lãi kép.",
+   "muc_tieu": [
+    "Tìm mức phí năm của 1 sản phẩm tiết kiệm hoặc đầu tư đang dùng, và tính số tiền mất đi sau 20 năm theo ví dụ"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-72/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-72/"
+  },
+  {
+   "id": "tvm/hs-73",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Chảy máu nặng: ấn mạnh, ấn thẳng, ấn liên tục",
+   "mo_ta": "Mất máu nhanh có thể nguy hiểm trong vài phút. Việc quan trọng nhất là ấn mạnh trực tiếp lên vết thương bằng gạc hoặc vải sạch, và gọi cấp cứu.",
+   "muc_tieu": [
+    "Nói đúng 4 bước xử trí chảy máu nặng và 1 điều không làm với dị vật trong vết thương"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-73/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-73/"
+  },
+  {
+   "id": "tvm/hs-74",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Co giật: bảo vệ, kê đầu, bấm giờ, không nhét gì vào miệng",
+   "mo_ta": "Thấy người co giật, nhiều người theo phản xạ giữ chặt tay chân hoặc nhét vật vào miệng. Cả hai đều không nên. Việc cần làm là bảo vệ và bấm giờ.",
+   "muc_tieu": [
+    "Kể đúng 3 việc làm, 2 việc không làm khi người khác co giật, và 3 trường hợp phải gọi cấp cứu"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-74/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-74/"
+  },
+  {
+   "id": "tvm/hs-75",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Phản vệ: dị ứng nặng, xử trí trong vài phút",
+   "mo_ta": "Sưng môi, khó thở, choáng sau khi ăn đậu phộng, bị ong đốt hay uống thuốc: đó có thể là phản vệ. Dùng bút tiêm adrenaline nếu có, và gọi cấp cứu ngay.",
+   "muc_tieu": [
+    "Nhận ra 4 dấu hiệu phản vệ, nói đúng tư thế nằm, và mốc 5 phút cho mũi tiêm thứ hai"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-75/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-75/"
+  },
+  {
+   "id": "tvm/hs-76",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Kiệt sức vì nóng và sốc nhiệt: làm mát, và biết khi nào là cấp cứu",
+   "mo_ta": "Kiệt sức vì nóng thường đỡ sau 30 phút làm mát. Sốc nhiệt (da nóng mà không ra mồ hôi, lú lẫn, co giật) là cấp cứu.",
+   "muc_tieu": [
+    "Phân biệt kiệt sức vì nóng với sốc nhiệt bằng ít nhất 3 dấu hiệu, và làm đúng 4 bước làm mát"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-76/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-76/"
+  },
+  {
+   "id": "tvm/hs-77",
+   "khoa": "tvm",
+   "cap": 9,
+   "tieu_de": "Rắn cắn: giữ yên, đưa đi viện nhanh, không garô, không rạch",
+   "mo_ta": "Mỗi năm khoảng 5,4 triệu người bị rắn cắn. Huyết thanh kháng nọc ở bệnh viện mới là điều trị chính; các mẹo dân gian làm mất thời gian.",
+   "muc_tieu": [
+    "Nói đúng 2 việc làm và 3 việc không làm khi bị rắn cắn"
+   ],
+   "tuoi": "16+",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cach-hoc-cach-nghi/hs-77/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/how-to-learn/hs-77/"
   },
   {
    "id": "cd-c/cd-01",
