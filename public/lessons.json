@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 335,
+ "so_bai": 339,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4218,6 +4218,66 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-23/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-23/"
+  },
+  {
+   "id": "nk-c/nk-24",
+   "khoa": "nk-c",
+   "cap": 1,
+   "tieu_de": "Đo 3 lần ra 3 số: ghi thế nào cho thật?",
+   "mo_ta": "Đo chiều dài cùng một vật 3 lần bằng 3 cách cầm thước, ghi đủ 3 số, rồi viết kết quả dạng \"khoảng từ… đến…\".",
+   "muc_tieu": [
+    "đo một vật 3 lần, ghi cả 3 số, chỉ ra số nhỏ nhất, số lớn nhất, và viết kết quả \"khoảng từ… đến…, thường là…\""
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-24/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-24/"
+  },
+  {
+   "id": "nk-c/nk-25",
+   "khoa": "nk-c",
+   "cap": 1,
+   "tieu_de": "Giả thuyết: câu \"Nếu… thì… vì…\"",
+   "mo_ta": "Biến một câu đoán thành giả thuyết có thể kiểm tra, viết đúng mẫu \"Nếu… thì… vì…\", và nói trước kết quả nào sẽ cho thấy mình sai.",
+   "muc_tieu": [
+    "viết 2 giả thuyết đúng mẫu \"Nếu… thì… vì…\", và với mỗi giả thuyết nói 1 kết quả sẽ cho thấy nó sai"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-25/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-25/"
+  },
+  {
+   "id": "nk-c/nk-26",
+   "khoa": "nk-c",
+   "cap": 1,
+   "tieu_de": "Nhóm đối chứng để làm gì?",
+   "mo_ta": "Thử xem muối có làm lát dưa chuột mềm đi không, với một lát không rắc gì làm đối chứng, và nói bỏ lát đó thì không kết luận được gì.",
+   "muc_tieu": [
+    "làm 1 thí nghiệm có nhóm đối chứng, và nói nếu bỏ nhóm đó thì không kết luận được điều gì"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-26/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-26/"
+  },
+  {
+   "id": "nk-c/nk-27",
+   "khoa": "nk-c",
+   "cap": 1,
+   "tieu_de": "Báo cáo thí nghiệm 5 phần",
+   "mo_ta": "Viết lại thí nghiệm lát dưa (hoặc một thí nghiệm cũ) thành báo cáo 1 trang đủ 5 phần, để người khác đọc là làm lại được.",
+   "muc_tieu": [
+    "viết báo cáo 1 trang đủ 5 phần: câu hỏi, dự đoán, cách làm, kết quả, kết luận, và người khác đọc làm lại được"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-27/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-27/"
   },
   {
    "id": "toan-b/toan-01",
