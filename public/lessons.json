@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 368,
+ "so_bai": 374,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4713,6 +4713,96 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-56/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-56/"
+  },
+  {
+   "id": "nk-d/nk-57",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Hoá học: nước ấm làm viên sủi tan nhanh hơn bao nhiêu?",
+   "mo_ta": "Con thả nửa viên sủi vào nước lạnh, nước thường và nước ấm (nước vòi), bấm giờ đến khi hết sủi, mỗi mức 2 lần, vẽ đồ thị và giải thích bằng chuyển động của hạt.",
+   "muc_tieu": [
+    "bấm giờ 3 mức nhiệt độ × 2 lần, vẽ đồ thị thời gian theo nhiệt độ, và giải thích bằng 1 câu về hạt chuyển động"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-57/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-57/"
+  },
+  {
+   "id": "nk-d/nk-58",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Hoá học: phản ứng có làm mất khối lượng không?",
+   "mo_ta": "Con cân giấm và baking soda trong túi zip kín trước và sau phản ứng, rồi mở túi cân lại, và giải thích vì sao hai lần cân khác nhau.",
+   "muc_tieu": [
+    "cân 3 lần (trước, sau khi phản ứng trong túi kín, sau khi mở túi), ghi số, và giải thích khác biệt bằng khí thoát ra"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-58/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-58/"
+  },
+  {
+   "id": "nk-d/nk-59",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Thiên văn: bóng que chỉ hướng Bắc và giờ trưa thật",
+   "mo_ta": "Con đánh dấu đầu bóng que mỗi 15 phút từ khoảng 10 giờ 30 đến 13 giờ 30, tìm lúc bóng ngắn nhất (giữa trưa Mặt Trời), so với 12 giờ đồng hồ, và dùng các dấu để tìm hướng Bắc.",
+   "muc_tieu": [
+    "ghi giờ bóng ngắn nhất, so với 12 giờ, kẻ đường Tây–Đông từ 2 dấu, và chỉ hướng Bắc lệch bao nhiêu so với la bàn"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-59/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-59/"
+  },
+  {
+   "id": "nk-d/nk-60",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Thiên văn: Mặt Trăng to cỡ nào trên trời?",
+   "mo_ta": "Dán một hình tròn giấy đường kính 2 cm lên kính cửa sổ, lùi dần đến khi nó vừa che kín Mặt Trăng, đo khoảng cách, tính góc nhìn, và so lúc trăng mới mọc với lúc trăng lên cao.",
+   "muc_tieu": [
+    "đo khoảng cách che vừa Mặt Trăng, tính góc nhìn bằng độ, so với số tính từ dữ liệu NASA, và kiểm tra trăng mọc có thật to hơn không"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-60/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-60/"
+  },
+  {
+   "id": "nk-d/nk-61",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Toán học: báo kết quả với bao nhiêu chữ số?",
+   "mo_ta": "Máy tính cho 13,4666667 giây, nhưng đồng hồ bấm tay không chính xác đến thế. Con làm tròn 5 kết quả theo dụng cụ đo và tìm một số \"giả chính xác\".",
+   "muc_tieu": [
+    "làm tròn 5 kết quả theo độ chia của dụng cụ, giải thích chữ số cuối là chữ số ước lượng, và chỉ ra 1 kết quả ghi quá nhiều chữ số"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-61/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-61/"
+  },
+  {
+   "id": "nk-d/nk-62",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Toán học: kẻ đường thẳng hợp nhất qua số liệu",
+   "mo_ta": "Con cân cốc nước ở 8 mức thể tích, vẽ 8 điểm, kẻ bằng thước đường thẳng gần các điểm nhất, tính độ dốc và nói độ dốc nghĩa là gì.",
+   "muc_tieu": [
+    "vẽ 8 điểm, kẻ đường thẳng hợp nhất có số điểm hai bên gần bằng nhau, tính độ dốc từ 2 điểm trên đường, và giải thích đơn vị độ dốc"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-62/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-62/"
   },
   {
    "id": "toan-b/toan-01",
