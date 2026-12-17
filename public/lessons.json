@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 356,
+ "so_bai": 358,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4488,6 +4488,36 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-41/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-41/"
+  },
+  {
+   "id": "nk-c/nk-42",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Sử học: một ngày, hai cách ghi lịch",
+   "mo_ta": "Tờ lịch treo tường ghi cả ngày dương và ngày âm. Con tra 3 ngày của gia đình theo cả hai lịch, và thấy vì sao nhà sử học phải biết một nguồn ghi ngày theo lịch nào.",
+   "muc_tieu": [
+    "tra 3 ngày của gia đình theo cả lịch dương và lịch âm bằng tờ lịch, và nói vì sao nhà sử học cần biết nguồn ghi ngày theo lịch nào"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-42/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-42/"
+  },
+  {
+   "id": "nk-c/nk-43",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Sử học: giá một món ăn xưa và nay",
+   "mo_ta": "Hỏi 2 người lớn ngày xưa một bát phở hay một ổ bánh mì giá bao nhiêu, ghi nguồn và năm, rồi thấy vì sao không so thẳng con số được.",
+   "muc_tieu": [
+    "hỏi 2 người lớn giá một món quen ngày xưa, ghi nguồn và năm, so với giá một món khác cùng năm, và nói vì sao không so thẳng số tiền với giá bây giờ được"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-43/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-43/"
   },
   {
    "id": "nk-c/nk-44",
