@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 362,
+ "so_bai": 368,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4623,6 +4623,96 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-50/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-50/"
+  },
+  {
+   "id": "nk-d/nk-51",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Khảo cổ: đo và vẽ một hiện vật theo tỉ lệ 1:2",
+   "mo_ta": "Nhà khảo cổ vẽ hiện vật đúng tỉ lệ để người khác đo lại được trên giấy. Con đo một đồ vật dài 15–25 cm, vẽ bằng một nửa kích thước thật, kèm thanh tỉ lệ.",
+   "muc_tieu": [
+    "đo 5 kích thước của một đồ vật, chia đôi từng số, vẽ hình 1:2 có thanh tỉ lệ, và kiểm lại 2 số đo trên hình"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-51/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-51/"
+  },
+  {
+   "id": "nk-d/nk-52",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Khảo cổ: đồ có ghi năm trong lớp đất (terminus post quem)",
+   "mo_ta": "Trong một lớp đất, đồ có ghi năm muộn nhất cho biết lớp ấy hình thành không sớm hơn năm đó. Con dựng 3 lớp trong hộp giấy và tìm mốc cho từng lớp.",
+   "muc_tieu": [
+    "xác định mốc \"không sớm hơn\" cho 3 lớp, giải thích vì sao lấy đồ muộn nhất chứ không lấy đồ cũ nhất, và nói 1 điều mốc này không cho biết"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-52/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-52/"
+  },
+  {
+   "id": "nk-d/nk-53",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Sinh học: men nở ở 3 mức nước, đo bọt sau 20 phút",
+   "mo_ta": "Nấm men ăn đường và nhả khí. Con cho men vào nước lạnh, ấm và rất ấm (nước vòi, không đun sôi), giữ mọi thứ khác như nhau, đo chiều cao bọt sau 20 phút.",
+   "muc_tieu": [
+    "gọi tên biến thay đổi, biến đo và 3 biến giữ nguyên, đo bọt 3 cốc theo mm, và viết kết luận chỉ trong phạm vi số đo"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-53/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-53/"
+  },
+  {
+   "id": "nk-d/nk-54",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Sinh học: thử mù để tránh thiên lệch",
+   "mo_ta": "Biết trước nhãn có thể làm thay đổi cảm nhận. Con cho 3 người nếm 3 cốc nước uống che nhãn, so với lần nếm thấy nhãn, và tìm cách để chính mình cũng không biết cốc nào.",
+   "muc_tieu": [
+    "tổ chức 1 vòng nếm thấy nhãn và 1 vòng che nhãn cho 3 người, so 2 bảng xếp hạng, và giải thích khác nhau giữa mù một phía và mù hai phía"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-54/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-54/"
+  },
+  {
+   "id": "nk-d/nk-55",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Vật lí: đổi khối lượng hay chiều dài, con lắc đổi nhịp?",
+   "mo_ta": "Con đổi một biến mỗi lần: khối lượng quả nặng rồi chiều dài dây, đo thời gian 10 dao động, mỗi mức 3 lần, và tìm biến nào thật sự làm nhịp thay đổi.",
+   "muc_tieu": [
+    "đo thời gian 10 dao động cho 3 khối lượng và 3 chiều dài, mỗi mức 3 lần, tính trung bình, và kết luận biến nào ảnh hưởng"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-55/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-55/"
+  },
+  {
+   "id": "nk-d/nk-56",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Vật lí: bóng nảy lại bao nhiêu phần độ cao?",
+   "mo_ta": "Con thả bóng từ 4 độ cao, mỗi độ cao 3 lần, đo độ cao nảy lên, rồi tính tỉ số nảy/thả để xem tỉ số có giữ nguyên không.",
+   "muc_tieu": [
+    "đo độ nảy ở 4 độ cao × 3 lần, tính tỉ số nảy/thả từng độ cao, và nói năng lượng mất đi chuyển thành những dạng nào"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-56/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-56/"
   },
   {
    "id": "toan-b/toan-01",
