@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 358,
+ "so_bai": 362,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4563,6 +4563,66 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-46/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-46/"
+  },
+  {
+   "id": "nk-d/nk-47",
+   "khoa": "nk-d",
+   "cap": 1,
+   "tieu_de": "Đọc một bài báo khoa học: tóm tắt nói gì, không nói gì",
+   "mo_ta": "Đọc phần tóm tắt (abstract) của một bài báo, ghi 4 điều: câu hỏi, ai được nghiên cứu, kết quả chính, và một điều bài không khẳng định.",
+   "muc_tieu": [
+    "đọc tóm tắt 1 bài báo, ghi câu hỏi, mẫu nghiên cứu, kết quả chính, và 1 điều bài không khẳng định"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-47/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-47/"
+  },
+  {
+   "id": "nk-d/nk-48",
+   "khoa": "nk-d",
+   "cap": 1,
+   "tieu_de": "Đi cùng nhau hay gây ra nhau?",
+   "mo_ta": "Hai thứ cùng tăng chưa chắc cái này gây ra cái kia. Con phân loại 4 cặp sự việc và tìm \"nguyên nhân thứ ba\" cho một cặp.",
+   "muc_tieu": [
+    "phân loại 4 cặp sự việc thành \"cùng xảy ra\" hay \"gây ra\", với 1 cặp nêu nguyên nhân thứ ba, và đề xuất 1 thí nghiệm để kiểm nhân quả"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-48/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-48/"
+  },
+  {
+   "id": "nk-d/nk-49",
+   "khoa": "nk-d",
+   "cap": 1,
+   "tieu_de": "Bình duyệt: nhờ bạn tìm lỗi trong thí nghiệm của mình",
+   "mo_ta": "Đưa báo cáo của con cho một người đọc theo phiếu 5 câu hỏi, nhận góp ý, rồi sửa báo cáo và ghi lại mình đã sửa gì.",
+   "muc_tieu": [
+    "trao báo cáo cho 1 người đọc theo phiếu 5 câu hỏi, nhận ít nhất 2 góp ý, sửa báo cáo, và ghi lại 2 điều đã sửa"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-49/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-49/"
+  },
+  {
+   "id": "nk-d/nk-50",
+   "khoa": "nk-d",
+   "cap": 1,
+   "tieu_de": "Đạo đức nghiên cứu: hỏi người ta có đồng ý không",
+   "mo_ta": "Trước khi khảo sát cả nhà (ví dụ giờ ngủ, món ăn yêu thích), con viết phiếu đồng ý nói rõ sẽ hỏi gì, dùng để làm gì, được dừng lúc nào, và giữ bí mật ra sao.",
+   "muc_tieu": [
+    "viết phiếu đồng ý cho 1 khảo sát nhỏ trong nhà, nói 3 điều người tham gia được quyền biết, và giữ số liệu không ghi tên"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-50/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-50/"
   },
   {
    "id": "toan-b/toan-01",
