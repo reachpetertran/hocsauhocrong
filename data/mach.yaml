@@ -443,21 +443,21 @@ mach:
     lop: m-nk
     ten: Nhà khoa học nhỏ
     ten_en: Young scientists
-    bac: "B (lớp 1–3); C–D lên khung sau"
-    bac_en: "B (grades 1–3); C–D planned later"
+    bac: "B–D (lớp 1–9)"
+    bac_en: "B–D (grades 1–9)"
     mo_ta: Làm như nhà khoa học của chín ngành. Ghi sổ tay, tách điều thấy với điều đoán, thử lại, trình bày.
     mo_ta_en: Work like scientists in nine fields. Keep a notebook, separate what you see from what you guess, repeat, present.
     gioi_thieu: >-
       Chuỗi bài cho trẻ thích làm khoa học. Cấp 1 tập những thói quen chung của mọi nhà khoa học: ghi sổ tay,
       tách điều thấy với điều đoán, đặt câu hỏi thử được, thử nhiều lần. Cấp 2 đi qua chín ngành, mỗi ngành hai bài:
       khảo cổ học, sinh học, vật lí, hoá học, thiên văn học, toán học, triết học, sử học, địa lí. Cấp 3 là một dự án nhỏ
-      con tự chọn câu hỏi. Bài nào trùng mạch khác thì dẫn link, không viết lại. Bố mẹ nên nói "mình cùng làm khoa học"
+      con tự chọn câu hỏi. Bậc C (lớp 4–5) thêm giả thuyết, nhóm đối chứng, đo lặp lại và báo cáo 5 phần; bậc D (lớp 6–9) thêm đọc bài báo khoa học, tương quan và nhân quả, bình duyệt, đạo đức nghiên cứu. Bài nào trùng mạch khác thì dẫn link, không viết lại. Bố mẹ nên nói "mình cùng làm khoa học"
       hơn là "con phải là nhà khoa học".
     gioi_thieu_en: >-
       A series for children who love doing science. Level 1 practises habits shared by every scientist: keeping a notebook,
       separating what you see from what you guess, asking testable questions, repeating a test. Level 2 visits nine fields,
       two lessons each: archaeology, biology, physics, chemistry, astronomy, mathematics, philosophy, history, geography.
-      Level 3 is a small project on a question your child picks. Where another strand already covers a topic, we link to it.
+      Level 3 is a small project on a question your child picks. Level C (grades 4–5) adds hypotheses, control groups, repeated measurement and 5-part reports; level D (grades 6–9) adds reading research papers, correlation versus cause, peer review and research ethics. Where another strand already covers a topic, we link to it.
       Parents can say "let's do science together" rather than "you must be a scientist".
     cap:
       - ten: "Bậc B (lớp 1–3) · Cấp 1 · Làm khoa học"
@@ -472,7 +472,7 @@ mach:
         bai:
           - [nk-05, "Khảo cổ: lớp dưới cũ hơn hay mới hơn?", "Đổ 3 lớp vào hộp trong, giấu đồ vật giữa các lớp, và nói đúng đồ nào được chôn trước nhờ thứ tự lớp", "Archaeology: is the bottom layer older or newer?", "Pour 3 layers into a clear box with objects between them, and say which was buried first from the layer order"]
           - [nk-06, "Khảo cổ: ghi chỗ tìm thấy trước khi nhặt", "Đào khay cát có lưới ô, ghi 4 đồ vật vào đúng ô trên sơ đồ trước khi nhặt lên", "Archaeology: record where it lay before you lift it", "Dig a gridded sand tray and mark 4 finds in the right squares on a plan before lifting them"]
-          - [nk-07, "Sinh học: nấm men có đang sống không?", "Làm 2 chai nước đường ấm (có và không có men), so bóng bay sau 30 phút, và nói 1 dấu hiệu của sự sống", "Biology: is yeast alive?", "Set up 2 bottles of warm sugar water (with and without yeast), compare the balloons after 30 minutes, and name 1 sign of life"]
+          - [nk-07, "Sinh học: nấm men có đang sống không?", "Làm 2 chai nước đường ấm (có và không có men), đo vòng bóng sau 1 giờ, và nói 1 dấu hiệu của sự sống", "Biology: is yeast alive?", "Set up 2 bottles of warm sugar water (with and without yeast), measure the balloons after 1 hour, and name 1 sign of life"]
           - [nk-08, "Sinh học: chia rau củ bằng câu hỏi có/không", "Dùng 3 câu hỏi có/không chia 6 loại rau củ, vẽ thành cây phân loại", "Biology: sort vegetables with yes/no questions", "Use 3 yes/no questions to sort 6 vegetables and draw them as a sorting tree"]
           - [nk-09, "Vật lí: dốc cao hơn, xe chạy xa hơn?", "Thả xe đồ chơi ở 3 độ cao dốc, mỗi độ cao 3 lần, ghi bảng, và nói quy luật bằng câu \"càng… càng…\"", "Physics: higher ramp, further car?", "Roll a toy car from 3 ramp heights, 3 times each, fill a table, and state the pattern as \"the higher…, the further…\""]
           - [nk-10, "Vật lí: con lắc dây dài đưa nhanh hay chậm?", "Đếm số lần đưa trong 15 giây với 2 độ dài dây, và nói dây nào đưa chậm hơn", "Physics: does a longer pendulum swing faster or slower?", "Count swings in 15 seconds for 2 string lengths and say which swings more slowly"]
@@ -492,6 +492,52 @@ mach:
         ten_en: "Level B · Level 3 · A small project"
         bai:
           - [nk-23, "Dự án hai tuần: câu hỏi của con", "Chọn 1 câu hỏi thử được, thử ít nhất 3 lần, và trình bày áp phích 4 ô cho cả nhà", "Two-week project: my own question", "Choose 1 testable question, test it at least 3 times, and present a 4-box poster to the family"]
+      - ten: "Bậc C (lớp 4–5) · Cấp 1 · Cách làm thí nghiệm"
+        ten_en: "Level C (grades 4–5) · Level 1 · How to run an investigation"
+        bai:
+          - [nk-24, "Đo 3 lần ra 3 số: ghi thế nào cho thật?", "Đo một vật 3 lần, ghi cả 3 số, chỉ ra số nhỏ nhất, lớn nhất và nói kết quả là \"khoảng từ… đến…\"", "Three measurements, three numbers: how do we record them honestly?", "Measure one thing 3 times, record all 3, find the smallest and largest, and give the result as \"between… and…\""]
+          - [nk-25, "Giả thuyết: câu \"Nếu… thì… vì…\"", "Viết 2 giả thuyết đúng mẫu \"Nếu… thì… vì…\" và nói kết quả nào sẽ cho thấy giả thuyết sai", "Hypotheses: \"If… then… because…\"", "Write 2 hypotheses as \"If… then… because…\" and say which result would show each is wrong"]
+          - [nk-26, "Nhóm đối chứng để làm gì?", "Làm 1 thí nghiệm có nhóm đối chứng và nói nếu bỏ nhóm đó thì không kết luận được điều gì", "What is a control group for?", "Run 1 test with a control and say what you could not conclude without it"]
+          - [nk-27, "Báo cáo thí nghiệm 5 phần", "Viết báo cáo 1 trang đủ 5 phần: câu hỏi, dự đoán, cách làm, kết quả, kết luận", "A five-part investigation report", "Write a 1-page report with 5 parts: question, prediction, method, results, conclusion"]
+      - ten: "Bậc C · Cấp 2 · Chín ngành, sâu thêm một bước"
+        ten_en: "Level C · Level 2 · Nine fields, one step deeper"
+        bai:
+          - [nk-28, "Khảo cổ: xếp đồ vật theo kiểu dáng để đoán thứ tự thời gian", "Xếp 5 đồ cùng loại theo kiểu dáng đổi dần, nói thứ tự cũ đến mới và 1 điều có thể làm con xếp sai", "Archaeology: ordering objects by style to guess their age", "Order 5 objects of one kind by gradual style change, oldest to newest, and name 1 thing that could make the order wrong"]
+          - [nk-29, "Sinh học: chỗ nào trên da nhạy hơn?", "Thử chạm hai điểm ở 3 chỗ trên tay, ghi khoảng cách nhỏ nhất còn thấy 2 điểm, và xếp 3 chỗ theo độ nhạy", "Biology: which part of the skin is more sensitive?", "Do the two-point touch test on 3 places on the arm, record the smallest gap still felt as 2 points, and rank the 3 places"]
+          - [nk-30, "Vật lí: ngồi đâu thì bập bênh thăng bằng?", "Cân thước kẻ trên bút chì bằng đồng xu, ghi số xu và khoảng cách mỗi bên, và tìm ra quy luật", "Physics: where do you sit to balance a seesaw?", "Balance a ruler on a pencil with coins, record coins and distances on each side, and find the rule"]
+          - [nk-31, "Hoá học: đinh gỉ nhanh hơn ở đâu?", "Đặt 3 cây đinh ở 3 chỗ (khô, nước, nước muối), chụp hoặc vẽ mỗi 2 ngày trong 1 tuần, và xếp theo mức gỉ", "Chemistry: where does a nail rust fastest?", "Put 3 nails in 3 places (dry, water, salt water), photo or draw them every 2 days for a week, and rank the rust"]
+          - [nk-32, "Thiên văn: Trái Đất và Mặt Trăng xa nhau bao nhiêu nếu thu nhỏ?", "Làm mô hình đúng tỉ lệ cỡ và khoảng cách Trái Đất – Mặt Trăng, và nói vì sao tranh vẽ thường đặt hai vật quá gần", "Astronomy: how far apart are Earth and Moon at scale?", "Build a scale model of Earth and Moon sizes and distance, and say why pictures usually draw them too close"]
+          - [nk-33, "Toán học: vẽ đồ thị đường từ số đo của con", "Đo một thứ thay đổi theo giờ, vẽ đồ thị đường có tên trục và đơn vị, và đọc ra lúc tăng nhanh nhất", "Maths: a line graph from your own measurements", "Measure something that changes over the day, draw a line graph with labelled axes and units, and read when it rose fastest"]
+          - [nk-34, "Triết học: một ví dụ trái ngược có đủ làm đổ một quy luật?", "Tìm 1 ví dụ trái ngược cho 2 câu \"mọi…\", và nói thêm bao nhiêu ví dụ đúng cũng không chứng minh được câu đó", "Philosophy: can one counterexample break a rule?", "Find 1 counterexample to 2 \"all…\" statements, and say why more agreeing examples never prove them"]
+          - [nk-35, "Sử học: một ngày, hai cách ghi lịch", "Đổi 3 ngày trong nhà giữa lịch dương và lịch âm bằng tờ lịch, và nói nhà sử học cần biết nguồn ghi theo lịch nào (duyệt riêng)", "History: one day, two calendars", "Match 3 family dates between solar and lunar calendars using a wall calendar, and say why historians must know which calendar a source used (reviewed separately)"]
+          - [nk-36, "Địa lí: la bàn và bốn hướng quanh nhà", "Dùng la bàn tìm hướng Bắc, ghi 4 hướng lên sơ đồ nhà, và chỉ cửa chính quay về hướng nào", "Geography: a compass and the four directions at home", "Use a compass to find north, mark 4 directions on a plan of home, and say which way the front door faces"]
+      - ten: "Bậc C · Cấp 3 · Dự án có đối chứng"
+        ten_en: "Level C · Level 3 · A controlled project"
+        bai:
+          - [nk-37, "Dự án ba tuần: thí nghiệm có đối chứng", "Tự chọn câu hỏi, viết giả thuyết, làm có nhóm đối chứng, đo lặp lại 3 lần, và nộp báo cáo 5 phần", "Three-week project: a controlled investigation", "Choose a question, write a hypothesis, test with a control, repeat measurements 3 times, and hand in a 5-part report"]
+      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Khoa học như một cộng đồng"
+        ten_en: "Level D (grades 6–9) · Level 1 · Science as a community"
+        bai:
+          - [nk-38, "Đọc một bài báo khoa học: tóm tắt nói gì, không nói gì", "Đọc phần tóm tắt 1 bài báo, ghi câu hỏi, mẫu, kết quả chính, và 1 điều bài không khẳng định", "Reading a research paper: what the abstract says and does not say", "Read 1 abstract and note the question, sample, main result, and 1 thing it does not claim"]
+          - [nk-39, "Đi cùng nhau hay gây ra nhau?", "Phân loại 4 cặp sự việc thành \"cùng xảy ra\" hay \"gây ra\", và với 1 cặp nêu một nguyên nhân thứ ba", "Happening together, or causing each other?", "Sort 4 pairs into \"go together\" or \"cause\", and name a third cause for 1 pair"]
+          - [nk-40, "Bình duyệt: nhờ bạn tìm lỗi trong thí nghiệm của mình", "Trao báo cáo cho 1 người đọc theo phiếu 5 câu hỏi, nhận ít nhất 2 góp ý, và sửa báo cáo", "Peer review: ask someone to find the flaws", "Give your report to 1 reader with a 5-question sheet, get at least 2 comments, and revise"]
+          - [nk-41, "Đạo đức nghiên cứu: hỏi người ta có đồng ý không", "Viết phiếu đồng ý cho 1 khảo sát nhỏ trong nhà, và nói 3 điều người tham gia được quyền biết", "Research ethics: asking for consent", "Write a consent sheet for a small family survey and name 3 things participants have a right to know"]
+      - ten: "Bậc D · Cấp 2 · Chín ngành, đo và mô hình"
+        ten_en: "Level D · Level 2 · Nine fields, measuring and modelling"
+        bai:
+          - [nk-42, "Khảo cổ: đo và vẽ một hiện vật theo tỉ lệ", "Vẽ một đồ vật cũ ở 2 mặt theo tỉ lệ 1:2, có thước tỉ lệ và nhãn, để người khác hình dung được cỡ thật", "Archaeology: measuring and drawing an object to scale", "Draw an old object from 2 sides at 1:2 with a scale bar and labels so others can picture its real size"]
+          - [nk-43, "Sinh học: men nở mạnh nhất ở nhiệt độ nào?", "Thử men ở 3 mức nước ấm (không dùng nước sôi), đo chiều cao bọt sau 20 phút, và vẽ biểu đồ", "Biology: at what temperature is yeast most active?", "Test yeast in water at 3 warm temperatures (never boiling), measure foam height after 20 minutes, and graph it"]
+          - [nk-44, "Vật lí: đổi khối lượng, con lắc có đổi nhịp?", "Đổi khối lượng và chiều dài con lắc từng thứ một, đo 10 dao động 3 lần, và nói biến nào thật sự đổi nhịp", "Physics: does a heavier pendulum swing differently?", "Change mass and length one at a time, time 10 swings 3 times, and say which variable really changes the period"]
+          - [nk-45, "Hoá học: nước ấm làm viên sủi tan nhanh hơn bao nhiêu?", "Thả viên sủi vào nước ở 3 nhiệt độ, bấm giờ đến khi hết sủi, vẽ đồ thị, và giải thích bằng hạt chuyển động", "Chemistry: how much faster does a fizzy tablet dissolve in warm water?", "Time a fizzy tablet in water at 3 temperatures, graph it, and explain with moving particles"]
+          - [nk-46, "Thiên văn: bóng que chỉ hướng Bắc và giờ trưa thật", "Đánh dấu đầu bóng que cả buổi, tìm bóng ngắn nhất, và so giờ đó với 12 giờ trên đồng hồ", "Astronomy: a shadow stick finds north and true noon", "Mark the shadow tip through a day, find the shortest shadow, and compare its time with 12:00 on the clock"]
+          - [nk-47, "Toán học: báo kết quả với bao nhiêu chữ số?", "Làm tròn 5 số đo theo dụng cụ đo, và chỉ ra 1 kết quả ghi nhiều chữ số hơn mức đo được", "Maths: how many digits should a result have?", "Round 5 measurements to the precision of the tool, and spot 1 result written with more digits than measured"]
+          - [nk-48, "Triết học: giả thuyết thế nào thì kiểm tra được là sai?", "Xếp 6 câu thành \"có thể bị chứng minh sai\" hay \"không thể\", và sửa 1 câu cho kiểm tra được", "Philosophy: what makes a claim testable?", "Sort 6 claims into \"could be shown false\" or \"could not\", and rewrite 1 so it can be tested"]
+          - [nk-49, "Sử học: phỏng vấn lịch sử truyền miệng có phiếu đồng ý", "Phỏng vấn 1 người lớn về một nghề hoặc đồ vật xưa theo 6 câu hỏi, có phiếu đồng ý, và ghi chú điều nào cần nguồn thứ hai (duyệt riêng)", "History: an oral history interview with consent", "Interview 1 adult about an old job or object with 6 questions and a consent sheet, and mark what needs a second source (reviewed separately)"]
+          - [nk-50, "Địa lí: đường đồng mức từ ngọn núi đất nặn", "Nặn một ngọn núi, cắt hoặc đánh dấu theo từng mức cao, vẽ bản đồ đường đồng mức, và chỉ sườn dốc nhất", "Geography: contour lines from a clay mountain", "Shape a clay mountain, mark it at equal heights, draw a contour map, and point to the steepest slope"]
+      - ten: "Bậc D · Cấp 3 · Dự án nghiên cứu"
+        ten_en: "Level D · Level 3 · Research project"
+        bai:
+          - [nk-51, "Dự án sáu tuần: nghiên cứu có bình duyệt", "Tự chọn câu hỏi, đọc 2 nguồn, làm thí nghiệm hoặc khảo sát có đồng ý, nhờ bình duyệt, sửa, và trình bày 5 phút", "Six-week project: research with peer review", "Choose a question, read 2 sources, run a test or consented survey, get peer review, revise, and present for 5 minutes"]
 
 # Phần "Cách học, cách nghĩ" (người lớn, học sinh từ lớp 10). Bài ch-NN ở content/bai và content/en. 16/12/2026: 16 bài, 4 nhóm.
 nhom_nguoi_lon:

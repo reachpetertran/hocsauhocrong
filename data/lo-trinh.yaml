@@ -151,10 +151,32 @@ giai_doan:
     mach: nha-khoa-hoc
     ten: Nhà khoa học nhỏ bậc B (lớp 1–3)
     ten_en: Young scientists, level B (grades 1–3)
-    bai: "23 bài (nk-01 đến nk-23): 4 bài thói quen chung, 9 ngành × 2 bài, 1 dự án. Bậc C và D lên khung sau khi gia đình dạy thử bậc B"
-    bai_en: "23 lessons (nk-01 to nk-23): 4 shared habits, 9 fields × 2 lessons, 1 project. Levels C and D will be planned after bậc B is tried at home"
-    moc: "Lên khung 17/12/2026. Viết dần từng đợt 4 bài. Bài Sử học duyệt riêng. Chưa dạy thử"
-    moc_en: "Planned 17/12/2026. Written in batches of 4. History lessons reviewed one by one. Not yet tried at home"
+    bai: "23 bài (nk-01 đến nk-23): 4 bài thói quen chung, 9 ngành × 2 bài, 1 dự án"
+    bai_en: "23 lessons (nk-01 to nk-23): 4 shared habits, 9 fields × 2 lessons, 1 project"
+    moc: "Lên khung 17/12/2026. 21 bài đã đăng; 2 bài Sử học (nk-19, nk-20) chờ duyệt riêng. Chưa dạy thử"
+    moc_en: "Planned 17/12/2026. 21 lessons published; 2 history lessons (nk-19, nk-20) awaiting separate review. Not yet tried at home"
+    dem_tu: 1
+    dem_den: 23
+  - so: 17
+    mach: nha-khoa-hoc
+    ten: Nhà khoa học nhỏ bậc C (lớp 4–5)
+    ten_en: Young scientists, level C (grades 4–5)
+    bai: "14 bài (nk-24 đến nk-37): đo lặp lại, giả thuyết, nhóm đối chứng, báo cáo 5 phần; 9 ngành × 1 bài; 1 dự án có đối chứng"
+    bai_en: "14 lessons (nk-24 to nk-37): repeated measurement, hypotheses, control groups, 5-part reports; 9 fields × 1 lesson; 1 controlled project"
+    moc: "Lên khung 17/12/2026. Chưa viết. Bài Sử học duyệt riêng"
+    moc_en: "Planned 17/12/2026. Not yet written. History lessons reviewed one by one"
+    dem_tu: 24
+    dem_den: 37
+  - so: 18
+    mach: nha-khoa-hoc
+    ten: Nhà khoa học nhỏ bậc D (lớp 6–9)
+    ten_en: Young scientists, level D (grades 6–9)
+    bai: "14 bài (nk-38 đến nk-51): đọc bài báo khoa học, tương quan và nhân quả, bình duyệt, đạo đức nghiên cứu; 9 ngành × 1 bài; 1 dự án sáu tuần"
+    bai_en: "14 lessons (nk-38 to nk-51): reading research papers, correlation and cause, peer review, research ethics; 9 fields × 1 lesson; 1 six-week project"
+    moc: "Lên khung 17/12/2026. Chưa viết. Bài Sử học duyệt riêng"
+    moc_en: "Planned 17/12/2026. Not yet written. History lessons reviewed one by one"
+    dem_tu: 38
+    dem_den: 51
 
 # Cơ sở nghiên cứu của từng mạch. Chỉ dùng nguồn đã có trong báo cáo 07, link tới nơi công bố gốc.
 khung:
@@ -265,12 +287,14 @@ khung:
       - "Bốn ý lớn về khoa học (Harlen chủ biên, 2010): mọi kết quả đều có nguyên nhân; lời giải thích khoa học là lời khớp nhất với điều đã biết lúc đó, nên có thể đổi; khoa học được dùng làm ra công nghệ; ứng dụng khoa học có hệ quả với con người. Bài Triết học của chuỗi dựa trên ý thứ hai."
       - "Lời nói của bố mẹ: thí nghiệm với trẻ 4–9 tuổi thấy nói \"mình cùng làm khoa học\" giúp bé gái kiên trì hơn nói \"con là nhà khoa học\"; với bé trai kết quả không nhất quán (Rhodes và cộng sự 2019). Chuỗi dùng cách nói \"làm khoa học\"."
       - "Khảo cổ học bắt đầu bằng việc tách điều quan sát với điều suy ra (bài mẫu lớp 3–5 của Cục Công viên Quốc gia Mỹ). Địa lí bắt đầu bằng sơ đồ nhìn từ trên xuống, ký hiệu và chú giải (tài liệu bản đồ cho trẻ nhỏ của Ordnance Survey)."
+      - "Bậc C và D theo chương trình Anh: lớp 5–6 kiểm soát biến, đo lặp lại, nói mức tin vào kết quả; lớp 7–9 (Key Stage 3) phân biệt biến độc lập, biến phụ thuộc, biến kiểm soát, nhận ra sai số ngẫu nhiên và hệ thống, hiểu vì sao cần công bố và bình duyệt."
     y_en:
       - "Eight things scientists do (US National Research Council, K–12 Science Education Framework, 2012): asking questions, using models, planning and carrying out investigations, analysing data, using mathematics, constructing explanations, arguing from evidence, obtaining and communicating information. The framework says young children can start with drawings, physical models and explanations of what they observe."
       - "England's curriculum for years 1–2 (Key Stage 1) asks for simple questions, close observation with simple equipment, simple tests, classifying and recording data. Years 3–4 add fair tests, careful measurement, tables and diagrams. Level B of this series follows that order."
       - "Four big ideas about science (Harlen, ed., 2010): every effect has one or more causes; scientific explanations are those that best fit what is known at the time, so they can change; science is used to make technology; applications of science affect people. The philosophy lessons build on the second idea."
       - "What parents say: experiments with children aged 4–9 found that \"let's do science\" helped girls persist more than \"be a scientist\"; results for boys were inconsistent (Rhodes et al. 2019). The series uses \"doing science\" language."
       - "Archaeology starts by separating observation from inference (a grade 3–5 lesson from the US National Park Service). Geography starts with plans seen from above, symbols and keys (Ordnance Survey's early-years mapping guide)."
+      - "Levels C and D follow England's curriculum: years 5–6 control variables, repeat readings and state a degree of trust in results; years 7–9 (Key Stage 3) identify independent, dependent and control variables, recognise random and systematic error, and learn why publishing and peer review matter."
     nguon:
       - ["NRC 2012, A Framework for K-12 Science Education, ch. 3", "https://www.nationalacademies.org/read/13165/chapter/7"]
       - ["National curriculum in England: science programmes of study", "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"]

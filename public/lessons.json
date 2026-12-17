@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 316,
+ "so_bai": 333,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3933,6 +3933,261 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-04/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-04/"
+  },
+  {
+   "id": "nk-b/nk-05",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Khảo cổ: lớp dưới cũ hơn hay mới hơn?",
+   "mo_ta": "Mẹ đổ ba lớp vào hộp trong và giấu đồ vật giữa các lớp. Con nhìn thứ tự lớp để nói đồ nào được chôn trước.",
+   "muc_tieu": [
+    "nói đúng thứ tự chôn của 3 đồ vật chỉ nhờ nhìn thứ tự lớp, và nói câu \"lớp dưới có trước, lớp trên có sau\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-05/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-05/"
+  },
+  {
+   "id": "nk-b/nk-06",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Khảo cổ: ghi chỗ tìm thấy trước khi nhặt",
+   "mo_ta": "Đào một khay cát có kẻ lưới ô. Con ghi mỗi đồ tìm được vào đúng ô trên sơ đồ trước khi nhặt lên, rồi dùng sơ đồ đoán chuyện gì đã xảy ra.",
+   "muc_tieu": [
+    "ghi đúng ô của 4 đồ vật trên sơ đồ trước khi nhặt, và nói 1 câu đoán dựa vào chỗ các đồ nằm gần nhau"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-06/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-06/"
+  },
+  {
+   "id": "nk-b/nk-07",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Sinh học: nấm men có đang sống không?",
+   "mo_ta": "Làm hai chai nước đường ấm, chỉ một chai có men nở. Sau 1 giờ, bóng bay chai nào phồng lên cho biết men đang \"ăn\" và \"thở ra\" khí.",
+   "muc_tieu": [
+    "làm 2 chai (có men và không men), đo vòng bóng sau 1 giờ, và nói 1 dấu hiệu của sự sống: \"ăn và thải ra khí\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-07/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-07/"
+  },
+  {
+   "id": "nk-b/nk-08",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Sinh học: chia rau củ bằng câu hỏi có/không",
+   "mo_ta": "Dùng câu hỏi chỉ trả lời \"có\" hoặc \"không\" để chia 6 loại rau củ thành nhóm nhỏ dần, rồi vẽ thành cây phân loại.",
+   "muc_tieu": [
+    "dùng 3 câu hỏi có/không chia 6 loại rau củ cho đến khi mỗi nhóm còn 1 loại, và vẽ thành cây phân loại"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-08/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-08/"
+  },
+  {
+   "id": "nk-b/nk-09",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Vật lí: dốc cao hơn, xe chạy xa hơn?",
+   "mo_ta": "Thả xe đồ chơi từ một con dốc kê bằng 1, 2, rồi 3 quyển sách. Mỗi độ cao thả 3 lần, đo quãng xe chạy, tìm quy luật.",
+   "muc_tieu": [
+    "thả xe ở 3 độ cao dốc, mỗi độ cao 3 lần, ghi bảng, và nói quy luật bằng câu \"dốc càng cao, xe chạy càng xa\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-09/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-09/"
+  },
+  {
+   "id": "nk-b/nk-10",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Vật lí: con lắc dây dài đưa nhanh hay chậm?",
+   "mo_ta": "Treo một vật vào sợi len, đếm số lần đưa đi đưa lại trong 15 giây với dây ngắn và dây dài.",
+   "muc_tieu": [
+    "đếm số lần đưa trong 15 giây với dây 20 cm và dây 60 cm, mỗi dây 2 lần, và nói \"dây dài đưa chậm hơn\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-10/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-10/"
+  },
+  {
+   "id": "nk-b/nk-11",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Hoá học: giấm gặp baking soda sinh ra gì?",
+   "mo_ta": "Cho baking soda từ quả bóng rơi vào chai giấm. Bọt sủi lên và bóng phồng: hai chất gặp nhau đã sinh ra một chất khí mới.",
+   "muc_tieu": [
+    "thổi phồng bóng bằng khí từ giấm và baking soda, so với chai chỉ có giấm, và nói \"có chất mới, là chất khí\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-11/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-11/"
+  },
+  {
+   "id": "nk-b/nk-12",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Hoá học: mực bút có mấy màu?",
+   "mo_ta": "Chấm mực 3 bút dạ lên dải giấy, nhúng đáy giấy vào nước. Nước bò lên kéo mực theo, tách màu nào là màu trộn.",
+   "muc_tieu": [
+    "tách mực 3 bút dạ bằng giấy và nước, vẽ lại các vệt màu, và chỉ ra bút nào là nhiều màu trộn lại"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-12/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-12/"
+  },
+  {
+   "id": "nk-b/nk-13",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Thiên văn: bóng que đổi thế nào trong một ngày?",
+   "mo_ta": "Cắm một que đứng trên tờ giấy ở chỗ có nắng, đánh dấu đầu bóng 4 lần trong ngày, xem bóng dài ngắn và quay hướng ra sao.",
+   "muc_tieu": [
+    "đánh dấu đầu bóng que 4 lần trong ngày, ghi giờ cạnh mỗi dấu, và nói bóng ngắn nhất vào khoảng giữa trưa"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-13/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-13/"
+  },
+  {
+   "id": "nk-b/nk-14",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Thiên văn: nhìn qua ống giấy đếm được mấy ngôi sao?",
+   "mo_ta": "Tối trời quang, nhìn lên 3 vùng trời qua một ống giấy, đếm sao trong vòng tròn. Vùng gần đèn thấy ít sao hơn: ánh đèn làm trời sáng lên.",
+   "muc_tieu": [
+    "đếm sao qua ống giấy ở 3 vùng trời, mỗi vùng 2 lần, ghi bảng, và nói vùng nào thấy ít sao hơn, đoán vì sao"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-14/"
+  },
+  {
+   "id": "nk-b/nk-15",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Toán học: đếm từ cửa sổ, vẽ biểu đồ cột",
+   "mo_ta": "Ngồi bên cửa sổ 10 phút, đếm xe qua đường bằng gạch đếm, rồi vẽ biểu đồ cột và đọc ra điều biểu đồ cho biết.",
+   "muc_tieu": [
+    "đếm xe bằng gạch đếm trong 10 phút, vẽ biểu đồ cột có tên trục, và đọc ra 2 điều từ biểu đồ"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-15/"
+  },
+  {
+   "id": "nk-b/nk-16",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Toán học: tìm quy luật rồi đoán trước",
+   "mo_ta": "Xếp que thành 1, 2, 3 ô vuông nối nhau, tìm quy luật số que, đoán trước số que cho 5 ô, rồi xếp để kiểm.",
+   "muc_tieu": [
+    "ghi số que cho 1, 2, 3 ô, nói quy luật \"mỗi ô thêm 3 que\", đoán số que cho 5 ô, rồi xếp để kiểm"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-16/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-16/"
+  },
+  {
+   "id": "nk-b/nk-17",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Triết học: nhà khoa học có được đổi ý không?",
+   "mo_ta": "Đoán quả cam còn vỏ và đã bóc vỏ nổi hay chìm, thử, rồi nói về chuyện đổi ý khi thấy bằng chứng mới.",
+   "muc_tieu": [
+    "kể 1 lần mình đổi ý vì thấy điều mới, bằng câu \"Trước con nghĩ…, giờ con nghĩ…, vì…\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-17/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-17/"
+  },
+  {
+   "id": "nk-b/nk-18",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Triết học: vì sao? rồi vì sao nữa?",
+   "mo_ta": "Chọn một chuyện quen, hỏi \"vì sao\" liền 4 lần, ghi từng câu trả lời, đến chỗ cả nhà phải nói \"chưa biết\". Đó là chỗ bắt đầu tìm hiểu.",
+   "muc_tieu": [
+    "hỏi \"vì sao\" 4 lần liền về 1 chuyện, và chỉ ra chỗ cả nhà phải nói \"chưa biết\", rồi nói 1 cách tìm hiểu tiếp"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-18/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-18/"
+  },
+  {
+   "id": "nk-b/nk-21",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Địa lí: phòng con nhìn từ trên xuống",
+   "mo_ta": "Tập nhìn đồ vật \"như chim bay trên đầu\", rồi vẽ sơ đồ phòng có ký hiệu và bảng chú giải.",
+   "muc_tieu": [
+    "vẽ sơ đồ phòng nhìn từ trên xuống, có ít nhất 5 ký hiệu và bảng chú giải, để người khác chỉ đúng vị trí 1 đồ vật trên sơ đồ"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-21/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-21/"
+  },
+  {
+   "id": "nk-b/nk-22",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Địa lí: bản đồ kho báu trong nhà",
+   "mo_ta": "Giấu một món đồ, vẽ đường đi có 3 mốc và mũi tên, rồi đổi vai: người khác đi theo bản đồ của con để tìm.",
+   "muc_tieu": [
+    "vẽ bản đồ đường đi có điểm xuất phát, 3 mốc, mũi tên và dấu X, để người khác đi theo tìm được đồ giấu trong 1 lần"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-22/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-22/"
+  },
+  {
+   "id": "nk-b/nk-23",
+   "khoa": "nk-b",
+   "cap": 3,
+   "tieu_de": "Dự án hai tuần: câu hỏi của con",
+   "mo_ta": "Con chọn một câu hỏi thử được, thử ít nhất 3 lần trong hai tuần, ghi sổ, rồi trình bày một áp phích 4 ô cho cả nhà nghe và hỏi.",
+   "muc_tieu": [
+    "chọn 1 câu hỏi thử được, thử ít nhất 3 lần, và trình bày áp phích 4 ô, trả lời được 2 câu hỏi của người nghe"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-23/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-23/"
   },
   {
    "id": "toan-b/toan-01",
