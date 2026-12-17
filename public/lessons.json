@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 353,
+ "so_bai": 356,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4488,6 +4488,51 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-41/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-41/"
+  },
+  {
+   "id": "nk-c/nk-44",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Địa lí: la bàn và bốn hướng quanh nhà",
+   "mo_ta": "Dùng la bàn (hoặc ứng dụng la bàn trên điện thoại) tìm hướng Bắc, ghi bốn hướng lên sơ đồ nhà, và nói cửa chính quay về hướng nào.",
+   "muc_tieu": [
+    "dùng la bàn tìm hướng Bắc, ghi 4 hướng lên sơ đồ nhà, chỉ cửa chính quay về hướng nào, và nói vì sao phải để la bàn xa đồ sắt"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-44/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-44/"
+  },
+  {
+   "id": "nk-c/nk-45",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Địa lí: ô chữ và số trên bản đồ",
+   "mo_ta": "Kẻ lưới chữ A–E và số 1–5 lên sơ đồ khu nhà, đọc ô của 5 địa điểm, rồi đố người khác tìm một chỗ chỉ bằng tên ô.",
+   "muc_tieu": [
+    "kẻ lưới A–E, 1–5 lên sơ đồ, đọc đúng ô của 5 địa điểm (chữ trước, số sau), và đố người khác tìm đúng 1 ô"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-45/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-45/"
+  },
+  {
+   "id": "nk-c/nk-46",
+   "khoa": "nk-c",
+   "cap": 3,
+   "tieu_de": "Dự án ba tuần: thí nghiệm có đối chứng",
+   "mo_ta": "Con tự chọn một câu hỏi thử được, viết giả thuyết, làm thí nghiệm có nhóm đối chứng, đo lặp lại 3 lần, rồi nộp báo cáo 5 phần và trình bày cho cả nhà.",
+   "muc_tieu": [
+    "tự chọn câu hỏi, viết giả thuyết, làm thí nghiệm có nhóm đối chứng, đo lặp lại 3 lần, và nộp báo cáo 5 phần có câu \"mình tin đến mức nào\""
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-46/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-46/"
   },
   {
    "id": "toan-b/toan-01",
