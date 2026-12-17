@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 347,
+ "so_bai": 353,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4398,6 +4398,96 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-35/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-35/"
+  },
+  {
+   "id": "nk-c/nk-36",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Thiên văn: Trái Đất và Mặt Trăng xa nhau bao nhiêu nếu thu nhỏ?",
+   "mo_ta": "Nếu Trái Đất to bằng quả bóng bàn 4 cm, Mặt Trăng chỉ bằng viên đất nặn 1 cm và nằm cách khoảng 1,2 m. Con tính, làm mô hình, rồi so với tranh trong sách.",
+   "muc_tieu": [
+    "làm mô hình đúng tỉ lệ cỡ và khoảng cách Trái Đất – Mặt Trăng, và nói vì sao tranh vẽ thường đặt hai vật quá gần"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-36/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-36/"
+  },
+  {
+   "id": "nk-c/nk-37",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Thiên văn: vì sao trưa nóng hơn sáng sớm?",
+   "mo_ta": "Chiếu đèn pin thẳng xuống rồi chiếu xiên lên giấy kẻ ô, đếm số ô được chiếu sáng, để thấy ánh sáng xiên trải rộng hơn nên mỗi chỗ nhận ít hơn.",
+   "muc_tieu": [
+    "chiếu đèn pin thẳng và xiên, đếm ô được chiếu, và nói vì sao ánh sáng xiên (sáng sớm) làm ấm ít hơn ánh sáng gần thẳng (buổi trưa)"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-37/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-37/"
+  },
+  {
+   "id": "nk-c/nk-38",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Toán học: vẽ đồ thị đường từ số đo của con",
+   "mo_ta": "Đo một thứ thay đổi theo giờ (nhiệt độ cốc nước nguội dần, hoặc độ dài bóng que), vẽ đồ thị đường có tên trục và đơn vị, đọc ra lúc thay đổi nhanh nhất.",
+   "muc_tieu": [
+    "đo một thứ thay đổi ít nhất 5 lần, vẽ đồ thị đường có tên trục và đơn vị, và đọc ra khoảng thời gian thay đổi nhanh nhất"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-38/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-38/"
+  },
+  {
+   "id": "nk-c/nk-39",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Toán học: điểm tiếp theo trên đồ thị nằm ở đâu?",
+   "mo_ta": "Treo thêm từng chiếc kẹp vào dây chun, đo độ dài 5 lần, dùng đồ thị đoán độ dài với kẹp thứ 6 rồi đo để kiểm; sau đó thử đoán thật xa và thấy dễ sai.",
+   "muc_tieu": [
+    "từ 5 điểm số liệu, đoán điểm thứ 6 bằng đồ thị, đo để kiểm, và nói vì sao đoán xa ngoài số liệu dễ sai"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-39/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-39/"
+  },
+  {
+   "id": "nk-c/nk-40",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Triết học: một ví dụ trái ngược có đủ làm đổ một quy luật?",
+   "mo_ta": "Tìm ví dụ trái ngược cho các câu \"mọi…\", và thấy rằng thêm bao nhiêu ví dụ đúng cũng không chứng minh được câu đó, nhưng một ví dụ trái ngược là đủ làm nó sai.",
+   "muc_tieu": [
+    "tìm 1 ví dụ trái ngược cho 2 câu \"mọi…\", và nói vì sao thêm nhiều ví dụ đúng cũng không chứng minh được câu đó"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-40/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-40/"
+  },
+  {
+   "id": "nk-c/nk-41",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Triết học: con biết điều này bằng cách nào?",
+   "mo_ta": "Xếp 8 điều con biết vào 4 cách biết: tự thấy, nghe kể hoặc đọc, đo, suy ra; rồi bàn cách nào dễ sai nhất và làm sao kiểm lại.",
+   "muc_tieu": [
+    "xếp 8 điều con biết vào 4 cách biết, nói cách nào dễ sai nhất, và với 1 điều nêu cách kiểm lại"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-41/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-41/"
   },
   {
    "id": "toan-b/toan-01",
