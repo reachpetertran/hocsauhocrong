@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 333,
+ "so_bai": 335,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4143,6 +4143,36 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-18/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-18/"
+  },
+  {
+   "id": "nk-b/nk-19",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Sử học: ngày xưa người ta biết giờ bằng cách nào?",
+   "mo_ta": "Hỏi ông bà, đọc một trang sách, xem một đồ vật cũ để kể 3 cách biết giờ ngày xưa, mỗi cách ghi rõ nguồn.",
+   "muc_tieu": [
+    "kể 3 cách biết giờ ngày xưa, mỗi cách ghi 1 nguồn (người kể, sách, hiện vật), và nói nguồn nào con chắc nhất, vì sao"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-19/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-19/"
+  },
+  {
+   "id": "nk-b/nk-20",
+   "khoa": "nk-b",
+   "cap": 2,
+   "tieu_de": "Sử học: đồ vật này ra đời để giải quyết việc gì?",
+   "mo_ta": "Chọn 2 đồ vật trong nhà, hỏi người lớn \"trước khi có nó, người ta làm thế nào?\", ghi lời kể và nguồn, rồi tìm thêm một nguồn thứ hai để kiểm.",
+   "muc_tieu": [
+    "chọn 2 đồ vật, ghi câu trả lời \"trước khi có nó…\" kèm nguồn, và với 1 đồ tìm thêm nguồn thứ hai, nói hai nguồn giống hay khác"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-20/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-20/"
   },
   {
    "id": "nk-b/nk-21",
