@@ -492,15 +492,15 @@ mach:
         ten_en: "Level B · Level 3 · A small project"
         bai:
           - [nk-23, "Dự án hai tuần: câu hỏi của con", "Chọn 1 câu hỏi thử được, thử ít nhất 3 lần, và trình bày áp phích 4 ô cho cả nhà", "Two-week project: my own question", "Choose 1 testable question, test it at least 3 times, and present a 4-box poster to the family"]
-      - ten: "Bậc C (lớp 4–5) · Cấp 1 · Số lớn, đo lớn"
-        ten_en: "Level C (grades 4–5) · Level 1 · Big numbers, big measures"
+      - ten: "Bậc C (lớp 4–5) · Cấp 1 · Cách làm thí nghiệm"
+        ten_en: "Level C (grades 4–5) · Level 1 · How to run an investigation"
         bai:
           - [nk-24, "Đo 3 lần ra 3 số: ghi thế nào cho thật?", "Đo một vật 3 lần, ghi cả 3 số, chỉ ra số nhỏ nhất, lớn nhất và nói kết quả là \"khoảng từ… đến…\"", "Three measurements, three numbers: how do we record them honestly?", "Measure one thing 3 times, record all 3, find the smallest and largest, and give the result as \"between… and…\""]
           - [nk-25, "Giả thuyết: câu \"Nếu… thì… vì…\"", "Viết 2 giả thuyết đúng mẫu \"Nếu… thì… vì…\" và nói kết quả nào sẽ cho thấy giả thuyết sai", "Hypotheses: \"If… then… because…\"", "Write 2 hypotheses as \"If… then… because…\" and say which result would show each is wrong"]
           - [nk-26, "Nhóm đối chứng để làm gì?", "Làm 1 thí nghiệm có nhóm đối chứng và nói nếu bỏ nhóm đó thì không kết luận được điều gì", "What is a control group for?", "Run 1 test with a control and say what you could not conclude without it"]
           - [nk-27, "Báo cáo thí nghiệm 5 phần", "Viết báo cáo 1 trang đủ 5 phần: câu hỏi, dự đoán, cách làm, kết quả, kết luận", "A five-part investigation report", "Write a 1-page report with 5 parts: question, prediction, method, results, conclusion"]
-      - ten: "Bậc C · Cấp 2 · Phân số và số thập phân"
-        ten_en: "Level C · Level 2 · Fractions and decimals"
+      - ten: "Bậc C · Cấp 2 · Chín ngành, sâu thêm một bước"
+        ten_en: "Level C · Level 2 · Nine fields, one step deeper"
         bai:
           - [nk-28, "Khảo cổ: xếp đồ vật theo kiểu dáng để đoán thứ tự thời gian", "Xếp 5 đồ cùng loại theo kiểu dáng đổi dần, nói thứ tự cũ đến mới và 1 điều có thể làm con xếp sai", "Archaeology: ordering objects by style to guess their age", "Order 5 objects of one kind by gradual style change, oldest to newest, and name 1 thing that could make the order wrong"]
           - [nk-29, "Khảo cổ: một mảnh vỡ nói được bao nhiêu?", "Đo cung của một mảnh đĩa giấy, vẽ lại cả đĩa, và nói mình chắc đến đâu về cỡ đĩa thật", "Archaeology: how much can one fragment tell?", "Measure the curve of a paper-plate fragment, redraw the whole plate, and say how sure you are of its real size"]
@@ -520,19 +520,19 @@ mach:
           - [nk-43, "Sử học: giá một món ăn xưa và nay", "Hỏi 2 người lớn giá một món quen ngày xưa, ghi nguồn và năm, và nói vì sao không so thẳng số tiền được (duyệt riêng)", "History: the price of a meal then and now", "Ask 2 adults what a familiar dish cost years ago, note source and year, and say why the numbers cannot be compared directly (reviewed separately)"]
           - [nk-44, "Địa lí: la bàn và bốn hướng quanh nhà", "Dùng la bàn tìm hướng Bắc, ghi 4 hướng lên sơ đồ nhà, và chỉ cửa chính quay về hướng nào", "Geography: a compass and the four directions at home", "Use a compass to find north, mark 4 directions on a plan of home, and say which way the front door faces"]
           - [nk-45, "Địa lí: ô chữ và số trên bản đồ", "Kẻ lưới A–E, 1–5 lên sơ đồ khu nhà, đọc đúng ô của 5 địa điểm, và đố người khác tìm 1 ô", "Geography: letter-and-number grid squares on a map", "Draw an A–E, 1–5 grid over a local plan, give the squares of 5 places, and challenge someone to find 1 square"]
-      - ten: "Bậc C · Cấp 3 · Tỉ số, hình tròn, thể tích, vận tốc"
-        ten_en: "Level C · Level 3 · Ratios, circles, volume, speed"
+      - ten: "Bậc C · Cấp 3 · Dự án có đối chứng"
+        ten_en: "Level C · Level 3 · A controlled project"
         bai:
           - [nk-46, "Dự án ba tuần: thí nghiệm có đối chứng", "Tự chọn câu hỏi, viết giả thuyết, làm có nhóm đối chứng, đo lặp lại 3 lần, và nộp báo cáo 5 phần", "Three-week project: a controlled investigation", "Choose a question, write a hypothesis, test with a control, repeat measurements 3 times, and hand in a 5-part report"]
-      - ten: "Bậc C · Cấp 4 · Dữ liệu, tỉ lệ, sơ đồ"
-        ten_en: "Level C · Level 4 · Data, scale, bar models"
+      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Khoa học như một cộng đồng"
+        ten_en: "Level D (grades 6–9) · Level 1 · Science as a community"
         bai:
           - [nk-47, "Đọc một bài báo khoa học: tóm tắt nói gì, không nói gì", "Đọc phần tóm tắt 1 bài báo, ghi câu hỏi, mẫu, kết quả chính, và 1 điều bài không khẳng định", "Reading a research paper: what the abstract says and does not say", "Read 1 abstract and note the question, sample, main result, and 1 thing it does not claim"]
           - [nk-48, "Đi cùng nhau hay gây ra nhau?", "Phân loại 4 cặp sự việc thành \"cùng xảy ra\" hay \"gây ra\", và với 1 cặp nêu một nguyên nhân thứ ba", "Happening together, or causing each other?", "Sort 4 pairs into \"go together\" or \"cause\", and name a third cause for 1 pair"]
           - [nk-49, "Bình duyệt: nhờ bạn tìm lỗi trong thí nghiệm của mình", "Trao báo cáo cho 1 người đọc theo phiếu 5 câu hỏi, nhận ít nhất 2 góp ý, và sửa báo cáo", "Peer review: ask someone to find the flaws", "Give your report to 1 reader with a 5-question sheet, get at least 2 comments, and revise"]
           - [nk-50, "Đạo đức nghiên cứu: hỏi người ta có đồng ý không", "Viết phiếu đồng ý cho 1 khảo sát nhỏ trong nhà, và nói 3 điều người tham gia được quyền biết", "Research ethics: asking for consent", "Write a consent sheet for a small family survey and name 3 things participants have a right to know"]
-      - ten: "Bậc D (lớp 6–9) · Cấp 1 · Tỉ số và số âm"
-        ten_en: "Level D (grades 6–9) · Level 1 · Ratios and negative numbers"
+      - ten: "Bậc D · Cấp 2 · Chín ngành, đo và mô hình"
+        ten_en: "Level D · Level 2 · Nine fields, measuring and modelling"
         bai:
           - [nk-51, "Khảo cổ: đo và vẽ một hiện vật theo tỉ lệ", "Vẽ một đồ vật cũ ở 2 mặt theo tỉ lệ 1:2, có thước tỉ lệ và nhãn, để người khác hình dung được cỡ thật", "Archaeology: measuring and drawing an object to scale", "Draw an old object from 2 sides at 1:2 with a scale bar and labels so others can picture its real size"]
           - [nk-52, "Khảo cổ: đồng xu trong lớp đất nói lớp đó mới cỡ nào?", "Từ năm in trên đồng xu trong một lớp, nói lớp đó không thể cũ hơn năm nào, và vì sao không nói được nó mới hơn bao nhiêu", "Archaeology: what does a dated coin say about a layer?", "From the year on a coin in a layer, say the earliest the layer can be, and why it cannot tell how much later"]
@@ -552,8 +552,8 @@ mach:
           - [nk-66, "Sử học: dòng thời gian một phát minh từ 3 nguồn", "Lập dòng thời gian 5 mốc của một phát minh (đồng hồ, in ấn…) từ 3 nguồn, đánh dấu chỗ các nguồn lệch nhau (duyệt riêng)", "History: an invention timeline from 3 sources", "Build a 5-point timeline of an invention (clocks, printing…) from 3 sources and mark where they disagree (reviewed separately)"]
           - [nk-67, "Địa lí: đường đồng mức từ ngọn núi đất nặn", "Nặn một ngọn núi, cắt hoặc đánh dấu theo từng mức cao, vẽ bản đồ đường đồng mức, và chỉ sườn dốc nhất", "Geography: contour lines from a clay mountain", "Shape a clay mountain, mark it at equal heights, draw a contour map, and point to the steepest slope"]
           - [nk-68, "Địa lí: kinh độ, vĩ độ của nhà mình", "Đọc kinh độ, vĩ độ trên bản đồ có lưới, tìm đúng 3 địa điểm từ tọa độ, và nói vì sao cần cả hai số", "Geography: the latitude and longitude of home", "Read latitude and longitude on a gridded map, find 3 places from coordinates, and say why both numbers are needed"]
-      - ten: "Bậc D · Cấp 2 · Chữ thay số"
-        ten_en: "Level D · Level 2 · Letters for numbers"
+      - ten: "Bậc D · Cấp 3 · Dự án nghiên cứu"
+        ten_en: "Level D · Level 3 · Research project"
         bai:
           - [nk-69, "Dự án sáu tuần: nghiên cứu có bình duyệt", "Tự chọn câu hỏi, đọc 2 nguồn, làm thí nghiệm hoặc khảo sát có đồng ý, nhờ bình duyệt, sửa, và trình bày 5 phút", "Six-week project: research with peer review", "Choose a question, read 2 sources, run a test or consented survey, get peer review, revise, and present for 5 minutes"]
 
