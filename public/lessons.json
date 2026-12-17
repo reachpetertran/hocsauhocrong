@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 312,
+ "so_bai": 316,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3873,6 +3873,66 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-36/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-36/"
+  },
+  {
+   "id": "nk-b/nk-01",
+   "khoa": "nk-b",
+   "cap": 1,
+   "tieu_de": "Sổ tay nhà khoa học ghi gì?",
+   "mo_ta": "Con làm một cuốn sổ tay khoa học và ghi trang đầu tiên về một quả trong bếp: ngày, câu hỏi, hình vẽ có nhãn, điều con thấy.",
+   "muc_tieu": [
+    "ghi 1 trang sổ tay đủ 4 thứ: ngày, câu hỏi, hình vẽ có nhãn, điều con thấy"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-01/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-01/"
+  },
+  {
+   "id": "nk-b/nk-02",
+   "khoa": "nk-b",
+   "cap": 1,
+   "tieu_de": "Con thấy, hay con đoán?",
+   "mo_ta": "Mở một túi đồ của người trong nhà, xếp các câu con nói thành hai cột: điều mắt thấy và điều mình đoán.",
+   "muc_tieu": [
+    "xếp đúng ít nhất 6/8 câu vào cột Thấy và Đoán, và nói 1 câu đoán có \"vì con thấy…\""
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-02/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-02/"
+  },
+  {
+   "id": "nk-b/nk-03",
+   "khoa": "nk-b",
+   "cap": 1,
+   "tieu_de": "Câu hỏi nào thử được?",
+   "mo_ta": "Tách câu hỏi trả lời được bằng cách làm thử, đo, đếm với câu hỏi tuỳ ý thích, rồi sửa một câu cho thử được.",
+   "muc_tieu": [
+    "chọn ra 3 câu hỏi thử được trong 6 câu, và đổi 1 câu chưa thử được thành câu thử được"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-03/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-03/"
+  },
+  {
+   "id": "nk-b/nk-04",
+   "khoa": "nk-b",
+   "cap": 1,
+   "tieu_de": "Vì sao phải thử nhiều lần?",
+   "mo_ta": "Phóng một chiếc máy bay giấy 5 lần, đo bằng bước chân, thấy mỗi lần ra một số khác, rồi tìm số ở giữa.",
+   "muc_tieu": [
+    "phóng máy bay giấy 5 lần, xếp 5 số từ nhỏ đến lớn, chỉ ra số ở giữa, và nói vì sao 1 lần chưa đủ"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-04/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-04/"
   },
   {
    "id": "toan-b/toan-01",

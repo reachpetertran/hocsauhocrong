@@ -20,7 +20,7 @@ Cloudflare Pages: build command để trống, output `public`. Push `main` là 
 ## Cấu trúc
 
 ```
-data/mach.yaml      5 mạch Học cùng con + 4 nhóm Cách học, cách nghĩ (danh sách bài dự kiến)
+data/mach.yaml      6 mạch Học cùng con + 4 nhóm Cách học, cách nghĩ (danh sách bài dự kiến)
 content/bai/*.md    bài (front matter theo file 04-MAU-BAI; URL = /<mạch>/<id>/)
 content/nhap/       nháp nhạy cảm (.gitignore, không lên repo)
 _build/build.py     sinh trang, sitemap.xml, lessons.json; dừng nếu bài vi phạm quy tắc

@@ -33,7 +33,8 @@ NHAN = {'Đã xác nhận': 'xac-nhan', 'Verified': 'xac-nhan', 'Suy luận': 's
 TIEN_TO = [('toan-', 'toan'), ('kh-', 'khoa-hoc'), ('su-', 'hoi-nguon'), ('n', 'hoi-nguon'),
            ('doc-', 'doc-p4c'), ('p', 'doc-p4c'), ('cd-', 'cong-dan'), ('ch-', 'cach-hoc-cach-nghi'),
            ('tr-', 'cach-hoc-cach-nghi'), ('tl-', 'cach-hoc-cach-nghi'), ('hh-', 'cach-hoc-cach-nghi'), ('ks-', 'cach-hoc-cach-nghi'), ('tv-', 'cach-hoc-cach-nghi'),
-           ('ln-', 'cach-hoc-cach-nghi'), ('tt-', 'cach-hoc-cach-nghi'), ('ls-', 'cach-hoc-cach-nghi'), ('hs-', 'cach-hoc-cach-nghi')]
+           ('ln-', 'cach-hoc-cach-nghi'), ('tt-', 'cach-hoc-cach-nghi'), ('ls-', 'cach-hoc-cach-nghi'), ('hs-', 'cach-hoc-cach-nghi'),
+           ('nk-', 'nha-khoa-hoc')]
 CHCN = 'cach-hoc-cach-nghi'  # phần "Cách học, cách nghĩ" cho người lớn: bài ch-NN, URL /cach-hoc-cach-nghi/<id>/ và /en/how-to-learn/<id>/
 
 # Trang cố định: khoá -> (đường dẫn Việt, đường dẫn Anh)
@@ -269,13 +270,13 @@ def murl(m, en):
     return f'/en/{m["slug_en"]}/' if en else f'/{m["slug"]}/'
 
 
-# ---------- Hình cây ở trang chủ: tán = 5 mạch, rễ (kiểu cây đa) = cách học, cách nghĩ ----------
+# ---------- Hình cây ở trang chủ: tán = 6 mạch, rễ (kiểu cây đa) = cách học, cách nghĩ ----------
 def hinh_cay(mach, en):
-    vi_tri = [(92, 222), (186, 118), (300, 74), (414, 118), (508, 222)]
-    mau = {'m-toan': '#fff1c2', 'm-kh': '#dcedf5', 'm-su': '#efe3d6', 'm-doc': '#fde3e9', 'm-cd': '#e3e7f3'}
+    vi_tri = [(66, 232), (150, 140), (240, 74), (360, 74), (450, 140), (534, 232)]
+    mau = {'m-toan': '#fff1c2', 'm-kh': '#dcedf5', 'm-su': '#efe3d6', 'm-doc': '#fde3e9', 'm-cd': '#e3e7f3', 'm-nk': '#e1f2e7'}
     ink, nau, G = '#1f2a48', '#8a6a4f', 290
     s = (f'<rect x="0" y="{G}" width="600" height="180" fill="#efe3d6"/>'
-         f'<path d="M300 206 L196 140 M300 200 L404 140 M300 240 L110 228 M300 240 L490 228 M300 186 V110" '
+         f'<path d="M300 206 L170 140 M300 200 L430 140 M300 240 L90 230 M300 240 L510 230 M300 186 L250 100 M300 186 L350 100" '
          f'stroke="{nau}" stroke-width="9" stroke-linecap="round"/>'
          f'<g stroke="{nau}" stroke-width="4" stroke-linecap="round">'
          + ''.join(f'<path d="M{x} {y} V{G}"/>' for x, y in ((150, 232), (200, 234), (250, 238), (350, 238), (400, 234), (450, 232)))
@@ -304,15 +305,15 @@ def hinh_cay(mach, en):
         if en and ten.startswith('Asking'):
             dong = ['Asking about', 'sources']
         chu = ''.join(f'<text x="{x}" y="{y + 7 - 12 * (len(dong) - 1) + 24 * i}" text-anchor="middle" '
-                      f'font-size="{18 if len(d) > 10 else 21}">{e(d)}</text>' for i, d in enumerate(dong))
+                      f'font-size="{15 if len(d) > 11 else (17 if len(d) > 9 else 19)}">{e(d)}</text>' for i, d in enumerate(dong))
         tan += (f'<a href="{murl(m, en)}" aria-label="{e(ten)}"><g class="k">'
-                f'<circle cx="{x}" cy="{y}" r="62" fill="{mau[m["lop"]]}" stroke="{ink}" stroke-width="3"/>'
+                f'<circle cx="{x}" cy="{y}" r="54" fill="{mau[m["lop"]]}" stroke="{ink}" stroke-width="3"/>'
                 f'{chu}</g></a>')
-    lab = ('Learning tree: the crown is five strands to learn with your child; the roots are how to learn and think'
-           if en else 'Cây học: tán là năm mạch học cùng con, rễ là cách học, cách nghĩ')
-    cap = ('Wide crown: five strands to learn with your child. Deep roots that spread like a banyan tree: how to '
+    lab = ('Learning tree: the crown is six strands to learn with your child; the roots are how to learn and think'
+           if en else 'Cây học: tán là sáu mạch học cùng con, rễ là cách học, cách nghĩ')
+    cap = ('Wide crown: six strands to learn with your child. Deep roots that spread like a banyan tree: how to '
            'learn, how to think. Tap any part.' if en else
-           'Tán rộng: năm mạch học cùng con. Rễ sâu, lan toả như cây đa: cách học, cách nghĩ. Bấm vào từng phần.')
+           'Tán rộng: sáu mạch học cùng con. Rễ sâu, lan toả như cây đa: cách học, cách nghĩ. Bấm vào từng phần.')
     return (f'<figure class="cay"><svg viewBox="0 0 600 460" role="group" aria-label="{lab}">{s}{re_}{tan}</svg>'
             f'<figcaption>{cap}</figcaption></figure>')
 
@@ -344,7 +345,7 @@ def build(out, preview):
     for n in hs:
         n['duong_dan'] = (P['hs'][0] + n['slug'] + '/', P['hs'][1] + n['slug_en'] + '/')
     NHANH.clear()
-    NHANH['hcc'] = [(P['hcc'][0], P['hcc'][1], 'Tất cả 5 mạch', 'All 5 strands', 0)] + \
+    NHANH['hcc'] = [(P['hcc'][0], P['hcc'][1], 'Tất cả 6 mạch', 'All 6 strands', 0)] + \
         [(murl(mc, False), murl(mc, True), mc['ten'], mc['ten_en'], 0) for mc in mach] + \
         [('', '', 'Theo lớp', 'By grade', 'nhan')] + \
         [(v[0], v[1], v[2].split(' (')[0], v[3].split(' (')[0], 1) for v in THEO_LOP.values()]
@@ -547,7 +548,7 @@ def build(out, preview):
         '</div></section>'
         + bat_dau(False) +
         '<section class="band dai-cay"><div class="rong">' + hinh_cay(mach, False) + '</div></section>'
-        '<section class="band"><div class="rong"><h2>Năm mạch học cùng con</h2>' + luoi(False) +
+        '<section class="band"><div class="rong"><h2>Sáu mạch học cùng con</h2>' + luoi(False) +
         '<div class="two"><div class="card"><h3>Một bài trông thế nào?</h3><ul class="small">'
         '<li>Vừa một trang A4, 20–25 phút, có bản rút gọn 10 phút.</li>'
         '<li>Một mục tiêu đo được: con làm được gì sau buổi học.</li>'
@@ -570,7 +571,7 @@ def build(out, preview):
         '</div></section>'
         + bat_dau(True) +
         '<section class="band dai-cay"><div class="rong">' + hinh_cay(mach, True) + '</div></section>'
-        '<section class="band"><div class="rong"><h2>Five strands to learn with your child</h2>' + luoi(True) +
+        '<section class="band"><div class="rong"><h2>Six strands to learn with your child</h2>' + luoi(True) +
         '<div class="two"><div class="card"><h3>What does a lesson look like?</h3><ul class="small">'
         '<li>Fits on one A4 page, 20–25 minutes, with a 10-minute short version.</li>'
         '<li>One measurable goal: what your child can do after the session.</li>'
@@ -598,8 +599,8 @@ def build(out, preview):
                 + ''.join(f'<tr><td>{a}</td><td>{b_}</td><td>{c}</td></tr>' for a, b_, c in rows)
                 + '</tbody></table></div>')
     hai('hcc', ('Học cùng con', 'Learn with your child'),
-        ('Năm mạch học cùng con, mỗi bài 20 phút, không màn hình.',
-         'Five strands to learn with your child, 20 minutes each, screen-free.'),
+        ('Sáu mạch học cùng con, mỗi bài 20 phút, không màn hình.',
+         'Six strands to learn with your child, 20 minutes each, screen-free.'),
         ('<h1>Học cùng con</h1><p class="lead">Dành cho bố mẹ dạy con 6–18 tuổi tại nhà. Mỗi bài 20 phút, '
          'in vừa một trang A4. Bài bổ trợ cho trường, không thay bài trên lớp.</p>' + luoi(False) +
          '<h2>Bậc tuổi</h2>' + bac(False) +

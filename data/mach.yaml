@@ -438,6 +438,60 @@ mach:
     gioi_thieu_en: >-
       Level B (grades 1–3) practises taking turns, keeping promises, owning up and knowing who to ask for help. Level C starts from game rules and house rules, then moves to school rules and children's rights.
       Lessons quote current Vietnamese law accurately, without commentary.
+  - slug: nha-khoa-hoc
+    slug_en: young-scientists
+    lop: m-nk
+    ten: Nhà khoa học nhỏ
+    ten_en: Young scientists
+    bac: "B (lớp 1–3); C–D lên khung sau"
+    bac_en: "B (grades 1–3); C–D planned later"
+    mo_ta: Làm như nhà khoa học của chín ngành. Ghi sổ tay, tách điều thấy với điều đoán, thử lại, trình bày.
+    mo_ta_en: Work like scientists in nine fields. Keep a notebook, separate what you see from what you guess, repeat, present.
+    gioi_thieu: >-
+      Chuỗi bài cho trẻ thích làm khoa học. Cấp 1 tập những thói quen chung của mọi nhà khoa học: ghi sổ tay,
+      tách điều thấy với điều đoán, đặt câu hỏi thử được, thử nhiều lần. Cấp 2 đi qua chín ngành, mỗi ngành hai bài:
+      khảo cổ học, sinh học, vật lí, hoá học, thiên văn học, toán học, triết học, sử học, địa lí. Cấp 3 là một dự án nhỏ
+      con tự chọn câu hỏi. Bài nào trùng mạch khác thì dẫn link, không viết lại. Bố mẹ nên nói "mình cùng làm khoa học"
+      hơn là "con phải là nhà khoa học".
+    gioi_thieu_en: >-
+      A series for children who love doing science. Level 1 practises habits shared by every scientist: keeping a notebook,
+      separating what you see from what you guess, asking testable questions, repeating a test. Level 2 visits nine fields,
+      two lessons each: archaeology, biology, physics, chemistry, astronomy, mathematics, philosophy, history, geography.
+      Level 3 is a small project on a question your child picks. Where another strand already covers a topic, we link to it.
+      Parents can say "let's do science together" rather than "you must be a scientist".
+    cap:
+      - ten: "Bậc B (lớp 1–3) · Cấp 1 · Làm khoa học"
+        ten_en: "Level B (grades 1–3) · Level 1 · Doing science"
+        bai:
+          - [nk-01, "Sổ tay nhà khoa học ghi gì?", "Ghi 1 trang sổ tay đủ 4 thứ: ngày, câu hỏi, hình vẽ có nhãn, điều con thấy", "What goes in a scientist's notebook?", "Fill 1 notebook page with 4 things: date, question, labelled drawing, what I saw"]
+          - [nk-02, "Con thấy, hay con đoán?", "Xếp đúng ít nhất 6/8 câu vào cột Thấy và Đoán, và nói 1 câu đoán có \"vì con thấy…\"", "Did you see it, or guess it?", "Sort at least 6 of 8 sentences into Saw and Guessed, and say 1 guess with \"because I saw…\""]
+          - [nk-03, "Câu hỏi nào thử được?", "Chọn ra 3 câu hỏi thử được trong 6 câu, và đổi 1 câu chưa thử được thành câu thử được", "Which questions can we test?", "Pick the 3 testable questions out of 6, and turn 1 untestable question into a testable one"]
+          - [nk-04, "Vì sao phải thử nhiều lần?", "Phóng máy bay giấy 5 lần, xếp 5 số từ nhỏ đến lớn, chỉ ra số ở giữa, và nói vì sao 1 lần chưa đủ", "Why test more than once?", "Fly a paper plane 5 times, order the 5 numbers, point to the middle one, and say why once is not enough"]
+      - ten: "Bậc B · Cấp 2 · Chín ngành, chín cách nhìn"
+        ten_en: "Level B · Level 2 · Nine fields, nine ways of looking"
+        bai:
+          - [nk-05, "Khảo cổ: lớp dưới cũ hơn hay mới hơn?", "Đổ 3 lớp vào hộp trong, giấu đồ vật giữa các lớp, và nói đúng đồ nào được chôn trước nhờ thứ tự lớp", "Archaeology: is the bottom layer older or newer?", "Pour 3 layers into a clear box with objects between them, and say which was buried first from the layer order"]
+          - [nk-06, "Khảo cổ: ghi chỗ tìm thấy trước khi nhặt", "Đào khay cát có lưới ô, ghi 4 đồ vật vào đúng ô trên sơ đồ trước khi nhặt lên", "Archaeology: record where it lay before you lift it", "Dig a gridded sand tray and mark 4 finds in the right squares on a plan before lifting them"]
+          - [nk-07, "Sinh học: nấm men có đang sống không?", "Làm 2 chai nước đường ấm (có và không có men), so bóng bay sau 30 phút, và nói 1 dấu hiệu của sự sống", "Biology: is yeast alive?", "Set up 2 bottles of warm sugar water (with and without yeast), compare the balloons after 30 minutes, and name 1 sign of life"]
+          - [nk-08, "Sinh học: chia rau củ bằng câu hỏi có/không", "Dùng 3 câu hỏi có/không chia 6 loại rau củ, vẽ thành cây phân loại", "Biology: sort vegetables with yes/no questions", "Use 3 yes/no questions to sort 6 vegetables and draw them as a sorting tree"]
+          - [nk-09, "Vật lí: dốc cao hơn, xe chạy xa hơn?", "Thả xe đồ chơi ở 3 độ cao dốc, mỗi độ cao 3 lần, ghi bảng, và nói quy luật bằng câu \"càng… càng…\"", "Physics: higher ramp, further car?", "Roll a toy car from 3 ramp heights, 3 times each, fill a table, and state the pattern as \"the higher…, the further…\""]
+          - [nk-10, "Vật lí: con lắc dây dài đưa nhanh hay chậm?", "Đếm số lần đưa trong 15 giây với 2 độ dài dây, và nói dây nào đưa chậm hơn", "Physics: does a longer pendulum swing faster or slower?", "Count swings in 15 seconds for 2 string lengths and say which swings more slowly"]
+          - [nk-11, "Hoá học: giấm gặp baking soda sinh ra gì?", "Thổi phồng bóng bay bằng khí từ giấm và baking soda, và nói \"có chất mới, là chất khí\"", "Chemistry: what do vinegar and baking soda make?", "Blow up a balloon with gas from vinegar and baking soda, and say \"a new substance, a gas\""]
+          - [nk-12, "Hoá học: mực bút có mấy màu?", "Tách màu 3 bút dạ bằng giấy ăn và nước, và chỉ ra bút nào là nhiều màu trộn lại", "Chemistry: how many colours hide in a marker?", "Separate the ink of 3 markers with paper towel and water, and point to the one made of mixed colours"]
+          - [nk-13, "Thiên văn: bóng que đổi thế nào trong một ngày?", "Đánh dấu đầu bóng que 4 lần trong ngày, và nói bóng ngắn nhất lúc nào", "Astronomy: how does a stick's shadow change in a day?", "Mark the tip of a stick's shadow 4 times in a day and say when it is shortest"]
+          - [nk-14, "Thiên văn: nhìn qua ống giấy đếm được mấy ngôi sao?", "Đếm sao qua ống giấy ở 3 hướng trời, ghi bảng, và nói hướng nào thấy ít sao hơn, đoán vì sao", "Astronomy: how many stars through a paper tube?", "Count stars through a paper tube in 3 directions, fill a table, and say where you saw fewer and guess why"]
+          - [nk-15, "Toán học: đếm từ cửa sổ, vẽ biểu đồ cột", "Đếm xe bằng gạch đếm trong 10 phút, vẽ biểu đồ cột, và đọc ra 2 điều từ biểu đồ", "Maths: count from the window, draw a bar chart", "Tally vehicles for 10 minutes, draw a bar chart, and read 2 facts from it"]
+          - [nk-16, "Toán học: tìm quy luật rồi đoán trước", "Xếp que thành 1, 2, 3 ô vuông, đoán số que cho 5 ô, rồi xếp để kiểm", "Maths: spot the pattern, then predict", "Build 1, 2, 3 squares from sticks, predict the sticks for 5 squares, then build to check"]
+          - [nk-17, "Triết học: nhà khoa học có được đổi ý không?", "Kể 1 lần mình đổi ý vì thấy điều mới, bằng câu \"Trước con nghĩ…, giờ con nghĩ…, vì…\"", "Philosophy: may a scientist change their mind?", "Tell 1 time you changed your mind after seeing something new: \"I used to think…, now I think…, because…\""]
+          - [nk-18, "Triết học: vì sao? rồi vì sao nữa?", "Hỏi \"vì sao\" 4 lần liền về 1 chuyện, và chỉ ra chỗ cả nhà phải nói \"chưa biết\"", "Philosophy: why? and why again?", "Ask \"why\" 4 times in a row about 1 thing, and point to where the family has to say \"we don't know yet\""]
+          - [nk-19, "Sử học: ngày xưa người ta biết giờ bằng cách nào?", "Kể 3 cách biết giờ ngày xưa, mỗi cách ghi 1 nguồn (người kể, sách, hiện vật)", "History: how did people tell the time long ago?", "Name 3 old ways of telling the time, each with 1 source (a person, a book, an object)"]
+          - [nk-20, "Sử học: đồ vật này ra đời để giải quyết việc gì?", "Chọn 2 đồ vật trong nhà, hỏi người lớn \"trước khi có nó, người ta làm thế nào?\", và ghi nguồn câu trả lời", "History: what problem was this object made to solve?", "Pick 2 household objects, ask an adult \"before this existed, what did people do?\", and note the source of the answer"]
+          - [nk-21, "Địa lí: phòng con nhìn từ trên xuống", "Vẽ sơ đồ phòng nhìn từ trên xuống, có 5 ký hiệu và bảng chú giải", "Geography: your room from above", "Draw a plan of your room from above with 5 symbols and a key"]
+          - [nk-22, "Địa lí: bản đồ kho báu trong nhà", "Vẽ đường đi có 3 mốc và mũi tên, để người khác đi theo tìm được đồ giấu", "Geography: a treasure map of home", "Draw a route with 3 landmarks and arrows so someone else can follow it to a hidden object"]
+      - ten: "Bậc B · Cấp 3 · Dự án nhỏ"
+        ten_en: "Level B · Level 3 · A small project"
+        bai:
+          - [nk-23, "Dự án hai tuần: câu hỏi của con", "Chọn 1 câu hỏi thử được, thử ít nhất 3 lần, và trình bày áp phích 4 ô cho cả nhà", "Two-week project: my own question", "Choose 1 testable question, test it at least 3 times, and present a 4-box poster to the family"]
 
 # Phần "Cách học, cách nghĩ" (người lớn, học sinh từ lớp 10). Bài ch-NN ở content/bai và content/en. 16/12/2026: 16 bài, 4 nhóm.
 nhom_nguoi_lon:
