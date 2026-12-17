@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 343,
+ "so_bai": 347,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4338,6 +4338,66 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-31/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-31/"
+  },
+  {
+   "id": "nk-c/nk-32",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Vật lí: ngồi đâu thì bập bênh thăng bằng?",
+   "mo_ta": "Làm bập bênh bằng thước kẻ đặt trên bút chì, xếp đồng xu ở hai bên, ghi số xu và khoảng cách, rồi tìm quy luật để thước cân.",
+   "muc_tieu": [
+    "cân thước bằng đồng xu ở 4 cách khác nhau, ghi số xu và khoảng cách mỗi bên, và nói quy luật \"số xu × khoảng cách hai bên bằng nhau\""
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-32/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-32/"
+  },
+  {
+   "id": "nk-c/nk-33",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Vật lí: dù giấy to hay nhỏ rơi chậm hơn?",
+   "mo_ta": "Làm 3 chiếc dù từ túi nilon cỡ 10, 20, 30 cm, treo cùng một kẹp phơi, thả từ cùng độ cao, bấm giờ mỗi dù 3 lần.",
+   "muc_tieu": [
+    "thả 3 dù cỡ khác nhau từ cùng độ cao, bấm giờ mỗi dù 3 lần, lấy số ở giữa, và nói \"dù càng to rơi càng chậm\" kèm lý do không khí cản"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-33/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-33/"
+  },
+  {
+   "id": "nk-c/nk-34",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Hoá học: đinh gỉ nhanh hơn ở đâu?",
+   "mo_ta": "Đặt 3 chiếc đinh sắt ở 3 chỗ (cốc khô, nước thường, nước muối), quan sát và vẽ mỗi 2 ngày trong 1 tuần, xếp theo mức gỉ.",
+   "muc_tieu": [
+    "đặt 3 đinh ở 3 chỗ, vẽ hoặc chụp mỗi 2 ngày trong 1 tuần, xếp theo mức gỉ, và nói gỉ cần gì"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-34/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-34/"
+  },
+  {
+   "id": "nk-c/nk-35",
+   "khoa": "nk-c",
+   "cap": 2,
+   "tieu_de": "Hoá học: táo cắt ra bị thâm, nước chanh có giúp không?",
+   "mo_ta": "Để 3 miếng táo cạnh nhau: để trần, phết nước chanh, ngâm nước. Sau 1 giờ xếp theo độ thâm và nói miếng nào là đối chứng.",
+   "muc_tieu": [
+    "để 3 miếng táo 1 giờ, xếp theo độ thâm, nói miếng nào là đối chứng, và giải thích vì sao nước chanh làm chậm thâm"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-35/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-35/"
   },
   {
    "id": "toan-b/toan-01",
