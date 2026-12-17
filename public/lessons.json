@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 379,
+ "so_bai": 381,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4833,6 +4833,36 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-64/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-64/"
+  },
+  {
+   "id": "nk-d/nk-65",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Sử học: phỏng vấn lịch sử truyền miệng có phiếu đồng ý",
+   "mo_ta": "Con phỏng vấn một người lớn trong nhà về một nghề hoặc một đồ vật ngày xưa, có phiếu đồng ý, hỏi 6 câu mở, ghi chép, rồi đánh dấu điều nào là ký ức của một người và điều nào cần tìm thêm nguồn.",
+   "muc_tieu": [
+    "xin đồng ý trước khi hỏi, hỏi 6 câu mở, ghi tên người kể, ngày, nơi, và đánh dấu ít nhất 2 điều cần đối chiếu thêm nguồn"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-65/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-65/"
+  },
+  {
+   "id": "nk-d/nk-66",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Sử học: dòng thời gian một phát minh từ 3 nguồn",
+   "mo_ta": "Con chọn một phát minh đời thường (xe đạp, bút bi, đồng hồ), lập dòng thời gian 5 mốc từ 3 nguồn, ghi nguồn cho từng mốc, và đánh dấu chỗ các nguồn ghi khác nhau.",
+   "muc_tieu": [
+    "lập dòng thời gian 5 mốc, mỗi mốc ghi nguồn, đánh dấu ít nhất 1 chỗ các nguồn lệch nhau, và nêu 1 lý do có thể khiến chúng lệch"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-66/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-66/"
   },
   {
    "id": "nk-d/nk-67",
