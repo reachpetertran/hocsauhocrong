@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 374,
+ "so_bai": 379,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4803,6 +4803,81 @@
    "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-62/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-62/"
+  },
+  {
+   "id": "nk-d/nk-63",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Triết học: giả thuyết thế nào thì kiểm tra được là sai?",
+   "mo_ta": "Một giả thuyết khoa học phải có cách cho thấy nó sai nếu nó sai. Con xếp 6 câu thành \"có thể bị chứng minh sai\" hay \"không thể\", rồi sửa 1 câu cho kiểm tra được.",
+   "muc_tieu": [
+    "xếp đúng ít nhất 5/6 câu, với mỗi câu \"có thể sai\" nêu 1 quan sát sẽ bác bỏ nó, và sửa 1 câu \"không thể\" thành câu kiểm tra được"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-63/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-63/"
+  },
+  {
+   "id": "nk-d/nk-64",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Triết học: giải thích đơn giản hơn có tốt hơn?",
+   "mo_ta": "Khi hai lời giải thích cùng khớp với sự việc, nhà khoa học thường chọn lời ít giả định hơn (dao cạo Ockham). Con so 2 cặp lời giải thích và tìm một trường hợp lời đơn giản lại sai.",
+   "muc_tieu": [
+    "đếm giả định của 2 cặp lời giải thích, chọn lời ít giả định hơn và giải thích vì sao, và nêu 1 trường hợp lời đơn giản bị bằng chứng mới bác bỏ"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-64/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-64/"
+  },
+  {
+   "id": "nk-d/nk-67",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Địa lí: đường đồng mức từ ngọn núi đất nặn",
+   "mo_ta": "Con nặn một ngọn núi, đánh dấu các mức cao cách nhau 1 cm, nhìn từ trên xuống vẽ bản đồ đường đồng mức, và chỉ ra sườn dốc nhất.",
+   "muc_tieu": [
+    "đánh dấu 3–4 mức cao cách đều 1 cm, vẽ bản đồ đường đồng mức có ghi độ cao, và chỉ đúng sườn dốc nhất dựa vào khoảng cách các đường"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-67/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-67/"
+  },
+  {
+   "id": "nk-d/nk-68",
+   "khoa": "nk-d",
+   "cap": 2,
+   "tieu_de": "Địa lí: kinh độ, vĩ độ",
+   "mo_ta": "Mọi chỗ trên Trái Đất có hai số: vĩ độ (Bắc hay Nam xích đạo) và kinh độ (Đông hay Tây kinh tuyến gốc). Con đọc tọa độ trên bản đồ có lưới và tìm 3 địa điểm từ tọa độ.",
+   "muc_tieu": [
+    "đọc đúng tọa độ của 3 thành phố trên bản đồ có lưới, tìm đúng 3 địa điểm từ tọa độ cho trước, và nói vì sao một số không đủ"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-68/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-68/"
+  },
+  {
+   "id": "nk-d/nk-69",
+   "khoa": "nk-d",
+   "cap": 3,
+   "tieu_de": "Dự án sáu tuần: nghiên cứu có bình duyệt",
+   "mo_ta": "Con tự chọn một câu hỏi, đọc 2 nguồn, làm thí nghiệm có đối chứng hoặc khảo sát có phiếu đồng ý, nhờ một người bình duyệt, sửa báo cáo và trình bày 5 phút.",
+   "muc_tieu": [
+    "hoàn thành 6 bước trong 6 tuần, có nhật ký số liệu, báo cáo 5 phần đã sửa sau bình duyệt, và trình bày 5 phút trả lời 2 câu hỏi"
+   ],
+   "tuoi": "12-15",
+   "phut": 20,
+   "url": "https://hocsauhocrong.com/nha-khoa-hoc/nk-69/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-scientists/nk-69/"
   },
   {
    "id": "toan-b/toan-01",
