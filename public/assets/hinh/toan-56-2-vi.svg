@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" role="img" aria-labelledby="t d" font-family="'Be Vietnam Pro','Baloo 2',system-ui,sans-serif">
+<title id="t">Chia 100: bỏ hai chữ số 0</title><desc id="d">Số 7000 chia 1000 được 7; 3400 chia 100 được 34.</desc>
+<rect x="2" y="2" width="356" height="216" rx="14" fill="#ffffff" stroke="#1f2a44" stroke-width="2.5"/>
+<text x="180" y="28" font-size="15" font-weight="700" fill="#1f2a44" text-anchor="middle">Chia 100: bỏ hai chữ số 0</text><text x="180" y="80" font-size="20" font-weight="800" fill="#1f2a44" text-anchor="middle">3400 : 100 = 34</text><text x="180" y="125" font-size="20" font-weight="800" fill="#1f2a44" text-anchor="middle">7000 : 1000 = 7</text><text x="180" y="175" font-size="12" font-weight="600" fill="#1f2a44" text-anchor="middle">Số tròn trăm chia 100: bỏ 2 chữ số 0 ở cuối</text></svg>
