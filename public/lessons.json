@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 475,
+ "so_bai": 485,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4940,6 +4940,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-21/"
   },
   {
+   "id": "kh-c/kh-57",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Bữa cơm hôm nay có đủ các nhóm chất không?",
+   "mo_ta": "Xếp thức ăn trong bếp vào 4 nhóm chất (bột đường, đạm, béo, vitamin và chất khoáng), kiểm bữa cơm hôm nay và cùng bố mẹ lên 1 thực đơn đủ nhóm.",
+   "muc_tieu": [
+    "Xếp đúng 10/12 thức ăn vào 4 nhóm chất; chỉ ra nhóm bữa ăn còn thiếu; lên 1 thực đơn đủ 4 nhóm, có rau và quả"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-57/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-57/"
+  },
+  {
    "id": "kh-d/kh-22",
    "khoa": "kh-d",
    "cap": 3,
@@ -4953,6 +4968,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-22/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-22/"
+  },
+  {
+   "id": "kh-c/kh-58",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Đọc nhãn hộp sữa: còn hạn không, cất ở đâu?",
+   "mo_ta": "Đọc nhãn 5 gói, hộp thức ăn để tìm hạn sử dụng, cách bảo quản; xếp đồ trong bếp vào \"để ngoài\", \"tủ lạnh\", \"hỏi bố mẹ\"; biết dấu hiệu thức ăn không an toàn.",
+   "muc_tieu": [
+    "Tìm đúng hạn sử dụng và cách bảo quản trên 4/5 nhãn; tính số ngày còn hạn của 1 món; nói 3 dấu hiệu thức ăn không an toàn và việc cần làm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-58/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-58/"
   },
   {
    "id": "kh-d/kh-23",
@@ -4970,6 +5000,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-23/"
   },
   {
+   "id": "kh-c/kh-59",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Thấy bạn bị đuối nước: gọi, ném, không nhảy xuống",
+   "mo_ta": "Học quy tắc an toàn quanh nước, tìm chỗ có nước nguy hiểm trong và quanh nhà, thử vật nào nổi để ném cho người gặp nạn, và đóng vai cách gọi người lớn.",
+   "muc_tieu": [
+    "Nói đúng 4 quy tắc an toàn với nước; chỉ ra 3 chỗ nước nguy hiểm quanh nhà; chọn đúng vật nổi để ném; đóng vai đúng thứ tự \"gọi, ném, không nhảy xuống\""
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-59/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-59/"
+  },
+  {
    "id": "kh-d/kh-24",
    "khoa": "kh-d",
    "cap": 3,
@@ -4985,6 +5030,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-24/"
   },
   {
+   "id": "kh-c/kh-60",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Lần ngược bữa cơm: món nào cũng bắt đầu từ cây?",
+   "mo_ta": "Lần ngược từng món trong bữa cơm về sinh vật đầu chuỗi (ví dụ trứng ← gà ← thóc), vẽ 3 chuỗi thức ăn và nói vai trò của thực vật.",
+   "muc_tieu": [
+    "Vẽ đúng 3 chuỗi thức ăn từ bữa cơm, mỗi chuỗi có ít nhất 3 khâu và mũi tên đúng chiều; nói được vì sao thực vật đứng đầu chuỗi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-60/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-60/"
+  },
+  {
    "id": "kh-e/kh-25",
    "khoa": "kh-e",
    "cap": 1,
@@ -4998,6 +5058,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-25/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-25/"
+  },
+  {
+   "id": "kh-c/kh-61",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Bản tin báo bão: nhà mình chuẩn bị gì?",
+   "mo_ta": "Nhận ra gió mạnh hay nhẹ qua dấu hiệu quanh nhà, đọc một bản tin bão giả định, và cùng bố mẹ lập danh sách việc trước, trong, sau bão.",
+   "muc_tieu": [
+    "Xếp đúng 7/8 thẻ việc vào \"trước, trong, sau bão\"; nói 3 dấu hiệu gió mạnh dần; nói 2 việc không được làm khi đang có bão, sấm sét"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-61/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-61/"
   },
   {
    "id": "kh-e/kh-26",
@@ -7128,6 +7203,81 @@
    "url": "https://hocsauhocrong.com/toan/toan-62/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-62/"
+  },
+  {
+   "id": "toan-c/toan-63",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "23 × 14 trên lưới ô vuông",
+   "mo_ta": "Tách số có hai chữ số thành chục và đơn vị, vẽ lưới 4 ô để nhân, rồi đặt tính theo cột; kiểm bằng ước lượng.",
+   "muc_tieu": [
+    "Nhân đúng 4/5 phép nhân với số có hai chữ số bằng lưới hoặc đặt tính; ước lượng trước để biết kết quả có hợp lý không"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-63/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-63/"
+  },
+  {
+   "id": "toan-c/toan-64",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "156 nắp chai chia đều 12 hộp: thử thương thế nào?",
+   "mo_ta": "Chia số có ba chữ số cho số có hai chữ số bằng cách ước lượng thương, thử, sửa; kiểm bằng phép nhân.",
+   "muc_tieu": [
+    "Chia đúng 4/5 phép chia cho số có hai chữ số; với mỗi phép, nói thương ước lượng và kiểm lại bằng phép nhân"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-64/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-64/"
+  },
+  {
+   "id": "toan-c/toan-65",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "3/4 cái bánh cắt miếng 1/8 được mấy miếng?",
+   "mo_ta": "Hiểu phép chia phân số là \"có bao nhiêu phần 1/8 trong 3/4\" bằng đĩa giấy, rồi dùng quy tắc nhân với phân số đảo ngược.",
+   "muc_tieu": [
+    "Dùng đĩa giấy giải đúng 2 phép chia phân số; tính đúng 4/5 phép chia bằng quy tắc và kiểm bằng phép nhân"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-65/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-65/"
+  },
+  {
+   "id": "toan-c/toan-66",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "Đo phòng của con: chu vi, diện tích, góc",
+   "mo_ta": "Ôn hình học và đo lường lớp 4 bằng cách đo một căn phòng: chiều dài, chiều rộng, chu vi, diện tích m², các góc, và đổi đơn vị.",
+   "muc_tieu": [
+    "Đo và tính đúng chu vi, diện tích một phòng hoặc mặt bàn; đổi đúng 3/4 số đo cm sang m; gọi đúng 3 loại góc tìm thấy"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-66/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-66/"
+  },
+  {
+   "id": "toan-c/toan-67",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "Kế hoạch dã ngoại 400 nghìn đồng: đủ không?",
+   "mo_ta": "Ôn phép tính với số tự nhiên và phân số qua một bài toán nhiều bước: lập kế hoạch chi tiêu cho buổi dã ngoại gia đình với giá giả định.",
+   "muc_tieu": [
+    "Giải đúng bài toán 4 bước (nhân, trừ, phân số của một số, trung bình cộng); viết lời giải từng bước và kiểm tổng chi không quá 400 nghìn"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-67/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-67/"
   }
  ]
 }
