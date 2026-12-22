@@ -33,7 +33,7 @@ sgk: "Kết nối tri thức với cuộc sống"
 **Nhớ lại (2 phút).**
 
 - Bài toan-149: "Hai tuần đi chợ: cộng và trừ đa thức"
-- Bài toan-139: "(x + 2)(x + 3) bằng thẻ"
+- Bài toan-139: "Mở rộng sân phơi: (x + 2)(x + 3) bằng thẻ"
 
 **Hỏi (3 phút).** "Vườn x × y nới thêm 3 m dài, 2 m rộng. Diện tích tăng bao nhiêu?" Con đoán.
 

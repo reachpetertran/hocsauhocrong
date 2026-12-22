@@ -33,7 +33,7 @@ sgk: "Kết nối tri thức với cuộc sống"
 **Nhớ lại (2 phút).**
 
 - Bài toan-150: "Mở rộng mảnh vườn: nhân đa thức"
-- Bài toan-139: "(x + 2)(x + 3) bằng thẻ"
+- Bài toan-139: "Mở rộng sân phơi: (x + 2)(x + 3) bằng thẻ"
 
 **Hỏi (3 phút).** "Tính nhẩm 49 × 51 trong 5 giây được không?" Con đoán.
 

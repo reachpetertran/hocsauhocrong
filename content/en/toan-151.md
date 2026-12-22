@@ -31,7 +31,7 @@ ban_goc: "toan-151 v1 (Vietnamese)"
 **Recall (2 minutes).**
 
 - Lesson toan-150: "Enlarging the garden: multiplying polynomials"
-- Lesson toan-139: "(x + 2)(x + 3) with tiles"
+- Lesson toan-139: "Enlarging the drying yard: (x + 2)(x + 3) with tiles"
 
 **Ask (3 minutes).** "Can you work out 49 × 51 in 5 seconds?" Your child guesses.
 

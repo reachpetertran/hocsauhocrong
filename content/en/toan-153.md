@@ -31,7 +31,7 @@ ban_goc: "toan-153 v1 (Vietnamese)"
 **Recall (2 minutes).**
 
 - Lesson toan-152: "Building a 3 × 3 × 3 cube: (a + b)³"
-- Lesson toan-140: "Know the area, find the other side"
+- Lesson toan-140: "Know the area and one side, find the other"
 
 **Ask (3 minutes).** "With 1 x² tile, 5 x-strips and 6 small squares, can you make a rectangle? How long are its sides?" Your child guesses.
 

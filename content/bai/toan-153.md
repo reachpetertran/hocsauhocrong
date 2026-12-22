@@ -33,7 +33,7 @@ sgk: "Kết nối tri thức với cuộc sống"
 **Nhớ lại (2 phút).**
 
 - Bài toan-152: "Xếp khối lập phương 3 × 3 × 3: (a + b)³"
-- Bài toan-140: "Biết diện tích, tìm cạnh kia"
+- Bài toan-140: "Biết diện tích và một cạnh, tìm cạnh kia"
 
 **Hỏi (3 phút).** "Có 1 thẻ x², 5 thanh x, 6 ô nhỏ. Xếp thành hình chữ nhật được không? Hai cạnh dài bao nhiêu?" Con đoán.
 

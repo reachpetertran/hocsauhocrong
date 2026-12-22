@@ -32,8 +32,8 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Nhớ lại (2 phút).**
 
-- Bài toan-136: "Tiền đi chợ viết bằng chữ"
-- Bài toan-137: "Thùng giấy và đa thức"
+- Bài toan-136: "Viết công thức tính tiền đi chợ bằng chữ"
+- Bài toan-137: "Thùng carton mở nắp: đa thức của độ cao"
 
 **Hỏi (3 phút).** "Phòng khách dài a, rộng b; phòng ngủ dài a, rộng c. Tổng diện tích viết thế nào?" Con đoán.
 

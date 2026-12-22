@@ -31,7 +31,7 @@ ban_goc: "toan-150 v1 (Vietnamese)"
 **Recall (2 minutes).**
 
 - Lesson toan-149: "Two weeks of shopping: adding and subtracting polynomials"
-- Lesson toan-139: "(x + 2)(x + 3) with tiles"
+- Lesson toan-139: "Enlarging the drying yard: (x + 2)(x + 3) with tiles"
 
 **Ask (3 minutes).** "An x by y garden grows 3 m longer and 2 m wider. How much area is added?" Your child guesses.
 

@@ -31,7 +31,7 @@ ban_goc: "toan-149 v1 (Vietnamese)"
 **Recall (2 minutes).**
 
 - Lesson toan-148: "Floor area written in letters"
-- Lesson toan-138: "Grouping like tiles"
+- Lesson toan-138: "Merging two bags: add like terms"
 
 **Ask (3 minutes).** "Week 1: 3 kg rice, 2 kg meat; week 2: 1 kg rice, 4 kg meat. Prices unknown. Which week cost more?" Your child guesses.
 

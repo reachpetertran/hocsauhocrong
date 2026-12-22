@@ -31,7 +31,7 @@ ban_goc: "toan-148 v1 (Vietnamese)"
 **Recall (2 minutes).**
 
 - Lesson toan-136: "Writing the shopping bill with letters"
-- Lesson toan-137: "Cardboard boxes and polynomials"
+- Lesson toan-137: "An open box: polynomials of its height"
 
 **Ask (3 minutes).** "The living room is a by b; the bedroom a by c. How do we write the total area?" Your child guesses.
 

@@ -33,7 +33,7 @@ sgk: "Kết nối tri thức với cuộc sống"
 **Nhớ lại (2 phút).**
 
 - Bài toan-148: "Diện tích sàn nhà viết bằng chữ"
-- Bài toan-138: "Gộp thẻ cùng loại"
+- Bài toan-138: "Gộp hai túi đồ: cộng đa thức như gộp cùng loại"
 
 **Hỏi (3 phút).** "Tuần 1 mua 3 kg gạo, 2 kg thịt; tuần 2 mua 1 kg gạo, 4 kg thịt. Giá chưa biết. Tuần nào tốn hơn?" Con đoán.
 
