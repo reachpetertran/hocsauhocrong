@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 551,
+ "so_bai": 557,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3995,6 +3995,66 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-33/"
   },
   {
+   "id": "doc-c/doc-34",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Tả một cảnh quen: tả theo thời gian hay theo chỗ?",
+   "mo_ta": "Đọc đoạn tả cảnh mẫu tự viết, nhận ra hai cách sắp xếp (theo thời gian và theo vị trí), dùng 4 giác quan, rồi viết đoạn tả một cảnh quen quanh nhà.",
+   "muc_tieu": [
+    "Chỉ đúng cách sắp xếp của đoạn mẫu và 4 chi tiết theo 4 giác quan; viết đoạn 8–10 câu tả cảnh có ít nhất 3 giác quan và 1 hình ảnh so sánh"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-34/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-34/"
+  },
+  {
+   "id": "doc-c/doc-35",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Truyện muốn nói với con điều gì?",
+   "mo_ta": "Đọc một truyện ngắn tự viết, phân biệt chuyện xảy ra (cốt truyện) với điều truyện muốn nói (chủ đề), tìm 2 chi tiết làm bằng chứng, rồi so với ý kiến của bố mẹ.",
+   "muc_tieu": [
+    "Kể lại cốt truyện trong 3 câu; nêu chủ đề bằng 1 câu không lặp tên nhân vật; dẫn 2 chi tiết làm bằng chứng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-35/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-35/"
+  },
+  {
+   "id": "doc-c/doc-36",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Viết một kết thúc khác cho truyện",
+   "mo_ta": "Đọc phần đầu một truyện tự viết, đoán và viết một kết thúc mới phù hợp với tính cách nhân vật, có lời thoại đúng dấu câu, rồi so với kết thúc của bố mẹ.",
+   "muc_tieu": [
+    "Viết kết thúc 6–8 câu khớp với ít nhất 2 chi tiết đã có; dùng đúng dấu gạch đầu dòng hoặc ngoặc kép cho 2 lời thoại"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-36/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-36/"
+  },
+  {
+   "id": "doc-c/doc-37",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Nói 2 phút trước cả nhà: một ý kiến, ba lý do",
+   "mo_ta": "Chuẩn bị và trình bày một bài nói 2 phút nêu ý kiến về một chuyện trong nhà, dùng thẻ gợi ý, có mở – thân – kết, rồi nghe và đặt câu hỏi cho người khác.",
+   "muc_tieu": [
+    "Nói đủ 3 phần trong 1,5–2,5 phút, có 1 ý kiến và 3 lý do; nhìn người nghe ít nhất 3 lần; đặt 1 câu hỏi cho bài nói của người khác"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-37/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-37/"
+  },
+  {
    "id": "su-c/su-01",
    "khoa": "su-c",
    "cap": 1,
@@ -5838,6 +5898,36 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-83/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-83/"
+  },
+  {
+   "id": "kh-c/kh-84",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Tách cát, muối và nước: làm thế nào?",
+   "mo_ta": "Trộn cát, muối và nước thành hỗn hợp, dùng lọc để tách cát, rồi phơi nắng để nước bay hơi và thu lại muối; phân biệt hỗn hợp và dung dịch.",
+   "muc_tieu": [
+    "Tách được cát bằng lọc và thu được muối sau khi phơi; nói đúng đâu là hỗn hợp, đâu là dung dịch và lý do"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-84/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-84/"
+  },
+  {
+   "id": "kh-c/kh-85",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Hạt đi xa bằng cách nào?",
+   "mo_ta": "Nhặt hạt và quả rụng quanh nhà, đoán chúng đi xa nhờ gió, nước, động vật hay tự bật, rồi làm \"hạt giấy\" thử bay để so.",
+   "muc_tieu": [
+    "Xếp đúng ít nhất 4 hạt hoặc quả vào 4 cách phát tán, mỗi cách có lý do từ hình dạng; đo và so quãng bay của 2 kiểu hạt giấy"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-85/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-85/"
   },
   {
    "id": "nk-b/nk-01",
