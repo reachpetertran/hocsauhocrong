@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 557,
+ "so_bai": 563,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -8358,6 +8358,96 @@
    "url": "https://hocsauhocrong.com/toan/toan-93/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-93/"
+  },
+  {
+   "id": "toan-c/toan-94",
+   "khoa": "toan-c",
+   "cap": 9,
+   "tieu_de": "3/5 tô được mấy ô trên lưới 100 ô?",
+   "mo_ta": "Tô phân số trên lưới 10 ô và 100 ô để đổi sang phân số thập phân (mẫu 10, 100), rồi viết thành số thập phân.",
+   "muc_tieu": [
+    "Đổi đúng 4/5 phân số sang phân số thập phân và số thập phân; nói được vì sao 1/3 không đổi đúng được thành phân số có mẫu 10 hay 100"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-94/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-94/"
+  },
+  {
+   "id": "toan-c/toan-95",
+   "khoa": "toan-c",
+   "cap": 9,
+   "tieu_de": "Nửa cốc cộng 1/3 cốc: được bao nhiêu cốc?",
+   "mo_ta": "Chia cốc nhựa trong thành 6 phần bằng nhau bằng băng giấy, đổ nước để thấy 1/2 + 1/3 = 5/6, rồi cộng, trừ phân số khác mẫu bằng cách quy đồng.",
+   "muc_tieu": [
+    "Cộng đúng 3/4 và trừ đúng 3/4 phép tính phân số khác mẫu; giải thích được bằng cốc chia vạch vì sao 1/2 + 1/3 không bằng 2/5"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-95/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-95/"
+  },
+  {
+   "id": "toan-c/toan-96",
+   "khoa": "toan-c",
+   "cap": 9,
+   "tieu_de": "1 kg 250 g viết gọn thế nào?",
+   "mo_ta": "Đọc khối lượng, độ dài, dung tích trên bao bì và khi cân đo trong bếp, rồi viết thành số thập phân với một đơn vị (kg, m, lít).",
+   "muc_tieu": [
+    "Viết đúng 5/6 số đo hai đơn vị thành số thập phân; giải thích được vì sao 2 m 5 cm là 2,05 m chứ không phải 2,5 m"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-96/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-96/"
+  },
+  {
+   "id": "toan-c/toan-97",
+   "khoa": "toan-c",
+   "cap": 9,
+   "tieu_de": "Ước lượng rồi đo: con đoán giỏi đến đâu?",
+   "mo_ta": "Ước lượng độ dài, khối lượng, dung tích của 6 vật trong nhà, rồi đo thật, tính độ chênh và xem lần sau đoán sát hơn không.",
+   "muc_tieu": [
+    "Ước lượng và đo đủ 6 vật, chọn đúng đơn vị cho mỗi vật; tính đúng độ chênh; ở vòng 2, ít nhất 2 vật đoán sát hơn vòng 1"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-97/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-97/"
+  },
+  {
+   "id": "toan-c/toan-98",
+   "khoa": "toan-c",
+   "cap": 9,
+   "tieu_de": "Bật xa tại chỗ: xếp thứ tự cả nhà",
+   "mo_ta": "Mỗi người bật xa tại chỗ 2 lần, đo bằng mét, rồi so sánh và sắp xếp các số thập phân, kể cả số có số chữ số phần thập phân khác nhau.",
+   "muc_tieu": [
+    "Đo và ghi đúng kết quả bằng số thập phân mét; xếp đúng 5 số từ bé đến lớn; giải thích được vì sao 1,8 lớn hơn 1,35"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-98/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-98/"
+  },
+  {
+   "id": "toan-c/toan-99",
+   "khoa": "toan-c",
+   "cap": 9,
+   "tieu_de": "Đố vui số thập phân: 6 trạm cuối học kỳ",
+   "mo_ta": "Đi qua 6 trạm ôn số thập phân dán quanh nhà: đọc viết, đổi phân số, so sánh, làm tròn, đổi đơn vị, cộng trừ; mỗi trạm tự kiểm bằng ước lượng.",
+   "muc_tieu": [
+    "Làm đúng 5/6 trạm; ở mỗi trạm nói được cách làm; ghi 1 trạm còn sai để ôn lại"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-99/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-99/"
   }
  ]
 }
