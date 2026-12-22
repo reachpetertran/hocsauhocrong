@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 535,
+ "so_bai": 539,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3815,6 +3815,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p20/"
   },
   {
+   "id": "doc-c/doc-26",
+   "khoa": "doc-c",
+   "cap": 6,
+   "tieu_de": "Đọc công thức món ăn, rồi viết công thức cho người khác làm",
+   "mo_ta": "Đọc một công thức món không cần bếp tự viết, tìm 4 phần (nguyên liệu, dụng cụ, các bước, lưu ý), làm theo cùng bố mẹ, rồi viết công thức của mình cho người khác làm thử.",
+   "muc_tieu": [
+    "Tìm đúng 4 phần của công thức; viết 1 công thức 5–7 bước mà người khác làm theo được không cần hỏi lại"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-26/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-26/"
+  },
+  {
    "id": "p4c/p21",
    "khoa": "p4c",
    "cap": 4,
@@ -3828,6 +3843,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p21/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p21/"
+  },
+  {
+   "id": "doc-c/doc-27",
+   "khoa": "doc-c",
+   "cap": 6,
+   "tieu_de": "Đọc thơ: ngắt nhịp, tìm vần, học thuộc một khổ",
+   "mo_ta": "Đọc to một bài thơ ngắn tự viết, đánh dấu chỗ ngắt nhịp và tiếng bắt vần, tìm hình ảnh, rồi học thuộc một khổ và đọc diễn cảm cho cả nhà.",
+   "muc_tieu": [
+    "Đánh dấu đúng nhịp và 2 cặp vần; nêu 2 hình ảnh và điều mình cảm thấy; đọc thuộc 1 khổ không vấp quá 1 lần"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-27/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-27/"
   },
   {
    "id": "p4c/p22",
@@ -3845,6 +3875,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p22/"
   },
   {
+   "id": "doc-c/doc-28",
+   "khoa": "doc-c",
+   "cap": 6,
+   "tieu_de": "Tả một người thân: ngoại hình, việc làm, tính tình",
+   "mo_ta": "Đọc một đoạn tả người tự viết, tìm chi tiết ngoại hình, hoạt động và tính tình thể hiện qua việc làm, rồi quan sát và viết đoạn tả một người thân.",
+   "muc_tieu": [
+    "Tìm đúng 3 loại chi tiết trong đoạn mẫu; viết đoạn 8–10 câu tả người thân có ít nhất 1 việc làm cho thấy tính tình"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-28/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-28/"
+  },
+  {
    "id": "p4c/p23",
    "khoa": "p4c",
    "cap": 4,
@@ -3858,6 +3903,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p23/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p23/"
+  },
+  {
+   "id": "doc-c/doc-29",
+   "khoa": "doc-c",
+   "cap": 6,
+   "tieu_de": "Lập chương trình cho buổi dã ngoại của nhà mình",
+   "mo_ta": "Đọc một chương trình hoạt động mẫu tự viết, tìm các mục (mục đích, thời gian, người tham gia, chuẩn bị, phân công, lịch cụ thể), rồi lập chương trình cho một buổi đi chơi của gia đình.",
+   "muc_tieu": [
+    "Tìm đủ 6 mục trong chương trình mẫu; lập chương trình có đủ 6 mục, mỗi việc có người phụ trách và giờ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-29/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-29/"
   },
   {
    "id": "p4c/p24",
