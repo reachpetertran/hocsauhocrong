@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 570,
+ "so_bai": 577,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4053,6 +4053,111 @@
    "url": "https://hocsauhocrong.com/doc-p4c/doc-37/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-37/"
+  },
+  {
+   "id": "doc-c/doc-38",
+   "khoa": "doc-c",
+   "cap": 8,
+   "tieu_de": "Viết thư cảm ơn: cụ thể, chân thành, đúng thể thức",
+   "mo_ta": "Đọc một lá thư cảm ơn mẫu tự viết, tìm 5 phần (địa điểm ngày tháng, lời chào, lý do viết, điều cụ thể muốn cảm ơn, lời chúc và ký tên), rồi viết thư tay gửi một người thân.",
+   "muc_tieu": [
+    "Tìm đúng 5 phần của thư mẫu; viết thư 8–12 câu có đủ 5 phần và ít nhất 2 chi tiết cụ thể về việc người đó đã làm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-38/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-38/"
+  },
+  {
+   "id": "doc-c/doc-39",
+   "khoa": "doc-c",
+   "cap": 8,
+   "tieu_de": "Chỉ đường bằng lời: người khác đi theo có tới nơi không?",
+   "mo_ta": "Đọc một sơ đồ khu phố giả định và lời chỉ đường mẫu, tìm từ chỉ hướng và mốc, rồi vẽ sơ đồ nhà mình tới một nơi quen và viết lời chỉ đường cho bố mẹ đi thử theo.",
+   "muc_tieu": [
+    "Đi đúng theo lời chỉ đường mẫu trên sơ đồ; viết lời chỉ đường 5–7 bước có ít nhất 3 mốc và 3 từ chỉ hướng; người đi thử tới đúng nơi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-39/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-39/"
+  },
+  {
+   "id": "doc-c/doc-40",
+   "khoa": "doc-c",
+   "cap": 8,
+   "tieu_de": "Nghe và ghi nhanh: 5 ý chính trong 2 phút",
+   "mo_ta": "Nghe bố mẹ đọc một đoạn thông tin tự viết 2 phút, ghi nhanh bằng từ khóa và ký hiệu, rồi dựa vào ghi chú kể lại 5 ý chính và trả lời 3 câu hỏi.",
+   "muc_tieu": [
+    "Ghi ít nhất 5 từ khóa trong lúc nghe; kể lại đúng 4/5 ý chính chỉ nhìn ghi chú; trả lời đúng 2/3 câu hỏi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-40/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-40/"
+  },
+  {
+   "id": "doc-c/doc-41",
+   "khoa": "doc-c",
+   "cap": 8,
+   "tieu_de": "Gặp từ khó trong bài khoa học: đoán nghĩa thế nào?",
+   "mo_ta": "Đọc một đoạn khoa học tự viết có 5 từ khó, đoán nghĩa từ ngữ cảnh, từ các tiếng quen và từ chú giải, rồi kiểm bằng từ điển và tự làm bảng chú giải.",
+   "muc_tieu": [
+    "Đoán đúng nghĩa 4/5 từ trước khi tra; nói được dùng cách nào để đoán mỗi từ; làm bảng chú giải 5 từ bằng lời của mình"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-41/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-41/"
+  },
+  {
+   "id": "doc-c/doc-42",
+   "khoa": "doc-c",
+   "cap": 8,
+   "tieu_de": "Đọc kịch và đóng vai: lời thoại, chỉ dẫn sân khấu",
+   "mo_ta": "Đọc một màn kịch ngắn tự viết, phân biệt lời thoại với chỉ dẫn sân khấu trong ngoặc, tập đọc phân vai với giọng và điệu bộ hợp nhân vật, rồi diễn cho cả nhà xem.",
+   "muc_tieu": [
+    "Chỉ đúng lời thoại và chỉ dẫn sân khấu; đọc phân vai đúng lượt, có ít nhất 2 chỗ đổi giọng theo cảm xúc; viết thêm 2 câu thoại hợp nhân vật"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-42/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-42/"
+  },
+  {
+   "id": "doc-c/doc-43",
+   "khoa": "doc-c",
+   "cap": 8,
+   "tieu_de": "Sơ đồ tư duy khi đọc sách thông tin",
+   "mo_ta": "Đọc một bài thông tin tự viết về một loài vật, vẽ sơ đồ tư duy với ý trung tâm và 4 nhánh, rồi dựa vào sơ đồ nói lại bài trong 1 phút.",
+   "muc_tieu": [
+    "Vẽ sơ đồ có ý trung tâm, 4 nhánh đúng ý chính và ít nhất 2 chi tiết mỗi nhánh; nói lại bài 1 phút chỉ nhìn sơ đồ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-43/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-43/"
+  },
+  {
+   "id": "doc-c/doc-44",
+   "khoa": "doc-c",
+   "cap": 8,
+   "tieu_de": "Một từ, nhiều nghĩa: \"chạy\" có mấy nghĩa?",
+   "mo_ta": "Tìm các nghĩa khác nhau của một từ nhiều nghĩa (\"chạy\", \"mắt\", \"chân\") trong câu tự viết, phân biệt nghĩa gốc và nghĩa chuyển, rồi đặt câu và chơi đố nghĩa với bố mẹ.",
+   "muc_tieu": [
+    "Nói đúng nghĩa của 5/6 câu có từ nhiều nghĩa; chỉ ra nghĩa gốc và 2 nghĩa chuyển của 1 từ; đặt 3 câu mới với 3 nghĩa khác nhau"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-44/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-44/"
   },
   {
    "id": "su-c/su-01",
