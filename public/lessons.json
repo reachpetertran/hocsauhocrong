@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 514,
+ "so_bai": 518,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3695,6 +3695,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p16/"
   },
   {
+   "id": "doc-c/doc-22",
+   "khoa": "doc-c",
+   "cap": 5,
+   "tieu_de": "Chữ nói một đằng, biểu đồ nói một nẻo?",
+   "mo_ta": "Đọc một đoạn thông tin tự viết về lượng mưa ở một thị trấn giả định kèm biểu đồ cột, đối chiếu số trong chữ với số trong hình, và tìm chỗ không khớp.",
+   "muc_tieu": [
+    "Tìm đúng 4/5 số liệu trong chữ và trên biểu đồ; phát hiện 1 câu không khớp với biểu đồ và sửa lại câu đó"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-22/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-22/"
+  },
+  {
    "id": "p4c/p17",
    "khoa": "p4c",
    "cap": 3,
@@ -3708,6 +3723,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p17/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p17/"
+  },
+  {
+   "id": "doc-c/doc-23",
+   "khoa": "doc-c",
+   "cap": 5,
+   "tieu_de": "\"Theo ai?\": tìm người nói và căn cứ trong bài báo",
+   "mo_ta": "Đọc một bài tin tự viết về cây xanh trên một con phố giả định, gạch tên người nói và căn cứ của mỗi ý (đo đếm, khảo sát, ý kiến riêng), rồi xếp ý nào chắc hơn.",
+   "muc_tieu": [
+    "Gạch đúng người nói của 4/5 ý trong bài; xếp đúng căn cứ mỗi ý vào \"đo đếm\", \"hỏi nhiều người\", \"ý kiến riêng\"; nói ý nào đáng tin hơn và vì sao"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-23/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-23/"
   },
   {
    "id": "p4c/p18",
@@ -3725,6 +3755,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p18/"
   },
   {
+   "id": "doc-c/doc-24",
+   "khoa": "doc-c",
+   "cap": 5,
+   "tieu_de": "Cùng một chuyện, hai người kể khác nhau",
+   "mo_ta": "Đọc hai đoạn truyện tự viết kể cùng một buổi chiều từ hai nhân vật (ngôi thứ nhất), tìm điều mỗi người biết, cảm thấy, hiểu lầm, rồi viết đoạn thứ ba từ góc nhìn của người thứ ba.",
+   "muc_tieu": [
+    "Chỉ đúng 3 điều nhân vật A biết mà B không biết; nói được chỗ hiểu lầm; viết đoạn 5 câu ở ngôi thứ nhất của nhân vật khác"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-24/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-24/"
+  },
+  {
    "id": "p4c/p19",
    "khoa": "p4c",
    "cap": 3,
@@ -3738,6 +3783,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p19/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p19/"
+  },
+  {
+   "id": "doc-c/doc-25",
+   "khoa": "doc-c",
+   "cap": 5,
+   "tieu_de": "Tả một đồ vật: mở bài, thân bài, kết bài",
+   "mo_ta": "Quan sát một đồ vật thân quen bằng 5 giác quan, lập dàn ý 3 phần, đọc một bài tả mẫu tự viết để thấy bố cục, rồi viết bài tả của mình khoảng 12–15 câu.",
+   "muc_tieu": [
+    "Lập dàn ý đủ 3 phần với ít nhất 6 chi tiết quan sát; viết bài tả 12–15 câu có mở bài, thân bài (tả bao quát rồi từng bộ phận), kết bài nêu tình cảm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-25/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-25/"
   },
   {
    "id": "p4c/p20",
