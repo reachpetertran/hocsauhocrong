@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 545,
+ "so_bai": 551,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -8178,6 +8178,96 @@
    "url": "https://hocsauhocrong.com/toan/toan-87/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-87/"
+  },
+  {
+   "id": "toan-c/toan-88",
+   "khoa": "toan-c",
+   "cap": 8,
+   "tieu_de": "Thứ Bảy của con: còn bao nhiêu thời gian rảnh?",
+   "mo_ta": "Lập lịch một ngày thứ Bảy, cộng và trừ số đo giờ – phút, đổi 60 phút thành 1 giờ và mượn 1 giờ thành 60 phút.",
+   "muc_tieu": [
+    "Cộng đúng 3/4 và trừ đúng 3/4 phép tính giờ – phút có đổi; tính đúng thời gian rảnh trong lịch thứ Bảy của mình"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-88/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-88/"
+  },
+  {
+   "id": "toan-c/toan-89",
+   "khoa": "toan-c",
+   "cap": 8,
+   "tieu_de": "Mỗi ngày đọc 25 phút: một tuần là bao lâu?",
+   "mo_ta": "Nhân số đo thời gian với một số (thời gian đọc cả tuần) và chia số đo thời gian cho một số (chia đều buổi tập), có đổi phút ra giờ.",
+   "muc_tieu": [
+    "Nhân đúng 3/4 và chia đúng 3/4 phép tính số đo thời gian; tính đúng tổng thời gian một thói quen của mình trong 1 tuần"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-89/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-89/"
+  },
+  {
+   "id": "toan-c/toan-90",
+   "khoa": "toan-c",
+   "cap": 8,
+   "tieu_de": "1 mét khối to cỡ nào? Dựng khung bằng giấy báo",
+   "mo_ta": "Cuộn giấy báo làm 12 thanh dài 1 m, dán thành khung lập phương 1 m³, xem vừa bao nhiêu người ngồi, và đổi m³ – dm³ – lít.",
+   "muc_tieu": [
+    "Dựng đúng khung 1 m³; đổi đúng 3/4 phép đổi giữa m³, dm³, cm³; ước lượng thể tích phòng của con bằng m³"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-90/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-90/"
+  },
+  {
+   "id": "toan-c/toan-91",
+   "khoa": "toan-c",
+   "cap": 8,
+   "tieu_de": "Đi bộ tới chợ hết mấy phút?",
+   "mo_ta": "Dùng thời gian = quãng đường : vận tốc để tính mất bao lâu đi bộ hoặc đạp xe tới một nơi quen, rồi so với thời gian đo thật.",
+   "muc_tieu": [
+    "Tính đúng 3/4 bài tìm thời gian; đổi đúng phần thập phân của giờ ra phút; so dự tính với 1 lần đo thật và nói lý do chênh"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-91/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-91/"
+  },
+  {
+   "id": "toan-c/toan-92",
+   "khoa": "toan-c",
+   "cap": 8,
+   "tieu_de": "Khảo sát bữa sáng nhà mình 20 lần",
+   "mo_ta": "Tự thiết kế một cuộc khảo sát nhỏ: ghi bữa sáng của cả nhà 20 lần, phân loại, lập bảng, đổi ra phần trăm và vẽ biểu đồ, rồi rút 1 nhận xét có số liệu.",
+   "muc_tieu": [
+    "Ghi đủ 20 lần, phân loại vào 4 nhóm, lập bảng có tổng đúng; đổi đúng sang phần trăm (tổng 100%); viết 1 nhận xét có số liệu"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-92/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-92/"
+  },
+  {
+   "id": "toan-c/toan-93",
+   "khoa": "toan-c",
+   "cap": 8,
+   "tieu_de": "Thử thách ôn tập: một chuyến đi chợ",
+   "mo_ta": "Giải một chuỗi 5 bài toán về một chuyến đi chợ giả định, dùng số thập phân, phần trăm, chuyển động và số đo thời gian; tự kiểm từng đáp số.",
+   "muc_tieu": [
+    "Giải đúng 4/5 bài trong chuỗi; với mỗi bài, nói được dùng phép tính gì và tự kiểm đáp số bằng cách ước lượng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-93/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-93/"
   }
  ]
 }
