@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 539,
+ "so_bai": 545,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3935,6 +3935,66 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p24/"
   },
   {
+   "id": "doc-c/doc-30",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Đọc bản tin thời tiết: mai có cần áo mưa?",
+   "mo_ta": "Đọc một bản tin dự báo thời tiết tự viết có ký hiệu, nhiệt độ thấp – cao và khả năng mưa theo phần trăm, rồi quyết định chuẩn bị gì cho ngày mai.",
+   "muc_tieu": [
+    "Đọc đúng 5/6 thông tin trong bản tin (ký hiệu, nhiệt độ, khả năng mưa, gió); ra 1 quyết định chuẩn bị có dẫn thông tin làm lý do"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-30/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-30/"
+  },
+  {
+   "id": "doc-c/doc-31",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Quảng cáo muốn con làm gì?",
+   "mo_ta": "Đọc một quảng cáo tự viết cho một món đồ chơi giả định, tìm mục đích, từ ngữ hấp dẫn, lời hứa, và điều quảng cáo không nói, rồi viết 3 câu hỏi trước khi xin mua.",
+   "muc_tieu": [
+    "Chỉ đúng mục đích và 3 từ ngữ hấp dẫn; tìm 2 điều quảng cáo không nói; viết 3 câu hỏi cần trả lời trước khi mua"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-31/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-31/"
+  },
+  {
+   "id": "doc-c/doc-32",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Viết báo cáo thí nghiệm như nhà khoa học",
+   "mo_ta": "Đọc một báo cáo thí nghiệm mẫu tự viết, tìm 5 phần (câu hỏi, dự đoán, cách làm, kết quả, kết luận), rồi viết báo cáo cho một thí nghiệm con đã làm ở nhà.",
+   "muc_tieu": [
+    "Tìm đúng 5 phần trong báo cáo mẫu; viết báo cáo đủ 5 phần cho 1 thí nghiệm, có bảng kết quả và câu kết luận dẫn số liệu"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-32/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-32/"
+  },
+  {
+   "id": "doc-c/doc-33",
+   "khoa": "doc-c",
+   "cap": 7,
+   "tieu_de": "Câu lạc bộ đọc nhà mình: nhật ký đọc 4 ô",
+   "mo_ta": "Đọc một truyện dài theo chương cùng bố mẹ trong 2 tuần, mỗi chương ghi nhật ký đọc 4 ô (tóm tắt, câu hỏi, liên hệ, đoán tiếp), rồi họp câu lạc bộ đọc 15 phút.",
+   "muc_tieu": [
+    "Ghi đủ 4 ô cho ít nhất 3 chương; trong buổi họp, đặt 1 câu hỏi mở và trả lời 1 câu hỏi của người khác có dẫn chi tiết trong truyện"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-33/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-33/"
+  },
+  {
    "id": "su-c/su-01",
    "khoa": "su-c",
    "cap": 1,
@@ -5748,6 +5808,36 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-81/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-81/"
+  },
+  {
+   "id": "kh-c/kh-82",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Một góc vườn cho sinh vật những gì?",
+   "mo_ta": "Quan sát một góc vườn, chậu cây hoặc gốc cây 15 phút, ghi sinh vật thấy được và điều mỗi loài lấy từ môi trường (chỗ ở, thức ăn, nước, không khí, ánh sáng).",
+   "muc_tieu": [
+    "Ghi được ít nhất 5 sinh vật và nối mỗi loài với 2 thứ nó lấy từ môi trường; nói 1 điều xảy ra nếu chỗ đó mất nước hoặc mất bóng mát"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-82/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-82/"
+  },
+  {
+   "id": "kh-c/kh-83",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Rác nhà mình 3 ngày: giảm được bao nhiêu?",
+   "mo_ta": "Đếm rác nhà mình 3 ngày theo nhóm (thức ăn thừa, nhựa, giấy, khác), chọn 2 việc giảm rác, rồi đếm lại 3 ngày để so.",
+   "muc_tieu": [
+    "Đếm và lập bảng rác 3 ngày theo 4 nhóm; chọn 2 việc giảm rác; so 2 lần đếm và nói kết quả bằng số"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-83/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-83/"
   },
   {
    "id": "nk-b/nk-01",
