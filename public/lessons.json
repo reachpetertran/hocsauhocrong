@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 583,
+ "so_bai": 589,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -8748,6 +8748,96 @@
    "url": "https://hocsauhocrong.com/toan/toan-105/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-105/"
+  },
+  {
+   "id": "toan-d/toan-106",
+   "khoa": "toan-d",
+   "cap": 4,
+   "tieu_de": "Gấp đôi tờ giấy 10 lần được bao nhiêu lớp?",
+   "mo_ta": "Gấp đôi tờ giấy nhiều lần, đếm số lớp, viết thành lũy thừa của 2, rồi dùng lũy thừa để đoán số lớp khi không gấp được nữa.",
+   "muc_tieu": [
+    "Viết đúng số lớp sau 1–6 lần gấp dưới dạng 2 mũ n; tính đúng 2 mũ 10; đọc đúng cơ số và số mũ trong 3 lũy thừa"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-106/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-106/"
+  },
+  {
+   "id": "toan-d/toan-107",
+   "khoa": "toan-d",
+   "cap": 4,
+   "tieu_de": "Chia đều không cần làm phép chia",
+   "mo_ta": "Chia nắp chai thành nhóm đều để kiểm, rồi tìm cách biết trước một số có chia hết cho 2, 5, 3, 9 không chỉ bằng chữ số tận cùng và tổng các chữ số.",
+   "muc_tieu": [
+    "Nói đúng 8/10 số có chia hết cho 2, 5, 3, 9 không bằng dấu hiệu, và kiểm lại 2 số bằng phép chia hoặc chia nắp thật"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-107/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-107/"
+  },
+  {
+   "id": "toan-d/toan-108",
+   "khoa": "toan-d",
+   "cap": 4,
+   "tieu_de": "Số nào chỉ xếp được một hàng?",
+   "mo_ta": "Xếp nắp chai thành hình chữ nhật để thấy số nào chỉ xếp được 1 hàng (số nguyên tố), rồi gạch bỏ trên lưới 100 ô để tìm các số nguyên tố nhỏ hơn 100.",
+   "muc_tieu": [
+    "Xếp nắp và nói đúng 5 số từ 2 đến 12 là số nguyên tố hay hợp số; tìm đủ 25 số nguyên tố nhỏ hơn 100 trên lưới; phân tích đúng 60 ra thừa số nguyên tố"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-108/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-108/"
+  },
+  {
+   "id": "toan-d/toan-109",
+   "khoa": "toan-d",
+   "cap": 4,
+   "tieu_de": "Chia bánh và kẹo vào nhiều túi nhất",
+   "mo_ta": "Chia 24 bánh quy và 36 viên kẹo vào các túi giống hệt nhau, tìm số túi nhiều nhất bằng ước chung lớn nhất, rồi kiểm bằng đồ thật.",
+   "muc_tieu": [
+    "Liệt kê đúng ước của 24 và 36, tìm đúng ƯCLN là 12; giải đúng 1 bài chia túi mới và kiểm bằng nắp chai"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-109/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-109/"
+  },
+  {
+   "id": "toan-d/toan-110",
+   "khoa": "toan-d",
+   "cap": 4,
+   "tieu_de": "Hai cây cùng được tưới vào ngày nào?",
+   "mo_ta": "Một cây tưới mỗi 4 ngày, cây kia mỗi 6 ngày, cùng tưới hôm nay. Con đánh dấu lịch để tìm ngày trùng tiếp theo, rồi nối với bội chung nhỏ nhất.",
+   "muc_tieu": [
+    "Đánh dấu đúng lịch 30 ngày cho 2 cây và tìm đúng ngày trùng (12, 24); tính đúng BCNN(4, 6) = 12 bằng 2 cách; giải đúng 1 bài mới"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-110/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-110/"
+  },
+  {
+   "id": "toan-d/toan-111",
+   "khoa": "toan-d",
+   "cap": 4,
+   "tieu_de": "Sổ quỹ heo đất: tiền vào, tiền ra",
+   "mo_ta": "Ghi một sổ quỹ giả định: tiền vào là số dương, tiền ra là số âm. Đi trên trục số để cộng, trừ số nguyên, rồi kiểm bằng quy tắc dấu.",
+   "muc_tieu": [
+    "Tính đúng 5/6 phép cộng, trừ số nguyên trong sổ quỹ giả định, mỗi phép chỉ được trên trục số; bỏ ngoặc đúng 2 biểu thức"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-111/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-111/"
   }
  ]
 }
