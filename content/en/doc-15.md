@@ -4,7 +4,7 @@ lang: en
 khoa: doc-c
 cap: 4
 thu_tu: 15
-tieu_de: "Retell the whole text in just 3 sentences"
+tieu_de: "Summarising an information text: 3 sentences, nothing missing or added"
 mo_ta: "Read a self-written information text about how rice grain becomes rice to eat, underline the main idea of each paragraph and summarise it in 3 sentences."
 tuoi: "9-11"
 phut: 25
@@ -17,7 +17,7 @@ kiem_ngay: 2026-12-22
 ban_goc: "doc-15 v1 (Vietnamese)"
 ---
 
-# Retell the whole text in just 3 sentences
+# Summarising an information text: 3 sentences, nothing missing or added
 25 minutes · ages 9–11 · **not yet tried at home**
 
 **Your child can:** underline the main idea of all 3 paragraphs, then write a 3-sentence summary with no main idea missing and nothing the text does not say.

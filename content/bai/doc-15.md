@@ -3,7 +3,7 @@ id: doc-15
 khoa: doc-c
 cap: 4
 thu_tu: 15
-tieu_de: "Kể lại cả bài chỉ bằng 3 câu"
+tieu_de: "Tóm tắt bài thông tin: 3 câu, không thiếu, không thêm"
 mo_ta: "Đọc một đoạn thông tin tự viết về hạt lúa thành hạt gạo, gạch ý chính mỗi đoạn và tóm tắt cả bài trong 3 câu."
 tuoi: "9-11"
 phut: 25
@@ -19,7 +19,7 @@ kiem_ngay: 2026-12-22
 sgk: "Kết nối tri thức với cuộc sống"
 ---
 
-# Kể lại cả bài chỉ bằng 3 câu
+# Tóm tắt bài thông tin: 3 câu, không thiếu, không thêm
 25 phút · 9–11 tuổi · **chưa dạy thử**
 
 **Con làm được:** gạch đúng ý chính của 3 đoạn, rồi viết bản tóm tắt 3 câu không thiếu ý chính và không thêm điều bài không nói.
