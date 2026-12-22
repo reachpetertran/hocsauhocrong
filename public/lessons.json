@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 505,
+ "so_bai": 514,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -5465,6 +5465,66 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-70/"
   },
   {
+   "id": "kh-c/kh-71",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Một ngày nhà mình dùng năng lượng vào việc gì?",
+   "mo_ta": "Đi một vòng nhà, ghi việc nào cần năng lượng và năng lượng đến từ đâu (thức ăn, điện, chất đốt, Mặt Trời, gió), rồi vẽ sơ đồ năng lượng một bữa sáng.",
+   "muc_tieu": [
+    "Lập bảng 10 việc trong nhà có dùng năng lượng và ghi đúng nguồn của 8/10 việc; nói được cơ thể người cũng cần năng lượng từ thức ăn"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-71/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-71/"
+  },
+  {
+   "id": "kh-c/kh-72",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Đọc nhãn W trên thiết bị: cái nào \"ăn\" nhiều điện?",
+   "mo_ta": "Đọc số công suất (W) trên nhãn thiết bị cùng bố mẹ, xếp từ ít đến nhiều, lập 5 quy tắc dùng điện an toàn và 5 việc tiết kiệm điện cho nhà mình.",
+   "muc_tieu": [
+    "Xếp đúng thứ tự công suất của 5 thiết bị từ nhãn; nói đúng 5 quy tắc an toàn điện; chọn 3 việc tiết kiệm điện cả nhà làm được"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-72/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-72/"
+  },
+  {
+   "id": "kh-c/kh-73",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Gas, than, củi: dùng chất đốt sao cho an toàn?",
+   "mo_ta": "Quan sát (không đốt) các loại chất đốt qua tranh và bếp nhà mình, nói ích lợi, khói bụi, nguy cơ cháy nổ; lập quy tắc an toàn bếp và việc khi ngửi thấy mùi gas.",
+   "muc_tieu": [
+    "Kể đúng 3 loại chất đốt và việc dùng; nói 2 tác hại của khói; nói đúng 4 bước khi ngửi thấy mùi gas"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-73/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-73/"
+  },
+  {
+   "id": "kh-c/kh-74",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Chong chóng giấy và chai nước phơi nắng: năng lượng không cần đốt",
+   "mo_ta": "Làm chong chóng giấy đo gió, phơi 2 chai nước (bọc giấy đen và giấy trắng) dưới nắng rồi sờ so độ ấm, và nói ích lợi của năng lượng Mặt Trời, gió, nước chảy.",
+   "muc_tieu": [
+    "Làm chong chóng quay được và so đúng tốc độ quay ở 2 chỗ; so đúng chai nào ấm hơn và giải thích; kể 3 cách con người dùng năng lượng Mặt Trời, gió, nước chảy"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-74/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-74/"
+  },
+  {
    "id": "nk-b/nk-01",
    "khoa": "nk-b",
    "cap": 1,
@@ -7578,6 +7638,81 @@
    "url": "https://hocsauhocrong.com/toan/toan-72/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-72/"
+  },
+  {
+   "id": "toan-c/toan-73",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "7,5 m ruy băng chia 3 bạn, mỗi bạn bao nhiêu?",
+   "mo_ta": "Chia số thập phân cho số tự nhiên và cho số thập phân bằng cách đo và cắt ruy băng thật, đặt tính, rồi kiểm lại bằng phép nhân.",
+   "muc_tieu": [
+    "Chia đúng 4/5 phép chia có số thập phân; kiểm mỗi phép bằng phép nhân; nói được cách đổi phép chia cho số thập phân thành chia cho số tự nhiên"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-73/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-73/"
+  },
+  {
+   "id": "toan-c/toan-74",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "Nhân 0,1 và chia 10: có giống nhau không?",
+   "mo_ta": "Dời dấu phẩy khi nhân, chia số thập phân với 10, 100, 1000 và 0,1; 0,01 trên bảng hàng, rồi đổi đơn vị đo (cm, m, km; g, kg).",
+   "muc_tieu": [
+    "Tính đúng 5/6 phép nhân, chia với 10, 100, 1000, 0,1, 0,01 bằng dời dấu phẩy; đổi đúng 3/4 số đo độ dài, khối lượng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-74/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-74/"
+  },
+  {
+   "id": "toan-c/toan-75",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "Cắt đôi tờ giấy chéo góc: tam giác bằng nửa hình nào?",
+   "mo_ta": "Cắt hình chữ nhật theo đường chéo và ghép tam giác bất kỳ thành hình chữ nhật để thấy diện tích tam giác bằng đáy nhân chiều cao chia 2; vẽ và đo chiều cao.",
+   "muc_tieu": [
+    "Vẽ đúng chiều cao của 3 tam giác (kể cả tam giác có góc tù); tính đúng 4/5 diện tích tam giác và giải thích vì sao chia 2"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-75/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-75/"
+  },
+  {
+   "id": "toan-c/toan-76",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "Mảnh vườn hình thang: diện tích tính thế nào?",
+   "mo_ta": "Nhận ra hình thang, ghép 2 hình thang giống nhau thành hình bình hành để thấy diện tích bằng tổng hai đáy nhân chiều cao chia 2.",
+   "muc_tieu": [
+    "Chỉ đúng 2 đáy và chiều cao của 3 hình thang; tính đúng 4/5 diện tích hình thang; giải thích công thức bằng hình ghép"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-76/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-76/"
+  },
+  {
+   "id": "toan-c/toan-77",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "Cắt đĩa giấy thành 16 miếng: ghép thành hình gì?",
+   "mo_ta": "Cắt hình tròn thành nhiều miếng, xếp xen kẽ thành gần hình chữ nhật để thấy diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14; đo nắp nồi, đĩa thật.",
+   "muc_tieu": [
+    "Tính đúng 4/5 diện tích hình tròn khi biết bán kính hoặc đường kính; giải thích bằng hình ghép vì sao có 3,14"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-77/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-77/"
   }
  ]
 }
