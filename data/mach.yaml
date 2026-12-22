@@ -276,6 +276,8 @@ mach:
           - [su-08, "Làm sao biết ai nhớ đúng hơn?", "Dùng nguồn thứ ba để kiểm 1 chi tiết", "How can we tell who remembers better?", "Use a third source to check one detail"]
           - [su-09, "Tờ lịch cũ, giấy khen là loại nguồn gì?", "Phân biệt nguồn làm lúc đó và lời kể về sau", "What kind of source is an old calendar or a certificate?", "Tell sources made at the time from later accounts"]
           - [su-10, "Dòng thời gian nhà mình", "Xếp 6 sự kiện, mỗi sự kiện ghi nguồn", "Our family timeline", "Order 6 events, each with its source"]
+          - [su-39, "Khu phố nhà mình ngày xưa và bây giờ", "Vẽ 2 sơ đồ có 3 điểm thay đổi, mỗi điểm ghi nguồn và mức chắc chắn", "Our neighbourhood, then and now", "Draw 2 maps with 3 changes, each with its source and certainty"]
+          - [su-40, "Hai bản tin cùng một chuyện: tin bản nào hơn?", "So 2 bản tin theo 4 câu hỏi, chỉ 1 chi tiết cần kiểm và cách kiểm", "Two reports of one event: which do we trust more?", "Compare 2 reports with 4 questions; find 1 detail to check and how"]
       - ten: "Bậc D (lớp 6–9) · Cấp 1 · Sử liệu và thời gian"
         ten_en: "Level D (grades 6–9) · Level 1 · Sources and time"
         bai:
@@ -456,6 +458,10 @@ mach:
           - [cd-06, "Quyền khác \"muốn\" ở đâu?", "Phân loại đúng 8/10 thẻ", "How is a right different from a want?", "Sort 8 of 10 cards correctly"]
           - [cd-07, "Trẻ em có những quyền gì theo luật Việt Nam?", "Nêu 3 quyền, 1 bổn phận", "What rights do children have under Vietnamese law?", "Name 3 rights and 1 duty"]
           - [cd-08, "Khi bị bắt nạt, con nhờ ai?", "Nêu 3 người hoặc kênh giúp", "Who can I ask for help if I am bullied?", "Name 3 people or places to get help"]
+          - [cd-25, "Họp gia đình: biểu quyết thế nào cho công bằng?", "Điều khiển họp gia đình 4 bước, thử 2 cách quyết định, nói cách nào công bằng hơn", "A family meeting: how do we vote fairly?", "Chair a 4-step family meeting, try 2 ways of deciding, say which is fairer"]
+          - [cd-26, "Lớp trưởng làm những việc gì?", "Xếp 6 việc vào 3 cột, nói 1 việc lớp trưởng không làm thay", "What does a class monitor do?", "Sort 6 jobs into 3 columns; name 1 thing the monitor must not do"]
+          - [cd-27, "Ghế đá, cây xanh, đèn đường: của chung thì ai giữ?", "Ghi 5 đồ dùng chung, mỗi đồ 1 việc giữ gìn, biết cách báo đồ hỏng", "Benches, trees, street lights: who looks after shared things?", "Note 5 shared things, 1 way to care for each, how to report damage"]
+          - [cd-28, "Giúp người khác: giúp thật hay làm thay?", "Xếp đúng 5/6 tình huống, làm 1 việc tình nguyện nhỏ cùng người lớn", "Helping others: really helping or doing it for them?", "Sort 5 of 6 situations; do 1 small volunteering task with an adult"]
     gioi_thieu: >-
       Bậc B (lớp 1–3) tập chờ lượt, giữ lời hứa, nhận lỗi và biết nhờ ai giúp. Bậc C bắt đầu từ luật chơi và luật trong nhà, rồi mới đến nội quy và quyền của trẻ em.
       Bài trích đúng văn bản pháp luật hiện hành, không bình luận.

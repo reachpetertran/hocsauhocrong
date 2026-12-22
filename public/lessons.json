@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 469,
+ "so_bai": 475,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3080,6 +3080,66 @@
    "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-16/"
   },
   {
+   "id": "cd-c/cd-25",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Họp gia đình: biểu quyết thế nào cho công bằng?",
+   "mo_ta": "Tổ chức một buổi họp gia đình 15 phút về một việc chung (món ăn cuối tuần, chỗ đi chơi), thử 2 cách quyết định và nói cách nào công bằng hơn.",
+   "muc_tieu": [
+    "Điều khiển 1 buổi họp gia đình theo 4 bước; thử 2 cách quyết định; nói 1 lý do cách mình chọn công bằng hơn và 1 điều người thua phiếu vẫn được"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-25/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-25/"
+  },
+  {
+   "id": "cd-c/cd-26",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Lớp trưởng làm những việc gì?",
+   "mo_ta": "Phỏng vấn một bạn cán bộ lớp hoặc nhớ lại việc ở lớp, lập bảng việc của lớp trưởng, phân biệt việc của lớp trưởng với việc của thầy cô và của mọi người.",
+   "muc_tieu": [
+    "Lập bảng 6 việc chia đúng 3 cột (lớp trưởng, thầy cô, mọi bạn); nói 1 việc lớp trưởng không được làm thay và vì sao"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-26/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-26/"
+  },
+  {
+   "id": "cd-c/cd-27",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Ghế đá, cây xanh, đèn đường: của chung thì ai giữ?",
+   "mo_ta": "Đi một vòng gần nhà cùng bố mẹ, đếm đồ dùng chung, nói ai làm ra, ai sửa, và mình giữ gìn bằng việc gì.",
+   "muc_tieu": [
+    "Ghi 5 đồ dùng chung gần nhà, với mỗi đồ nói 1 việc mình làm được để giữ; nói cách báo người có trách nhiệm khi thấy đồ hỏng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-27/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-27/"
+  },
+  {
+   "id": "cd-c/cd-28",
+   "khoa": "cd-c",
+   "cap": 1,
+   "tieu_de": "Giúp người khác: giúp thật hay làm thay?",
+   "mo_ta": "Xét 6 tình huống giúp đỡ, phân biệt giúp đúng cách (hỏi trước, để người kia tự làm phần họ làm được) với làm thay; lên kế hoạch 1 việc tình nguyện nhỏ trong nhà hoặc khu phố cùng bố mẹ.",
+   "muc_tieu": [
+    "Xếp đúng 5/6 tình huống vào \"giúp\" và \"làm thay\"; nói câu hỏi trước khi giúp; làm 1 việc tình nguyện nhỏ cùng người lớn và kể lại"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/cong-dan/cd-28/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/young-citizens/cd-28/"
+  },
+  {
    "id": "doc-b/doc-01",
    "khoa": "doc-b",
    "cap": 1,
@@ -4233,6 +4293,36 @@
    "url": "https://hocsauhocrong.com/hoi-nguon/su-10/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/asking-sources/su-10/"
+  },
+  {
+   "id": "su-c/su-39",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Khu phố nhà mình ngày xưa và bây giờ",
+   "mo_ta": "Vẽ sơ đồ khu phố hôm nay, hỏi một người lớn tuổi khu này ngày xưa có gì, vẽ sơ đồ ngày xưa theo lời kể, và ghi điều nào chắc, điều nào cần kiểm thêm.",
+   "muc_tieu": [
+    "Vẽ 2 sơ đồ (bây giờ, ngày xưa theo lời kể) có ít nhất 3 điểm thay đổi; với mỗi điểm ghi nguồn và mức chắc chắn; nêu 1 cách kiểm thêm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-39/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-39/"
+  },
+  {
+   "id": "su-c/su-40",
+   "khoa": "su-c",
+   "cap": 1,
+   "tieu_de": "Hai bản tin cùng một chuyện: tin bản nào hơn?",
+   "mo_ta": "Đọc 2 bản tin tự viết về cùng một trận mưa lớn ở một thị trấn giả định, so ai viết, viết lúc nào, dựa vào đâu, rồi chọn chi tiết đáng tin hơn và nói vì sao.",
+   "muc_tieu": [
+    "Lập bảng so 2 bản tin theo 4 câu hỏi (ai viết, khi nào, dựa vào đâu, để làm gì); chỉ ra 1 chi tiết chỉ một bản có và cách kiểm chi tiết đó"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/hoi-nguon/su-40/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/asking-sources/su-40/"
   },
   {
    "id": "kh-c/kh-01",
