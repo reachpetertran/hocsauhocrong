@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 518,
+ "so_bai": 527,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -5585,6 +5585,66 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-74/"
   },
   {
+   "id": "kh-c/kh-75",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Trong bông hoa có gì?",
+   "mo_ta": "Quan sát một bông hoa thật (người lớn cắt dọc), tìm cánh, đài, nhị, nhụy, và nói hạt phấn đi từ nhị sang nhụy thế nào để tạo quả, hạt.",
+   "muc_tieu": [
+    "Chỉ và gọi đúng 4 bộ phận của hoa; nói đúng thứ tự thụ phấn, tạo quả, tạo hạt"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-75/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-75/"
+  },
+  {
+   "id": "kh-c/kh-76",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Ngọn rau muống trong cốc nước mọc rễ không?",
+   "mo_ta": "Trồng cây con từ hạt và từ một bộ phận của cây mẹ (ngọn rau muống, củ khoai lang) trong cốc nước, ghi nhật ký 10 ngày.",
+   "muc_tieu": [
+    "Ghi nhật ký 10 ngày cho 2 cách trồng; nói đúng cây con mọc từ hạt và từ bộ phận nào của cây mẹ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-76/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-76/"
+  },
+  {
+   "id": "kh-c/kh-77",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Đẻ trứng hay đẻ con?",
+   "mo_ta": "Xếp thẻ động vật đẻ trứng và đẻ con, rồi quan sát quả trứng gà (người lớn đập vào bát) để thấy vỏ, lòng trắng, lòng đỏ.",
+   "muc_tieu": [
+    "Xếp đúng 10/12 thẻ động vật vào nhóm đẻ trứng hoặc đẻ con; gọi đúng 3 phần của quả trứng và nói vai trò của vỏ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-77/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-77/"
+  },
+  {
+   "id": "kh-c/kh-78",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Vòng đời con muỗi: cắt ở khâu nào?",
+   "mo_ta": "Xếp thẻ vòng đời của muỗi và ếch, tìm khâu sống trong nước, rồi cùng bố mẹ đi một vòng nhà úp, đổ chỗ nước đọng.",
+   "muc_tieu": [
+    "Xếp đúng thứ tự vòng đời muỗi (4 giai đoạn) và ếch; tìm và xử lý được ít nhất 3 chỗ nước đọng cùng bố mẹ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-78/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-78/"
+  },
+  {
    "id": "nk-b/nk-01",
    "khoa": "nk-b",
    "cap": 1,
@@ -7773,6 +7833,81 @@
    "url": "https://hocsauhocrong.com/toan/toan-77/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-77/"
+  },
+  {
+   "id": "toan-c/toan-78",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "45 ô trên 100 ô: phần trăm là gì?",
+   "mo_ta": "Tô lưới 100 ô để hiểu phần trăm, rồi tìm tỉ số phần trăm của hai số bằng hạt đậu và phép chia.",
+   "muc_tieu": [
+    "Viết đúng tỉ số phần trăm của 4/5 cặp số; giải thích 45% là \"45 phần trong 100 phần\""
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-78/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-78/"
+  },
+  {
+   "id": "toan-c/toan-79",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Giảm giá 20%: bớt bao nhiêu tiền?",
+   "mo_ta": "Tìm 10%, 5%, 20%, 25% của một số bằng cách chia nhỏ, rồi giải bài giảm giá với giá giả định.",
+   "muc_tieu": [
+    "Tìm đúng giá trị phần trăm của 4/5 số; tính đúng giá sau giảm của 1 món hàng giả định"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-79/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-79/"
+  },
+  {
+   "id": "toan-c/toan-80",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Anh hơn em 12 nắp chai: mỗi người có bao nhiêu?",
+   "mo_ta": "Giải bài toán hiệu và tỉ số bằng nắp chai và sơ đồ đoạn thẳng: tìm số phần chênh lệch, giá trị 1 phần, rồi hai số.",
+   "muc_tieu": [
+    "Vẽ đúng sơ đồ và giải đúng 3/4 bài hiệu – tỉ; kiểm lại cả hiệu và tỉ số"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-80/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-80/"
+  },
+  {
+   "id": "toan-c/toan-81",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Máy tính bấm ra số lạ: tin hay kiểm?",
+   "mo_ta": "Dùng máy tính cầm tay tính tổng tiền và phần trăm trên một hóa đơn giả định, luôn ước lượng trước để bắt lỗi bấm nhầm.",
+   "muc_tieu": [
+    "Ước lượng trước rồi bấm đúng 4/5 phép tính; phát hiện 1 kết quả bấm nhầm nhờ ước lượng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-81/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-81/"
+  },
+  {
+   "id": "toan-c/toan-82",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Hình nào chiếm chỗ nhiều hơn?",
+   "mo_ta": "Xếp khối lập phương nhỏ để so thể tích hai hình, đếm bằng xăng-ti-mét khối, rồi đổi cm³, dm³, m³ và lít.",
+   "muc_tieu": [
+    "Đếm đúng thể tích 3/4 hình xếp bằng khối 1 cm³; đổi đúng 3/4 số đo giữa cm³, dm³, m³"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-82/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-82/"
   }
  ]
 }
