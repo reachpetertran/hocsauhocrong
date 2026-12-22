@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 463,
+ "so_bai": 469,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -3395,6 +3395,21 @@
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p8/"
   },
   {
+   "id": "doc-c/doc-14",
+   "khoa": "doc-c",
+   "cap": 4,
+   "tieu_de": "Hướng dẫn này thiếu một bước. Con tìm ra không?",
+   "mo_ta": "Đọc một bản hướng dẫn gấp mũ giấy tự viết, làm theo đúng từng bước, phát hiện bước bị thiếu và viết lại cho đủ.",
+   "muc_tieu": [
+    "Làm theo hướng dẫn, chỉ ra đúng bước thiếu và viết lại 1 bước rõ ràng (có động từ, có chỗ, có hình dạng)"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-14/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-14/"
+  },
+  {
    "id": "p4c/p9",
    "khoa": "p4c",
    "cap": 2,
@@ -3408,6 +3423,21 @@
    "url": "https://hocsauhocrong.com/doc-p4c/p9/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/p9/"
+  },
+  {
+   "id": "doc-c/doc-15",
+   "khoa": "doc-c",
+   "cap": 4,
+   "tieu_de": "Kể lại cả bài chỉ bằng 3 câu",
+   "mo_ta": "Đọc một đoạn thông tin tự viết về hạt lúa thành hạt gạo, gạch ý chính mỗi đoạn và tóm tắt cả bài trong 3 câu.",
+   "muc_tieu": [
+    "Gạch đúng ý chính của 3 đoạn; viết bản tóm tắt 3 câu không thiếu ý chính và không thêm điều bài không nói"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-15/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-15/"
   },
   {
    "id": "p4c/p10",
@@ -4760,6 +4790,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-19/"
   },
   {
+   "id": "kh-c/kh-55",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Dưới mũ nấm có gì? In bào tử nấm lên giấy",
+   "mo_ta": "Quan sát cây nấm mua ở chợ (mũ, phiến, chân), in bào tử lên giấy qua một đêm, và nói nấm khác cây xanh ở chỗ nào.",
+   "muc_tieu": [
+    "Vẽ và gọi đúng 3 phần của cây nấm; có 1 bản in bào tử; nói được 2 điểm nấm khác cây xanh"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-55/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-55/"
+  },
+  {
    "id": "kh-d/kh-20",
    "khoa": "kh-d",
    "cap": 2,
@@ -4773,6 +4818,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-20/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-20/"
+  },
+  {
+   "id": "kh-c/kh-56",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Lập lịch chăm cây 2 tuần: ai làm, làm gì, ghi gì?",
+   "mo_ta": "Từ kết quả thí nghiệm 2 chậu, lập lịch chăm 1 cây trong nhà 2 tuần (nước, ánh sáng, đất), thử độ ẩm đất bằng ngón tay và ghi nhật ký.",
+   "muc_tieu": [
+    "Lập lịch chăm cây có đủ 3 việc (nước, ánh sáng, kiểm tra đất); làm và ghi nhật ký ít nhất 10/14 ngày; nói 1 việc đã sửa sau khi quan sát"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-56/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-56/"
   },
   {
    "id": "kh-d/kh-21",
@@ -6948,6 +7008,36 @@
    "url": "https://hocsauhocrong.com/toan/toan-60/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-60/"
+  },
+  {
+   "id": "toan-c/toan-61",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "Nửa của 3/4 tờ giấy là bao nhiêu?",
+   "mo_ta": "Gấp và tô tờ giấy để thấy 1/2 × 3/4 = 3/8, rồi nhân tử với tử, mẫu với mẫu.",
+   "muc_tieu": [
+    "Gấp giấy làm đúng 2 phép nhân phân số; tính đúng 4/5 phép nhân bằng quy tắc và rút gọn khi được"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-61/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-61/"
+  },
+  {
+   "id": "toan-c/toan-62",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "2/3 của 12 nắp chai là bao nhiêu nắp?",
+   "mo_ta": "Chia 12 nắp chai thành 3 nhóm bằng nhau rồi lấy 2 nhóm; viết phép tính 12 : 3 × 2 và áp dụng cho bài toán trong nhà.",
+   "muc_tieu": [
+    "Tìm đúng phân số của một số bằng đồ vật ở 2 bài; giải đúng 3/4 bài toán lời văn và nói được cách làm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-62/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-62/"
   }
  ]
 }

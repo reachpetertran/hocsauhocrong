@@ -82,6 +82,8 @@ mach:
           - [toan-58, "1/2 cái bánh và 2/4 cái bánh: ai được nhiều hơn?", "Tìm 3 phân số bằng 1/2, rút gọn đúng 4/5 phân số", "Half a cake or two quarters: who gets more?", "Find 3 fractions equal to 1/2; simplify 4 of 5 correctly"]
           - [toan-59, "2/3 hay 3/4 cái bánh lớn hơn? Cắt cho cùng cỡ miếng", "Quy đồng mẫu số, so đúng 3/3 cặp", "Which is bigger, 2/3 or 3/4 of a cake? Cut the pieces the same size", "Use common denominators; compare all 3 pairs correctly"]
           - [toan-60, "Bánh pizza giấy: 1/4 cộng 2/4, rồi 1/2 cộng 1/4", "Cộng, trừ đúng 5/6 phép tính phân số, kiểm bằng miếng giấy", "Paper pizza: 1/4 plus 2/4, then 1/2 plus 1/4", "Add and subtract 5 of 6 fractions correctly, checked with paper slices"]
+          - [toan-61, "Nửa của 3/4 tờ giấy là bao nhiêu?", "Gấp giấy làm 2 phép nhân phân số, tính đúng 4/5 phép nhân", "What is half of 3/4 of a sheet?", "Fold paper for 2 fraction multiplications; calculate 4 of 5 correctly"]
+          - [toan-62, "2/3 của 12 nắp chai là bao nhiêu nắp?", "Tìm phân số của một số bằng đồ vật, giải đúng 3/4 bài toán lời văn", "What is 2/3 of 12 bottle caps?", "Find a fraction of a number with objects; solve 3 of 4 word problems"]
       - ten: "Bậc D (lớp 6–9) · Cấp 1 · Tỉ số và số âm"
         ten_en: "Level D (grades 6–9) · Level 1 · Ratios and negative numbers"
         bai:
@@ -190,6 +192,8 @@ mach:
           - [kh-52, "Áp tai xuống bàn: tiếng gõ to hơn hay nhỏ hơn?", "3 phép thử nghe, nói âm thanh truyền qua chất rắn và không khí", "Ear on the table: is the tapping louder or quieter?", "3 listening tests; say sound travels through solids and air"]
           - [kh-53, "Thìa nào ấm lên nhanh nhất?", "Xếp đúng 3 thìa theo độ ấm nhanh, nói 1 đồ bếp dẫn nhiệt kém", "Which spoon warms up fastest?", "Order 3 spoons correctly; name 1 kitchen item that is a poor conductor"]
           - [kh-54, "Cây trong hộp tối 7 ngày sẽ thế nào?", "Thí nghiệm 2 chậu chỉ khác ánh sáng, ghi 7 ngày, kết luận có bằng chứng", "What happens to a plant kept in a dark box for 7 days?", "2-pot test differing only in light; 7-day record; conclude with evidence"]
+          - [kh-55, "Dưới mũ nấm có gì? In bào tử nấm lên giấy", "Gọi đúng 3 phần cây nấm, có 1 bản in bào tử, nói 2 điểm nấm khác cây xanh", "What's under a mushroom cap? Make a spore print", "Label 3 parts of a mushroom, make a spore print, name 2 ways fungi differ from plants"]
+          - [kh-56, "Lập lịch chăm cây 2 tuần: ai làm, làm gì, ghi gì?", "Lịch chăm cây đủ 3 việc, ghi nhật ký ít nhất 10/14 ngày", "A 2-week plant care plan", "A care plan with 3 jobs, logged on at least 10 of 14 days"]
       - ten: "Bậc D (lớp 6–9) · Cấp 1 · Hỗn hợp, bay hơi, biến dạng"
         ten_en: "Level D (grades 6–9) · Level 1 · Mixtures, evaporation, stretching"
         bai:
@@ -362,6 +366,8 @@ mach:
           - [doc-11, "Ý chính của đoạn là gì?", "Viết 1 câu ý chính cho 2 đoạn văn, câu đó bao được ít nhất 3 chi tiết trong đoạn", "What is the main idea of a paragraph?", "Write a 1-sentence main idea for 2 paragraphs, each covering at least 3 details"]
           - [doc-12, "Sự thật hay ý kiến?", "Xếp đúng 6/8 câu vào sự thật và ý kiến, và với 1 sự thật nói cách kiểm", "Fact or opinion?", "Sort 6 of 8 sentences into fact and opinion, and for 1 fact say how to check it"]
           - [doc-13, "Hai bài viết về cùng một chuyện", "Lập bảng 2 điều giống, 2 điều khác giữa 2 bài, và nói 1 lý do vì sao hai bạn viết khác nhau", "Two pieces about the same event", "Make a table of 2 similarities and 2 differences between the pieces, and give 1 reason why they differ"]
+          - [doc-14, "Hướng dẫn này thiếu một bước. Con tìm ra không?", "Làm theo hướng dẫn, tìm đúng bước thiếu và viết lại cho rõ", "These instructions are missing a step. Can you find it?", "Follow the instructions, find the missing step and rewrite it clearly"]
+          - [doc-15, "Kể lại cả bài chỉ bằng 3 câu", "Gạch ý chính 3 đoạn, tóm tắt 3 câu không thiếu, không thêm", "Retell the whole text in just 3 sentences", "Underline 3 main ideas; a 3-sentence summary with nothing missing or added"]
       - ten: "P4C · Cấp 1 · Nói \"con nghĩ… vì…\" (p1–p8)"
         ten_en: "P4C · Level 1 · Saying \"I think… because…\" (p1–p8)"
         bai:
