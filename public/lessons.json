@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 563,
+ "so_bai": 570,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -5928,6 +5928,111 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-85/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-85/"
+  },
+  {
+   "id": "kh-c/kh-86",
+   "khoa": "kh-c",
+   "cap": 6,
+   "tieu_de": "Kẹp giấy gỉ nhanh ở đâu?",
+   "mo_ta": "Đặt kẹp giấy bằng sắt vào 3 cốc (khô, nước, nước có muối) trong 1 tuần, quan sát gỉ sét, và nói vì sao gỉ là biến đổi hóa học.",
+   "muc_tieu": [
+    "Đặt đủ 3 cốc và ghi quan sát ít nhất 3 lần; nói đúng cốc gỉ nhiều nhất và 2 điều cần để sắt gỉ; nêu 2 cách nhà mình chống gỉ"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-86/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-86/"
+  },
+  {
+   "id": "kh-c/kh-87",
+   "khoa": "kh-c",
+   "cap": 6,
+   "tieu_de": "Bọc gì để đá tan chậm nhất?",
+   "mo_ta": "Bọc 4 cốc đá giống nhau bằng 4 vật liệu (không bọc, giấy báo, khăn bông, giấy bạc), đo thời gian đá tan, và tìm vật liệu giữ lạnh tốt nhất.",
+   "muc_tieu": [
+    "Làm thí nghiệm công bằng với 4 cốc; ghi thời gian tan; nói đúng vật liệu giữ lạnh tốt nhất và 1 chỗ trong nhà dùng cách này"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-87/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-87/"
+  },
+  {
+   "id": "kh-c/kh-88",
+   "khoa": "kh-c",
+   "cap": 6,
+   "tieu_de": "Bánh xe nước từ nắp chai: nước chảy làm gì?",
+   "mo_ta": "Làm bánh xe nước từ nắp chai và que, đổ nước từ 2 độ cao khác nhau để so tốc độ quay, và nói năng lượng nước chảy được dùng làm gì.",
+   "muc_tieu": [
+    "Làm bánh xe quay được; đếm vòng quay trong 10 giây ở 2 độ cao đổ nước; nói đúng nước rơi cao hơn làm quay thế nào và 1 cách con người dùng nước chảy"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-88/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-88/"
+  },
+  {
+   "id": "kh-c/kh-89",
+   "khoa": "kh-c",
+   "cap": 6,
+   "tieu_de": "Vỏ rau thành mùn: ủ trong chai 4 tuần",
+   "mo_ta": "Ủ vỏ rau, lá khô và đất trong chai nhựa cắt đôi, quan sát 4 tuần xem rác hữu cơ biến thành mùn, và nói mùn có ích gì cho đất.",
+   "muc_tieu": [
+    "Làm chai ủ đúng lớp và ghi quan sát ít nhất 4 lần trong 4 tuần; nói đúng 2 thay đổi thấy được và 1 ích lợi của mùn"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-89/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-89/"
+  },
+  {
+   "id": "kh-c/kh-90",
+   "khoa": "kh-c",
+   "cap": 6,
+   "tieu_de": "Nấm men thổi phồng bóng bay",
+   "mo_ta": "Cho men nở vào chai nước ấm có và không có đường, trùm bóng bay lên miệng chai, so bóng nào phồng, và nói nấm men giúp làm bánh mì thế nào.",
+   "muc_tieu": [
+    "Làm đủ 2 chai so sánh; đo vòng bóng sau 30 phút; nói đúng chai nào phồng và vì sao đường cần cho nấm men"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-90/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-90/"
+  },
+  {
+   "id": "kh-c/kh-91",
+   "khoa": "kh-c",
+   "cap": 6,
+   "tieu_de": "Cơm để ngoài hay trong tủ lạnh: hỏng nhanh ở đâu?",
+   "mo_ta": "Để 2 thìa cơm trong 2 hộp kín, một ngoài bếp và một trong tủ lạnh, nhìn qua nắp 3 ngày để so dấu hiệu hỏng, rồi lập 4 quy tắc bảo quản thức ăn.",
+   "muc_tieu": [
+    "Ghi quan sát 2 hộp ít nhất 3 lần chỉ bằng mắt; nói đúng hộp nào hỏng nhanh và vì sao; viết 4 quy tắc bảo quản thức ăn nhà mình"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-91/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-91/"
+  },
+  {
+   "id": "kh-c/kh-92",
+   "khoa": "kh-c",
+   "cap": 6,
+   "tieu_de": "Vòng đời con bướm: tìm dấu vết trên lá",
+   "mo_ta": "Tìm trên cây quanh nhà dấu vết của sâu bướm (lá bị ăn khuyết, trứng, kén), chỉ nhìn và vẽ, rồi sắp xếp 4 giai đoạn vòng đời bướm.",
+   "muc_tieu": [
+    "Tìm và vẽ ít nhất 2 dấu vết; xếp đúng 4 giai đoạn trứng, sâu, nhộng, bướm; so được vòng đời bướm với vòng đời muỗi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-92/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-92/"
   },
   {
    "id": "nk-b/nk-01",
