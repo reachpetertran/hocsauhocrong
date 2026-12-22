@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 527,
+ "so_bai": 535,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -5645,6 +5645,51 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-78/"
   },
   {
+   "id": "kh-c/kh-79",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Rửa tay chỉ bằng nước có đủ sạch không?",
+   "mo_ta": "Dùng dầu ăn và bột quế làm \"vi khuẩn giả\" để thấy vì sao cần xà phòng và chà đủ lâu; biết vi khuẩn quá nhỏ, phải dùng kính hiển vi mới thấy.",
+   "muc_tieu": [
+    "Làm 2 lần rửa so sánh và nói kết quả; rửa tay đủ các bước với xà phòng, chà ít nhất 20 giây; kể 4 lúc cần rửa tay"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-79/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-79/"
+  },
+  {
+   "id": "kh-c/kh-80",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Sữa thành sữa chua: ai làm việc đó?",
+   "mo_ta": "Quan sát bố mẹ làm sữa chua ở nhà, ghi sự thay đổi sau vài giờ, và hiểu vi khuẩn có ích làm sữa đặc lại, chua đi.",
+   "muc_tieu": [
+    "Ghi đúng 3 lần quan sát (lúc đầu, giữa, cuối) về độ đặc và mùi; nói được vai trò của hộp sữa chua cái và chỗ ủ ấm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-80/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-80/"
+  },
+  {
+   "id": "kh-c/kh-81",
+   "khoa": "kh-c",
+   "cap": 5,
+   "tieu_de": "Hắt hơi vào khuỷu tay: giọt bắn đi bao xa?",
+   "mo_ta": "Dùng bình xịt nước làm \"cú hắt hơi\" lên giấy để thấy giọt bắn xa, rồi lập bảng đường lây (tay, thức ăn, nước, giọt bắn) và cách chặn mỗi đường.",
+   "muc_tieu": [
+    "Đo và so giọt bắn khi xịt trống và khi che; xếp đúng 4/4 đường lây với cách chặn; nói 3 việc nhà mình làm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-81/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-81/"
+  },
+  {
    "id": "nk-b/nk-01",
    "khoa": "nk-b",
    "cap": 1,
@@ -7908,6 +7953,81 @@
    "url": "https://hocsauhocrong.com/toan/toan-82/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-82/"
+  },
+  {
+   "id": "toan-c/toan-83",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Mở hộp kem đánh răng ra thì được hình gì?",
+   "mo_ta": "Mở phẳng hộp giấy thật để thấy hình khai triển của hình hộp chữ nhật, thử gấp 3 hình khai triển lập phương, và tìm hình khai triển của lõi giấy hình trụ.",
+   "muc_tieu": [
+    "Vẽ đúng hình khai triển của 1 hộp thật; đoán đúng 2/3 hình 6 ô có gấp được thành lập phương không, rồi gấp kiểm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-83/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-83/"
+  },
+  {
+   "id": "toan-c/toan-84",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Bọc hộp quà hết bao nhiêu giấy?",
+   "mo_ta": "Đo một hộp thật, tính diện tích xung quanh (4 mặt bên) và toàn phần (thêm 2 đáy), rồi so với giấy cần để bọc.",
+   "muc_tieu": [
+    "Tính đúng diện tích xung quanh và toàn phần của 1 hộp thật và 2/3 bài tập; nói được hai loại diện tích khác nhau ở đâu"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-84/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-84/"
+  },
+  {
+   "id": "toan-c/toan-85",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Hộp đựng cơm chứa được bao nhiêu nước?",
+   "mo_ta": "Tính thể tích hình hộp bằng dài × rộng × cao, đo lòng một hộp nhựa thật, đổi ra lít, rồi đổ nước bằng cốc đong để kiểm.",
+   "muc_tieu": [
+    "Tính đúng thể tích 3/4 hình hộp, lập phương; ước lượng thể tích 1 hộp thật lệch dưới 20% so với lần đong kiểm"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-85/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-85/"
+  },
+  {
+   "id": "toan-c/toan-86",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Đạp xe 30 phút được bao xa?",
+   "mo_ta": "Cộng trừ số đo thời gian, rồi dùng quãng đường = vận tốc × thời gian và hai công thức đảo cho một chuyến đi giả định.",
+   "muc_tieu": [
+    "Cộng đúng 2/2 số đo thời gian có đổi 60 phút; giải đúng 3/4 bài tìm quãng đường, thời gian hoặc vận tốc"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-86/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-86/"
+  },
+  {
+   "id": "toan-c/toan-87",
+   "khoa": "toan-c",
+   "cap": 7,
+   "tieu_de": "Tung đồng xu 20 lần: mặt ngửa ra mấy lần?",
+   "mo_ta": "Tung đồng xu và rút thẻ màu nhiều lần, ghi bảng kiểm đếm, tính tỉ số số lần xuất hiện trên tổng số lần, rồi so kết quả 20 lần và 60 lần của cả nhà.",
+   "muc_tieu": [
+    "Ghi bảng kiểm đếm đủ 20 lần tung; viết đúng tỉ số số lần mặt ngửa so với tổng (phân số và phần trăm); nói được vì sao kết quả của hai người khác nhau"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-87/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-87/"
   }
  ]
 }
