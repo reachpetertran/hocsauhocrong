@@ -79,6 +79,9 @@ mach:
           - [toan-55, "5 cái nắp nặng 20 g, 12 cái nặng bao nhiêu?", "Rút về đơn vị bằng 2 bước, cân kiểm lệch không quá 2 g", "5 caps weigh 20 g. How much do 12 weigh?", "Solve unit-rate problems in 2 steps and check on the scale within 2 g"]
           - [toan-56, "Nhân với 10, chữ số đi đâu?", "Dời thẻ chữ số trên bảng hàng, đúng 5/6 phép tính", "Multiply by 10: where do the digits go?", "Move digit cards on a place-value chart; 5 of 6 right"]
           - [toan-57, "Khay kẹo hai màu: đếm cả khay hay đếm từng màu?", "Đếm 2 cách ra cùng kết quả, viết a × (b + c) = a × b + a × c", "A two-colour tray: count the whole tray or each colour?", "Count 2 ways with the same total; write a × (b + c) = a × b + a × c"]
+          - [toan-58, "1/2 cái bánh và 2/4 cái bánh: ai được nhiều hơn?", "Tìm 3 phân số bằng 1/2, rút gọn đúng 4/5 phân số", "Half a cake or two quarters: who gets more?", "Find 3 fractions equal to 1/2; simplify 4 of 5 correctly"]
+          - [toan-59, "2/3 hay 3/4 cái bánh lớn hơn? Cắt cho cùng cỡ miếng", "Quy đồng mẫu số, so đúng 3/3 cặp", "Which is bigger, 2/3 or 3/4 of a cake? Cut the pieces the same size", "Use common denominators; compare all 3 pairs correctly"]
+          - [toan-60, "Bánh pizza giấy: 1/4 cộng 2/4, rồi 1/2 cộng 1/4", "Cộng, trừ đúng 5/6 phép tính phân số, kiểm bằng miếng giấy", "Paper pizza: 1/4 plus 2/4, then 1/2 plus 1/4", "Add and subtract 5 of 6 fractions correctly, checked with paper slices"]
       - ten: "Bậc D (lớp 6–9) · Cấp 1 · Tỉ số và số âm"
         ten_en: "Level D (grades 6–9) · Level 1 · Ratios and negative numbers"
         bai:
@@ -184,6 +187,9 @@ mach:
           - [kh-49, "Lọc nước đục: nước trong rồi có uống được không?", "Làm bộ lọc 3 lớp, so 2 cốc, nói vì sao chưa uống được", "Filtering muddy water: once it looks clear, can we drink it?", "Build a 3-layer filter, compare 2 cups, say why it is not yet safe to drink"]
           - [kh-50, "Cốc rỗng có thật sự rỗng không?", "Thí nghiệm cốc úp 2 lần, 2 bằng chứng không khí chiếm chỗ", "Is an empty cup really empty?", "Upside-down cup test twice; 2 pieces of evidence that air takes up space"]
           - [kh-51, "Ánh sáng đi qua được những vật nào?", "Xếp 8 vật vào 3 nhóm, đúng ít nhất 7/8", "Which things does light pass through?", "Sort 8 objects into 3 groups, at least 7 right"]
+          - [kh-52, "Áp tai xuống bàn: tiếng gõ to hơn hay nhỏ hơn?", "3 phép thử nghe, nói âm thanh truyền qua chất rắn và không khí", "Ear on the table: is the tapping louder or quieter?", "3 listening tests; say sound travels through solids and air"]
+          - [kh-53, "Thìa nào ấm lên nhanh nhất?", "Xếp đúng 3 thìa theo độ ấm nhanh, nói 1 đồ bếp dẫn nhiệt kém", "Which spoon warms up fastest?", "Order 3 spoons correctly; name 1 kitchen item that is a poor conductor"]
+          - [kh-54, "Cây trong hộp tối 7 ngày sẽ thế nào?", "Thí nghiệm 2 chậu chỉ khác ánh sáng, ghi 7 ngày, kết luận có bằng chứng", "What happens to a plant kept in a dark box for 7 days?", "2-pot test differing only in light; 7-day record; conclude with evidence"]
       - ten: "Bậc D (lớp 6–9) · Cấp 1 · Hỗn hợp, bay hơi, biến dạng"
         ten_en: "Level D (grades 6–9) · Level 1 · Mixtures, evaporation, stretching"
         bai:

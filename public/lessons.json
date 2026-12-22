@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 457,
+ "so_bai": 463,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4670,6 +4670,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-16/"
   },
   {
+   "id": "kh-c/kh-52",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Áp tai xuống bàn: tiếng gõ to hơn hay nhỏ hơn?",
+   "mo_ta": "Nghe tiếng gõ qua không khí, qua mặt bàn gỗ và qua điện thoại cốc giấy có dây; nói âm thanh truyền qua chất rắn, chất lỏng, chất khí.",
+   "muc_tieu": [
+    "Làm 3 phép thử nghe (không khí, bàn gỗ, cốc có dây), ghi to hay nhỏ; nói được âm thanh truyền qua chất rắn và không khí kèm 1 bằng chứng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-52/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-52/"
+  },
+  {
    "id": "kh-d/kh-17",
    "khoa": "kh-d",
    "cap": 2,
@@ -4685,6 +4700,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-17/"
   },
   {
+   "id": "kh-c/kh-53",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Thìa nào ấm lên nhanh nhất?",
+   "mo_ta": "Đặt thìa inox, thìa nhựa, thìa gỗ vào cốc nước ấm từ vòi, sờ đầu thìa sau 1 và 3 phút; chia vật dẫn nhiệt tốt và dẫn nhiệt kém.",
+   "muc_tieu": [
+    "Thử 3 thìa, xếp đúng thứ tự ấm nhanh đến chậm; nói được 1 đồ dùng trong bếp dùng vật dẫn nhiệt kém và vì sao"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-53/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-53/"
+  },
+  {
    "id": "kh-d/kh-18",
    "khoa": "kh-d",
    "cap": 2,
@@ -4698,6 +4728,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-18/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-18/"
+  },
+  {
+   "id": "kh-c/kh-54",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Cây trong hộp tối 7 ngày sẽ thế nào?",
+   "mo_ta": "Trồng 2 chậu cây giống nhau, một chậu úp hộp tối, một chậu để sáng, tưới như nhau 7 ngày; ghi màu lá, chiều cao và nói cây cần ánh sáng.",
+   "muc_tieu": [
+    "Làm thí nghiệm 2 chậu chỉ khác ánh sáng, ghi 7 ngày (màu lá, chiều cao); nói được 1 điều kiện giữ giống nhau và kết luận có bằng chứng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-54/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-54/"
   },
   {
    "id": "kh-d/kh-19",
@@ -6858,6 +6903,51 @@
    "url": "https://hocsauhocrong.com/toan/toan-57/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-57/"
+  },
+  {
+   "id": "toan-c/toan-58",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "1/2 cái bánh và 2/4 cái bánh: ai được nhiều hơn?",
+   "mo_ta": "Gấp băng giấy để thấy 1/2 = 2/4 = 4/8, rồi rút gọn phân số bằng cách chia tử và mẫu cho cùng một số.",
+   "muc_tieu": [
+    "Tìm 3 phân số bằng 1/2 bằng băng giấy; rút gọn đúng 4/5 phân số và nói được vì sao chia cả tử và mẫu"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-58/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-58/"
+  },
+  {
+   "id": "toan-c/toan-59",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "2/3 hay 3/4 cái bánh lớn hơn? Cắt cho cùng cỡ miếng",
+   "mo_ta": "Dùng băng giấy chia 12 phần để đổi 2/3 và 3/4 về cùng mẫu số, rồi so sánh.",
+   "muc_tieu": [
+    "Quy đồng mẫu số 3 cặp phân số bằng băng giấy và bằng phép nhân; so sánh đúng 3/3 cặp"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-59/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-59/"
+  },
+  {
+   "id": "toan-c/toan-60",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "Bánh pizza giấy: 1/4 cộng 2/4, rồi 1/2 cộng 1/4",
+   "mo_ta": "Cộng, trừ phân số bằng đĩa giấy cắt miếng: cùng mẫu số thì cộng tử, khác mẫu số thì quy đồng trước.",
+   "muc_tieu": [
+    "Cộng, trừ đúng 5/6 phép tính phân số (3 cùng mẫu, 3 khác mẫu), mỗi phép kiểm bằng miếng giấy"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-60/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-60/"
   }
  ]
 }
