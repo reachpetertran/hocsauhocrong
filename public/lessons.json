@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 595,
+ "so_bai": 601,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4158,6 +4158,96 @@
    "url": "https://hocsauhocrong.com/doc-p4c/doc-44/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-44/"
+  },
+  {
+   "id": "doc-d/doc-45",
+   "khoa": "doc-d",
+   "cap": 1,
+   "tieu_de": "Kể lại một trải nghiệm: ngôi thứ nhất, đúng trình tự, có cảm xúc",
+   "mo_ta": "Đọc một bài kể trải nghiệm mẫu tự viết, tìm ngôi kể, trình tự và câu bộc lộ cảm xúc, rồi viết bài kể một trải nghiệm của con.",
+   "muc_tieu": [
+    "Chỉ đúng ngôi kể, 3 mốc trình tự và 2 câu cảm xúc trong bài mẫu; viết bài 15–20 câu kể một trải nghiệm, xưng \"tôi\" hoặc \"mình\", có mở bài, thân bài theo trình tự, kết bài nói điều mình rút ra"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-45/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-45/"
+  },
+  {
+   "id": "doc-d/doc-46",
+   "khoa": "doc-d",
+   "cap": 1,
+   "tieu_de": "Viết đoạn văn cảm xúc về một bài thơ",
+   "mo_ta": "Đọc một bài thơ ngắn tự viết có kể và tả, tìm chi tiết gây cảm xúc, rồi viết đoạn văn 7–10 câu nói cảm xúc của mình, có dẫn câu thơ.",
+   "muc_tieu": [
+    "Chỉ đúng 2 chi tiết kể và 2 chi tiết tả trong bài thơ; viết đoạn 7–10 câu có câu mở đoạn, ít nhất 2 câu thơ được dẫn trong ngoặc kép, và câu kết đoạn"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-46/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-46/"
+  },
+  {
+   "id": "doc-d/doc-47",
+   "khoa": "doc-d",
+   "cap": 1,
+   "tieu_de": "Trình bày ý kiến về một chuyện trong nhà: ý kiến, lí lẽ, bằng chứng",
+   "mo_ta": "Chọn một chuyện trong nhà (giờ dùng điện thoại, chia việc nhà), nói ý kiến 2 phút có lí lẽ và bằng chứng, nghe ý kiến khác và đáp lại lịch sự.",
+   "muc_tieu": [
+    "Nói 2 phút có 1 ý kiến rõ, 2 lí lẽ, mỗi lí lẽ 1 bằng chứng; nhắc lại đúng ý kiến của người khác trước khi đáp lại"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-47/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-47/"
+  },
+  {
+   "id": "doc-d/doc-48",
+   "khoa": "doc-d",
+   "cap": 1,
+   "tieu_de": "Tập làm thơ lục bát: đếm tiếng, gieo vần, đặt thanh",
+   "mo_ta": "Đọc 4 câu lục bát tự viết, đếm tiếng, tìm vần và thanh bằng trắc ở tiếng 2, 4, 6, 8, rồi làm 4 câu lục bát về nhà mình.",
+   "muc_tieu": [
+    "Chỉ đúng vị trí vần (tiếng 6 câu lục với tiếng 6 câu bát; tiếng 8 câu bát với tiếng 6 câu lục tiếp) và thanh ở tiếng 2, 4, 6 trong bài mẫu; làm 4 câu lục bát đúng số tiếng và đúng vần"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-48/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-48/"
+  },
+  {
+   "id": "doc-d/doc-49",
+   "khoa": "doc-d",
+   "cap": 1,
+   "tieu_de": "Tả cảnh sinh hoạt: không gian, người, âm thanh, theo trình tự",
+   "mo_ta": "Quan sát một cảnh sinh hoạt thật (bữa cơm tối, góc chợ sáng), ghi theo 4 cột thấy, nghe, ngửi, người làm gì, rồi viết bài tả có trình tự.",
+   "muc_tieu": [
+    "Ghi ít nhất 12 chi tiết quan sát ở 4 cột; viết bài 15–20 câu tả cảnh sinh hoạt theo một trình tự rõ (thời gian hoặc không gian), có ít nhất 2 hình ảnh so sánh"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-49/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-49/"
+  },
+  {
+   "id": "doc-d/doc-50",
+   "khoa": "doc-d",
+   "cap": 1,
+   "tieu_de": "Thuật lại một sự kiện: ai, gì, khi nào, ở đâu, diễn ra thế nào",
+   "mo_ta": "Chọn một sự kiện đã tham dự (lễ khai giảng, ngày hội ở trường, giỗ tổ trong nhà), ghi 6 câu hỏi, rồi viết bài thuyết minh thuật lại theo trình tự, không bịa chi tiết.",
+   "muc_tieu": [
+    "Trả lời đủ 6 câu hỏi (ai, gì, khi nào, ở đâu, vì sao, diễn ra thế nào) cho sự kiện; viết bài 15–20 câu thuật lại theo trình tự thời gian, mỗi số liệu có nguồn (con thấy, hỏi ai)"
+   ],
+   "tuoi": "12-15",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/doc-p4c/doc-50/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/reading-p4c/doc-50/"
   },
   {
    "id": "su-c/su-01",
