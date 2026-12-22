@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 577,
+ "so_bai": 583,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -8658,6 +8658,96 @@
    "url": "https://hocsauhocrong.com/toan/toan-99/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-99/"
+  },
+  {
+   "id": "toan-c/toan-100",
+   "khoa": "toan-c",
+   "cap": 10,
+   "tieu_de": "Vẽ phòng của con theo tỉ lệ 1 : 50",
+   "mo_ta": "Đo phòng và đồ đạc thật, đổi sang độ dài trên giấy theo tỉ lệ 1 : 50, vẽ sơ đồ, rồi dùng sơ đồ thử xếp lại đồ đạc.",
+   "muc_tieu": [
+    "Đổi đúng 4/5 độ dài thật sang độ dài trên giấy; vẽ sơ đồ phòng có ít nhất 3 đồ vật đúng tỉ lệ; đọc ngược được 1 độ dài từ sơ đồ ra độ dài thật"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-100/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-100/"
+  },
+  {
+   "id": "toan-c/toan-101",
+   "khoa": "toan-c",
+   "cap": 10,
+   "tieu_de": "Cạnh gấp đôi, thể tích gấp mấy lần?",
+   "mo_ta": "Xếp khối lập phương nhỏ thành lập phương cạnh 2, cạnh 3, đếm số khối, rồi tìm quy tắc thể tích = cạnh × cạnh × cạnh và vì sao cạnh gấp đôi thì thể tích gấp 8.",
+   "muc_tieu": [
+    "Xếp đúng 2 lập phương và đếm đúng số khối; tính đúng 3/4 thể tích lập phương; giải thích được vì sao cạnh gấp đôi thì thể tích gấp 8"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-101/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-101/"
+  },
+  {
+   "id": "toan-c/toan-102",
+   "khoa": "toan-c",
+   "cap": 10,
+   "tieu_de": "Hòn sỏi chiếm bao nhiêu chỗ? Đo bằng nước dâng",
+   "mo_ta": "Thả vật không thấm nước vào cốc đong, đọc mức nước dâng để tìm thể tích vật có hình dạng lạ, rồi so với ước lượng trước.",
+   "muc_tieu": [
+    "Đo đúng thể tích 3 vật bằng nước dâng (1 ml = 1 cm³); ước lượng trước và tính độ chênh; nói được vì sao không đo được thể tích bằng thước với hòn sỏi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-102/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-102/"
+  },
+  {
+   "id": "toan-c/toan-103",
+   "khoa": "toan-c",
+   "cap": 10,
+   "tieu_de": "Tung xúc xắc 30 lần: mặt 6 ra mấy phần?",
+   "mo_ta": "Tung xúc xắc 30 lần, ghi kiểm đếm, tính tỉ số số lần ra mặt 6 và mặt chẵn so với tổng số lần, rồi gộp kết quả cả nhà để so.",
+   "muc_tieu": [
+    "Tung đủ 30 lần và ghi kiểm đếm đúng; viết đúng 2 tỉ số dạng phân số; nói được vì sao gộp nhiều lần tung thì tỉ số ổn định hơn"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-103/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-103/"
+  },
+  {
+   "id": "toan-c/toan-104",
+   "khoa": "toan-c",
+   "cap": 10,
+   "tieu_de": "Săn hình quanh nhà: tính diện tích 5 hình",
+   "mo_ta": "Tìm quanh nhà hoặc cắt giấy 5 hình (chữ nhật, vuông, tam giác, thang, tròn), đo, chọn đúng công thức và tính diện tích, rồi xếp từ nhỏ đến lớn.",
+   "muc_tieu": [
+    "Gọi đúng tên và công thức của 5 hình; tính đúng 4/5 diện tích; xếp đúng thứ tự diện tích"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-104/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-104/"
+  },
+  {
+   "id": "toan-c/toan-105",
+   "khoa": "toan-c",
+   "cap": 10,
+   "tieu_de": "Pha nước chanh cho 8 người: đổi đơn vị thế nào?",
+   "mo_ta": "Lập kế hoạch pha nước chanh cho 8 người: tính lít, gam, số quả và thời gian, đổi giữa ml – lít, g – kg, giờ – phút, rồi làm thật cùng bố mẹ.",
+   "muc_tieu": [
+    "Tính đúng 4/5 số đo trong kế hoạch có đổi đơn vị; làm thật và so lượng thật với kế hoạch"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-105/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-105/"
   }
  ]
 }
