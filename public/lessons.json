@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 496,
+ "so_bai": 505,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -5405,6 +5405,66 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-36/"
   },
   {
+   "id": "kh-c/kh-67",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Lắc đất trong lọ nước: đất gồm những gì?",
+   "mo_ta": "Lắc một nắm đất vườn trong lọ nước, để lắng thành lớp, gọi tên sỏi, cát, bùn và mùn, rồi nói vì sao đất có mùn tốt cho cây.",
+   "muc_tieu": [
+    "Vẽ và gọi đúng ít nhất 3 lớp trong lọ đất đã lắng; nói được 2 thành phần của đất giúp cây sống"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-67/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-67/"
+  },
+  {
+   "id": "kh-c/kh-68",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Khay đất có cỏ và khay đất trống: mưa trôi bên nào?",
+   "mo_ta": "Làm mô hình 2 khay đất nghiêng, một có cỏ, một trống, tưới như mưa, so nước chảy ra và đất bị cuốn đi; nói cách giữ đất.",
+   "muc_tieu": [
+    "Thử công bằng 2 khay (chỉ khác có cỏ hay không), so đúng độ đục của nước hứng; nói 3 cách giảm xói mòn đất"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-68/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-68/"
+  },
+  {
+   "id": "kh-c/kh-69",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Nước, đá, không khí: cái nào giữ hình, cái nào nén được?",
+   "mo_ta": "Thử 3 thể của chất với đá viên, nước đổ vào bình khác hình, và xi lanh nhựa không kim bịt đầu, rồi lập bảng hình dạng, thể tích, nén được hay không.",
+   "muc_tieu": [
+    "Điền đúng bảng 3 thể (hình dạng, thể tích, nén được) cho 6 vật; nói được 1 ví dụ chất đổi thể trong nhà"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-69/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-69/"
+  },
+  {
+   "id": "kh-c/kh-70",
+   "khoa": "kh-c",
+   "cap": 4,
+   "tieu_de": "Táo thâm, giấy xé: cái nào tạo ra chất mới?",
+   "mo_ta": "Quan sát 4 thay đổi an toàn trong bếp (xé giấy, đá tan, táo cắt để ngoài, sữa gặp nước cốt chanh), chia thành biến đổi lí học và biến đổi hóa học.",
+   "muc_tieu": [
+    "Xếp đúng 5/6 thay đổi vào \"chỉ đổi hình dạng, thể\" hay \"tạo ra chất mới\"; nêu được 1 dấu hiệu có chất mới (đổi màu, vón, mùi lạ, sủi bọt)"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-70/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-70/"
+  },
+  {
    "id": "nk-b/nk-01",
    "khoa": "nk-b",
    "cap": 1,
@@ -7443,6 +7503,81 @@
    "url": "https://hocsauhocrong.com/toan/toan-67/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-67/"
+  },
+  {
+   "id": "toan-c/toan-68",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "2 cái bánh và 3/4 cái: viết thành một số thế nào?",
+   "mo_ta": "Ghép bánh giấy thành hỗn số, đổi hỗn số ra phân số và ngược lại, rồi đo đồ vật bằng gang tay có phần lẻ.",
+   "muc_tieu": [
+    "Đổi đúng 4/5 hỗn số sang phân số và ngược lại; đọc và viết đúng hỗn số khi đo một đồ vật"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-68/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-68/"
+  },
+  {
+   "id": "toan-c/toan-69",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "Cao 1,37 m: nói gọn là bao nhiêu?",
+   "mo_ta": "Đo chiều cao, cân nặng trong nhà ra số thập phân, làm tròn đến hàng đơn vị và hàng phần mười trên tia số, rồi nói khi nào nên làm tròn.",
+   "muc_tieu": [
+    "Làm tròn đúng 5/6 số thập phân đến hàng đơn vị hoặc hàng phần mười; nói được 1 lúc nên làm tròn và 1 lúc không nên"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-69/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-69/"
+  },
+  {
+   "id": "toan-c/toan-70",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "1 héc-ta to bằng mấy cái sân?",
+   "mo_ta": "Từ m² đã biết, dựng hình ảnh héc-ta (100 m × 100 m) và ki-lô-mét vuông bằng bước chân và bản đồ, rồi đổi giữa m², ha, km².",
+   "muc_tieu": [
+    "Đổi đúng 4/5 số đo giữa m², ha, km²; nói được 1 ha là hình vuông cạnh 100 m"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-70/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-70/"
+  },
+  {
+   "id": "toan-c/toan-71",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "1,25 kg và 0,8 kg: cộng thế nào cho đúng?",
+   "mo_ta": "Cộng, trừ số thập phân bằng cách thẳng cột dấu phẩy, kiểm bằng cân và bằng ước lượng làm tròn.",
+   "muc_tieu": [
+    "Cộng, trừ đúng 5/6 phép tính số thập phân, đặt dấu phẩy thẳng cột; ước lượng trước để phát hiện kết quả vô lý"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-71/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-71/"
+  },
+  {
+   "id": "toan-c/toan-72",
+   "khoa": "toan-c",
+   "cap": 6,
+   "tieu_de": "0,5 × 0,4 sao lại nhỏ hơn cả hai số?",
+   "mo_ta": "Nhân số thập phân với số tự nhiên và với số thập phân bằng lưới 10 × 10 ô và đặt tính, đếm chữ số sau dấu phẩy, kiểm bằng ước lượng.",
+   "muc_tieu": [
+    "Nhân đúng 4/5 phép nhân số thập phân; giải thích bằng lưới ô vì sao nhân với số nhỏ hơn 1 thì kết quả nhỏ đi"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-72/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-72/"
   }
  ]
 }
