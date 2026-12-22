@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "hocsauhocrong.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 451,
+ "so_bai": 457,
  "bai": [
   {
    "id": "chcn/ch-01",
@@ -4580,6 +4580,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-13/"
   },
   {
+   "id": "kh-c/kh-49",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Lọc nước đục: nước trong rồi có uống được không?",
+   "mo_ta": "Làm bộ lọc bằng chai, vải, cát, sỏi; lọc nước đục; so trước và sau; nói vì sao nước trong vẫn chưa uống được.",
+   "muc_tieu": [
+    "Làm bộ lọc 3 lớp, lọc 1 cốc nước đục, so 2 cốc theo 2 tiêu chí (màu, cặn); nói được 1 lý do nước lọc xong vẫn chưa uống được"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-49/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-49/"
+  },
+  {
    "id": "kh-d/kh-14",
    "khoa": "kh-d",
    "cap": 1,
@@ -4595,6 +4610,21 @@
    "url_en": "https://hocsauhocrong.com/en/science/kh-14/"
   },
   {
+   "id": "kh-c/kh-50",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Cốc rỗng có thật sự rỗng không?",
+   "mo_ta": "Úp cốc có giấy khô xuống chậu nước, giấy không ướt; nghiêng cốc, bọt khí thoát ra; nói không khí chiếm chỗ.",
+   "muc_tieu": [
+    "Làm thí nghiệm cốc úp 2 lần (thẳng và nghiêng), ghi đúng giấy khô hay ướt; nói được \"không khí có thật và chiếm chỗ\" kèm 2 bằng chứng"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-50/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-50/"
+  },
+  {
    "id": "kh-d/kh-15",
    "khoa": "kh-d",
    "cap": 1,
@@ -4608,6 +4638,21 @@
    "url": "https://hocsauhocrong.com/khoa-hoc/kh-15/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/science/kh-15/"
+  },
+  {
+   "id": "kh-c/kh-51",
+   "khoa": "kh-c",
+   "cap": 3,
+   "tieu_de": "Ánh sáng đi qua được những vật nào?",
+   "mo_ta": "Chiếu đèn pin qua 8 vật trong nhà, chia 3 nhóm: cho ánh sáng đi qua, cho đi qua một phần, chắn ánh sáng; xem bóng của từng nhóm.",
+   "muc_tieu": [
+    "Thử 8 vật, xếp đúng vào 3 nhóm (trong suốt, mờ, cản sáng) ít nhất 7/8; nói được vật cản sáng tạo bóng tối rõ nhất"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/khoa-hoc/kh-51/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/science/kh-51/"
   },
   {
    "id": "kh-d/kh-16",
@@ -6768,6 +6813,51 @@
    "url": "https://hocsauhocrong.com/toan/toan-54/",
    "chua_day_thu": true,
    "url_en": "https://hocsauhocrong.com/en/math/toan-54/"
+  },
+  {
+   "id": "toan-c/toan-55",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "5 cái nắp nặng 20 g, 12 cái nặng bao nhiêu?",
+   "mo_ta": "Cân một nhóm nắp chai giống nhau, tìm một cái nặng bao nhiêu, rồi tính và cân kiểm cho số nắp khác.",
+   "muc_tieu": [
+    "Tính đúng 2 bài rút về đơn vị bằng 2 bước (tìm 1 phần, rồi nhân), và cân kiểm lệch không quá 2 g"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-55/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-55/"
+  },
+  {
+   "id": "toan-c/toan-56",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "Nhân với 10, chữ số đi đâu?",
+   "mo_ta": "Xếp thẻ chữ số trên bảng hàng, nhân và chia với 10, 100, 1 000, rồi kiểm bằng đếm nhóm hạt đậu.",
+   "muc_tieu": [
+    "Nói được nhân với 10 thì mỗi chữ số dời sang trái 1 hàng; tính đúng 5/6 phép nhân, chia với 10, 100, 1 000"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-56/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-56/"
+  },
+  {
+   "id": "toan-c/toan-57",
+   "khoa": "toan-c",
+   "cap": 5,
+   "tieu_de": "Khay kẹo hai màu: đếm cả khay hay đếm từng màu?",
+   "mo_ta": "Xếp khay hạt hai màu thành hàng, đếm theo 2 cách, rồi viết 4 × (3 + 2) = 4 × 3 + 4 × 2.",
+   "muc_tieu": [
+    "Xếp và đếm khay hai màu bằng 2 cách ra cùng kết quả; viết đúng 2 đẳng thức dạng a × (b + c) = a × b + a × c"
+   ],
+   "tuoi": "9-11",
+   "phut": 25,
+   "url": "https://hocsauhocrong.com/toan/toan-57/",
+   "chua_day_thu": true,
+   "url_en": "https://hocsauhocrong.com/en/math/toan-57/"
   }
  ]
 }

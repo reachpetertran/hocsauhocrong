@@ -73,6 +73,12 @@ mach:
           - [toan-52, "Một ngày 24 giờ của con chia thế nào?", "Vẽ biểu đồ hình quạt 24 phần, nói 6 giờ là 25% của ngày", "How is your 24-hour day divided up?", "Draw a 24-part pie chart and say 6 hours is 25% of a day"]
           - [toan-53, "Trên bản đồ 1 cm, ngoài đời bao xa?", "Vẽ phòng tỉ lệ 1 : 100, đọc ngược 3 khoảng cách, đo kiểm lệch dưới 30 cm", "1 cm on the map: how far in real life?", "Draw a room at 1 : 100, read 3 distances back, check within 30 cm"]
           - [toan-54, "Chia 20 nắp chai theo tỉ số 2 : 3 thế nào?", "Chia đồ thật theo tỉ số, làm 1 bài tổng–tỉ và 1 bài hiệu–tỉ", "How do we share 20 bottle caps in the ratio 2 : 3?", "Share real objects in a ratio; solve 1 sum-and-ratio and 1 difference-and-ratio problem"]
+      - ten: "Bậc C · Cấp 5 · Nhân, chia, phân số (lớp 4 học kỳ 2)"
+        ten_en: "Level C · Level 5 · Multiplying, dividing, fractions (grade 4, term 2)"
+        bai:
+          - [toan-55, "5 cái nắp nặng 20 g, 12 cái nặng bao nhiêu?", "Rút về đơn vị bằng 2 bước, cân kiểm lệch không quá 2 g", "5 caps weigh 20 g. How much do 12 weigh?", "Solve unit-rate problems in 2 steps and check on the scale within 2 g"]
+          - [toan-56, "Nhân với 10, chữ số đi đâu?", "Dời thẻ chữ số trên bảng hàng, đúng 5/6 phép tính", "Multiply by 10: where do the digits go?", "Move digit cards on a place-value chart; 5 of 6 right"]
+          - [toan-57, "Khay kẹo hai màu: đếm cả khay hay đếm từng màu?", "Đếm 2 cách ra cùng kết quả, viết a × (b + c) = a × b + a × c", "A two-colour tray: count the whole tray or each colour?", "Count 2 ways with the same total; write a × (b + c) = a × b + a × c"]
       - ten: "Bậc D (lớp 6–9) · Cấp 1 · Tỉ số và số âm"
         ten_en: "Level D (grades 6–9) · Level 1 · Ratios and negative numbers"
         bai:
@@ -172,6 +178,12 @@ mach:
           - [kh-10, "Phổi thổi ra được bao nhiêu hơi?", "Đo 2 lần, so sánh", "How much air can your lungs blow out?", "Measure twice and compare"]
           - [kh-11, "Hạt đậu cần gì để nảy mầm?", "Thử 3 điều kiện, ghi nhật ký 7 ngày", "What does a bean need to sprout?", "Test 3 conditions and keep a 7-day log"]
           - [kh-12, "Bánh mì để lâu có gì lạ?", "Quan sát qua túi kín, ghi 5 ngày", "What happens to old bread?", "Observe through a sealed bag for 5 days"]
+      - ten: "Bậc C · Cấp 3 · Nước, không khí, ánh sáng (lớp 4)"
+        ten_en: "Level C · Level 3 · Water, air, light (grade 4)"
+        bai:
+          - [kh-49, "Lọc nước đục: nước trong rồi có uống được không?", "Làm bộ lọc 3 lớp, so 2 cốc, nói vì sao chưa uống được", "Filtering muddy water: once it looks clear, can we drink it?", "Build a 3-layer filter, compare 2 cups, say why it is not yet safe to drink"]
+          - [kh-50, "Cốc rỗng có thật sự rỗng không?", "Thí nghiệm cốc úp 2 lần, 2 bằng chứng không khí chiếm chỗ", "Is an empty cup really empty?", "Upside-down cup test twice; 2 pieces of evidence that air takes up space"]
+          - [kh-51, "Ánh sáng đi qua được những vật nào?", "Xếp 8 vật vào 3 nhóm, đúng ít nhất 7/8", "Which things does light pass through?", "Sort 8 objects into 3 groups, at least 7 right"]
       - ten: "Bậc D (lớp 6–9) · Cấp 1 · Hỗn hợp, bay hơi, biến dạng"
         ten_en: "Level D (grades 6–9) · Level 1 · Mixtures, evaporation, stretching"
         bai:
