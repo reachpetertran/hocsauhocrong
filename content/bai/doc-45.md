@@ -39,7 +39,7 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Làm (10 phút)**
 
-1. Đọc bài mẫu tự viết: "Lần đầu tôi tự đi chợ là một sáng thứ bảy. Mẹ đưa tôi danh sách bốn món và năm mươi nghìn. Ra đến cổng chợ, tôi thấy tim đập nhanh vì người đông quá. Tôi mua rau trước, rồi lúng túng ở hàng cá vì không biết chọn con nào. Cô bán hàng chỉ cho tôi cách nhìn mắt cá. Về đến nhà, tôi còn dư ba nghìn và quên mua hành. Mẹ cười, bảo lần sau ghi danh sách theo thứ tự hàng trong chợ. Từ hôm đó, tôi thấy đi chợ không đáng sợ nữa."
+1. Đọc bài mẫu tự viết: "Lần đầu tôi tự đi chợ là một sáng thứ bảy. Mẹ đưa tôi danh sách bốn món và năm mươi nghìn. Ra cổng chợ, tim tôi đập nhanh vì người đông quá. Tôi mua rau trước, rồi lúng túng ở hàng cá. Cô bán hàng chỉ tôi cách nhìn mắt cá. Về đến nhà, tôi còn dư ba nghìn và quên mua hành. Mẹ cười, bảo lần sau ghi danh sách theo thứ tự hàng trong chợ. Từ hôm đó, tôi thấy đi chợ không đáng sợ nữa."
 2. Gạch ngôi kể (tôi). Đánh số 3 mốc trình tự (ra cổng chợ, hàng cá, về nhà). Tô màu 2 câu cảm xúc.
 3. Con chọn 1 trải nghiệm của mình (lần đầu làm một việc, một lần sai rồi sửa). Ghi 4 mốc theo thứ tự.
 4. Viết bài 15–20 câu: mở bài giới thiệu trải nghiệm; thân bài kể theo mốc, xen 2–3 câu cảm xúc; kết bài nói điều mình rút ra.
@@ -59,9 +59,9 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Bản 10 phút:** câu hỏi đoán, bước 1–3, câu kiểm tra.
 
-**Em nhỏ ngồi cùng:** em kể một chuyện ngắn bằng lời, anh chị ghi giúp.
+**Em nhỏ ngồi cùng:** em kể một chuyện ngắn, anh chị ghi giúp.
 
-**Nối rộng:** giữ một sổ trải nghiệm, mỗi tháng viết 1 bài. Bài sau: cảm xúc về một bài thơ (doc-46).
+**Nối rộng:** mỗi tháng viết 1 bài trải nghiệm. Bài sau: doc-46.
 
 ---
 *Nguồn: Peter Tran soạn, có hỗ trợ của công cụ AI. Giấy phép CC BY-NC-SA 4.0. Tình trạng: chưa dạy thử.*
