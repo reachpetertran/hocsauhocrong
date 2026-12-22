@@ -30,8 +30,8 @@ ban_goc: "toan-103 v1 (Vietnamese)"
 
 **Recall (2 minutes).**
 
-- Lesson toan-87: "Tossing a coin 20 times"
-- Lesson toan-92: "Surveys and percent"
+- Lesson toan-50: "Bottle tops: face up or down more often?"
+- Lesson toan-45: "Shade 100 squares: how many is 25%?"
 
 **Ask (3 minutes).** "In 30 rolls, about how many sixes?" Your child guesses. Don't tell yet.
 

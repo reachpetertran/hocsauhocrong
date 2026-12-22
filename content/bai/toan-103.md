@@ -10,7 +10,7 @@ phut: 25
 muc_tieu: ["Tung đủ 30 lần và ghi kiểm đếm đúng; viết đúng 2 tỉ số dạng phân số; nói được vì sao gộp nhiều lần tung thì tỉ số ổn định hơn"]
 o_truong_goi_la: "tỉ số của số lần lặp lại một sự kiện — Toán 5 Kết nối tri thức, Bài 65 [Đã xác nhận tên bài qua mục lục SGK Toán 5 trên loigiaihay.com, tra 22/12/2026; chưa xem SGK gốc]"
 cau_hoi_lon: "Tỉ lệ, thể tích và số liệu quanh nhà"
-noi_bai: ["toan-87", "toan-92"]
+noi_bai: ["toan-50", "toan-45"]
 nhay_cam: false
 chua_day_thu: true
 trang_thai: da_dang
@@ -32,8 +32,8 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Nhớ lại (2 phút).**
 
-- Bài toan-87: "Tung đồng xu 20 lần"
-- Bài toan-92: "Khảo sát và phần trăm"
+- Bài toan-50: "Nắp chai rơi: ngửa hay úp nhiều hơn?"
+- Bài toan-45: "Tô 100 ô: 25% là mấy ô?"
 
 **Hỏi (3 phút).** "Tung 30 lần, mặt 6 ra khoảng mấy lần?" Con đoán. Mẹ chưa nói.
 
