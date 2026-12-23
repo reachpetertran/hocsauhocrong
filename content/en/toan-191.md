@@ -30,8 +30,8 @@ ban_goc: "toan-191 v1 (Vietnamese)"
 
 **Recall (2 minutes).**
 
-- Lesson toan-190: "x"
-- Lesson toan-188: "x"
+- Lesson toan-190: "Listing every outcome: sample spaces for two coins and two dice"
+- Lesson toan-188: "Rolling a dice 30 times: frequency tables and pie charts"
 
 **Ask (3 minutes).** "Rolling two dice, which total comes up most: 2, 7 or 12?" Your child guesses.
 

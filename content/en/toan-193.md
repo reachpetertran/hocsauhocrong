@@ -30,8 +30,8 @@ ban_goc: "toan-193 v1 (Vietnamese)"
 
 **Recall (2 minutes).**
 
-- Lesson toan-192: "x"
-- Lesson toan-181: "x"
+- Lesson toan-192: "Three angles on one arc: an inscribed angle is half the centre angle"
+- Lesson toan-181: "Finding the centre of a plate with two chords"
 
 **Ask (3 minutes).** "Where is the centre of the biggest circle that fits inside a triangle?" Your child guesses.
 

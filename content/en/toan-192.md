@@ -30,8 +30,8 @@ ban_goc: "toan-192 v1 (Vietnamese)"
 
 **Recall (2 minutes).**
 
-- Lesson toan-191: "x"
-- Lesson toan-181: "x"
+- Lesson toan-191: "Two dice adding to 7: work out the probability, then test it"
+- Lesson toan-181: "Finding the centre of a plate with two chords"
 
 **Ask (3 minutes).** "Standing at different points on a circular stage looking at a goal, is the viewing angle the same?" Your child guesses.
 

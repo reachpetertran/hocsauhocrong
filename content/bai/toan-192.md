@@ -32,8 +32,8 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Nhớ lại (2 phút).**
 
-- Bài toan-191: "x"
-- Bài toan-181: "x"
+- Bài toan-191: "Tổng hai xúc xắc bằng 7: tính xác suất rồi gieo thử"
+- Bài toan-181: "Tìm tâm chiếc đĩa tròn bằng hai dây cung"
 
 **Hỏi (3 phút).** "Đứng ở các chỗ khác nhau trên vòng tròn sân khấu nhìn khung thành, góc nhìn có bằng nhau không?" Con đoán.
 

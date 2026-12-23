@@ -32,8 +32,8 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Nhớ lại (2 phút).**
 
-- Bài toan-192: "x"
-- Bài toan-181: "x"
+- Bài toan-192: "Ba góc cùng nhìn một cung: góc nội tiếp bằng nửa góc ở tâm"
+- Bài toan-181: "Tìm tâm chiếc đĩa tròn bằng hai dây cung"
 
 **Hỏi (3 phút).** "Muốn vẽ hình tròn to nhất nằm gọn trong tam giác, tâm đặt ở đâu?" Con đoán.
 

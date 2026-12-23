@@ -32,8 +32,8 @@ sgk: "Kết nối tri thức với cuộc sống"
 
 **Nhớ lại (2 phút).**
 
-- Bài toan-190: "x"
-- Bài toan-188: "x"
+- Bài toan-190: "Liệt kê mọi kết quả: không gian mẫu của hai đồng xu và hai xúc xắc"
+- Bài toan-188: "Tung xúc xắc 30 lần: bảng tần số và biểu đồ hình quạt"
 
 **Hỏi (3 phút).** "Gieo hai xúc xắc, tổng nào hay ra nhất: 2, 7 hay 12?" Con đoán.
 
