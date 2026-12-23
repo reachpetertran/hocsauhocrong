@@ -15,7 +15,7 @@ python3 _build/build.py --preview  # có cả nháp -> _preview/ (không commit)
 python3 _build/art/logo_art.py     # sinh 3 phương án logo; --chot A để xuất bộ logo chính thức
 ```
 
-Cloudflare Pages: build command để trống, output `public`. Push `main` là tự đăng.
+Cloudflare Pages: build command để trống, output `public`. Push `main` là tự đăng, nhưng PHẢI chạy build rồi commit cả `public/` cùng bài; chỉ commit `content/` thì bài không lên trang.
 
 ## Cấu trúc
 
