@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-site="hocsauhocrong" data-muc="giadinh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two weeks of sleep: which was steadier? Interquartile range and standard deviation – hocsauhocrong.com</title>
+<meta name="description" content="Compare two weeks of sleep hours with the same mean, compute range, interquartile range, variance and standard deviation to see which week was steadier, and use the 1.5 × IQR rule to find outliers.">
+<meta name="author" content="Peter Tran">
+<link rel="canonical" href="https://hocsauhocrong.com/en/math/toan-207/">
+<link rel="alternate" hreflang="vi" href="https://hocsauhocrong.com/toan/toan-207/">
+<link rel="alternate" hreflang="en" href="https://hocsauhocrong.com/en/math/toan-207/">
+<link rel="alternate" hreflang="x-default" href="https://hocsauhocrong.com/toan/toan-207/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1b2a41">
+<meta property="og:title" content="Two weeks of sleep: which was steadier? Interquartile range and standard deviation – hocsauhocrong.com">
+<meta property="og:description" content="Compare two weeks of sleep hours with the same mean, compute range, interquartile range, variance and standard deviation to see which week was steadier, and use the 1.5 × IQR rule to find outliers.">
+<meta property="og:image" content="https://hocsauhocrong.com/assets/logo/hocsauhocrong-logo-1024.png">
+<link rel="stylesheet" href="/assets/style.css?v=9b4cec96">
+<script src="/assets/in.js?v=9b4cec96" defer></script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/logo/hocsauhocrong-icon.svg" alt="" width="40" height="40">hocsauhocrong.com</a>
+    <nav class="nav" aria-label="Main navigation"><a href="/en/">Home</a><details class="nav-nhanh"><summary>Learn with your child</summary><div class="nav-con"><a href="/en/learn-with-your-child/">All 6 strands</a><a href="/en/math/">Maths</a><a href="/en/science/">Science</a><a href="/en/asking-sources/">Asking about sources</a><a href="/en/reading-p4c/">Reading and P4C</a><a href="/en/young-citizens/">Young citizens</a><a href="/en/young-scientists/">Young scientists</a><span class="nav-nhan">By grade</span><a href="/en/by-grade/grades-1-3/" class=thut>Grades 1–3</a><a href="/en/by-grade/grades-4-5/" class=thut>Grades 4–5</a><a href="/en/by-grade/grades-6-9/" class=thut>Grades 6–9</a><a href="/en/by-grade/grades-10-12/" class=thut>Grades 10–12</a></div></details><details class="nav-nhanh"><summary>Adults</summary><div class="nav-con"><a href="/en/adults/">Overview</a><a href="/en/how-to-learn/">How to learn, how to think</a><span class="nav-nhan">Subject library</span><a href="/en/subjects/" class=thut>All subjects</a><a href="/en/subjects/philosophy/" class=thut>Philosophy</a><a href="/en/subjects/psychology/" class=thut>Psychology</a><a href="/en/subjects/chemistry/" class=thut>Chemistry</a><a href="/en/subjects/physics-biology/" class=thut>Physics and biology</a><a href="/en/subjects/astronomy/" class=thut>Astronomy</a><a href="/en/subjects/cross-subject/" class=thut>Cross-subject questions</a><a href="/en/subjects/mathematics/" class=thut>Mathematics</a><a href="/en/subjects/history/" class=thut>History</a><span class="nav-nhan">Deep dives</span><a href="/en/deep-dives/" class=thut>All clusters</a><a href="/en/deep-dives/quality/" class=thut>Quality and systems</a><a href="/en/deep-dives/safety/" class=thut>Safety</a><a href="/en/deep-dives/sustainability/" class=thut>Sustainability literacy</a><a href="/en/deep-dives/sustainability-vietnam/" class=thut>Sustainability reaching Vietnam</a><a href="/en/deep-dives/digital/" class=thut>Digital skills</a><a href="/en/deep-dives/personal-finance/" class=thut>Personal finance</a><a href="/en/deep-dives/first-aid/" class=thut>First aid</a></div></details><a href="/en/roadmap/">Roadmap</a><a href="/en/search/">Search</a><a href="/en/about/">About</a><a class="lang" href="/toan/toan-207/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+  </div>
+</header>
+<main id="noi-dung"><div class="wrap">
+<article class="lesson"><h1>Two weeks of sleep: which was steadier? Interquartile range and standard deviation</h1><div class="print-row"><button class="btn btn-in" type="button" data-in>Print on 1 A4 page</button> <span class="nhan can-kiem-chung">not yet tried at home</span></div>
+<p>25 minutes · ages 15–18 · <strong>not yet tried at home</strong></p>
+<p><strong>Your child can:</strong> compute 3 spread measures for 2 weeks, choose the steadier week, find an outlier.</p>
+<p><strong>At school this is called:</strong> <em>các số đặc trưng đo độ phân tán</em> (measures of spread). Grade 10 Maths, Kết nối tri thức, lesson 14 [Verified: lesson title in the Maths 10 table of contents on vietjack.com, 23/12/2026; textbook not seen].</p>
+<p><strong>You need:</strong> two weeks of logged sleep hours (or the example numbers here), a calculator.</p>
+<p><strong>Safety:</strong> nothing special. Measurements and data are made-up.</p>
+<p><strong>Recall (2 minutes).</strong></p>
+<ul>
+<li>Lesson toan-206: "One rainy day spoils the mean: mean, median and mode"</li>
+<li>Lesson toan-31: "Who throws more consistently?"</li>
+</ul>
+<p><strong>Ask (3 minutes).</strong> "Both weeks averaged 8 hours of sleep. Were they the same?" Your child guesses.</p>
+<p><strong>Do (10 minutes)</strong></p>
+<ol>
+<li>Example (made-up), hours of sleep over 7 nights. Week A: 8, 8, 7, 9, 8, 8, 8. Week B: 6, 10, 7, 9, 5, 11, 8. Both average 8 hours.</li>
+<li>Range (largest minus smallest): A is 9 − 7 = 2; B is 11 − 5 = 6.</li>
+<li>Interquartile range Q3 − Q1. Week B sorted: 5, 6, 7, 8, 9, 10, 11; Q1 = 6, Q3 = 10, IQR 4. Week A: Q1 = 8, Q3 = 8, IQR 0.</li>
+<li>Variance = mean of squared deviations from the mean. A: (0 + 0 + 1 + 1 + 0 + 0 + 0) / 7, about 0.29; standard deviation about 0.53 h. B: (4 + 4 + 1 + 1 + 9 + 9 + 0) / 7 = 4; standard deviation 2 h. Week A was far steadier.</li>
+<li>Outliers: above Q3 + 1.5 × IQR or below Q1 − 1.5 × IQR. In toan-206: Q1 = 14, Q3 = 16, IQR 2; upper limit 16 + 3 = 19. The 60-minute day is an outlier.</li>
+</ol>
+<div class="figs"><figure><img src="/assets/hinh/toan-207-1-en.svg" alt="Bar charts of 7 nights of sleep: week A bars near 8 h, standard deviation about 0.53; week B ranges from 5 to 11 h, standard deviation 2. A line at 8 h marks the shared mean." width="360" height="220" loading="lazy"><figcaption>Two weeks of sleep, same mean</figcaption></figure></div><p><strong>Talk (4 minutes)</strong></p>
+<ul>
+<li>"Why is the mean alone not enough?"<ul>
+<li>Model answer: "Very different data sets can share a mean; you also need a measure of spread."</li>
+</ul>
+</li>
+<li>"What unit does the standard deviation have?"<ul>
+<li>Model answer: "The same as the data (hours here); variance is in hours squared."</li>
+</ul>
+</li>
+</ul>
+<p><strong>Common mix-up:</strong> forgetting to square the deviations; dividing by the wrong count.</p>
+<p><strong>Check (1 minute).</strong> "2, 4, 6 has mean 4. Variance?" Pass: (4 + 0 + 4) / 3, about 2.67.</p>
+<p><strong>10-minute version:</strong> compute only the range and standard deviation.</p>
+<p><strong>Little sibling:</strong> says their bedtime while the older child records.</p>
+<p><strong>Going further:</strong> next lesson: functions (toan-208). Links to summer 2034: the "Who throws more steadily?" project.</p>
+<hr />
+<p><em>Source: written by Peter Tran with help from AI tools. Licence CC BY-NC-SA 4.0. Status: not yet tried at home.</em></p></article><nav class="truoc-sau no-print" aria-label="Previous and next"><a href="/en/math/toan-206/">← One rainy day spoils the mean: mean, median and mode</a><a class="sau" href="/en/math/toan-208/">Pouring cups into a bottle: water level as a function of cups →</a></nav>
+</div></main>
+<footer class="site-foot"><div class="wrap"><div class="cols"><div><p><strong>hocsauhocrong.com</strong> – Learn Deep, Learn Wide. 20-minute, screen-free lessons to do with your child, and ways of learning and thinking for adults. Free.</p><p>No ads, no cookies, no tracking, no accounts.</p></div><div><p><a href="/en/about/">About</a> · <a href="/en/sources-and-license/">Sources and license</a> · <a href="/en/privacy/">Privacy</a></p><p>Content: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a> · Peter Tran. Logo and name: all rights reserved.</p></div><div><p>Sister sites: <a href="https://daynentang.com">daynentang.com</a> · <a href="https://anuongvandong.com">anuongvandong.com</a> · <a href="https://tamhonkhoe.com">tamhonkhoe.com</a> · <a href="https://tienganhcanban.com">tienganhcanban.com</a> · <a href="https://kynanglamviec.com">kynanglamviec.com</a> · <a href="https://trachnhiemxahoi.com">trachnhiemxahoi.com</a></p><p>The Vietnamese version is the original.</p></div></div></div></footer>
+</body>
+</html>
