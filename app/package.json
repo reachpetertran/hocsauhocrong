@@ -1,6 +1,6 @@
 {
   "name": "hocsauhocrong-app",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "App Android Học Sâu Học Rộng (hocsauhocrong.com) – bọc trang tĩnh bằng Capacitor",
   "scripts": {

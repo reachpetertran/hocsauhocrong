@@ -122,6 +122,8 @@ def fix_link(h, pre):
         return h
     path, _, frag = h.partition("#")
     path, _, query = path.partition("?")
+    if path.lstrip("/") in SKIP:                       # tệp web không đóng gói vào app
+        return "https://hocsauhocrong.com/" + path.lstrip("/")
     if path.startswith("/"):
         path = pre + path.lstrip("/")
         if path == "":
